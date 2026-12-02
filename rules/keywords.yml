@@ -1,0 +1,10 @@
+# Global keywords, matched case-insensitively as whole words in file paths, text file
+# contents, the repository description and topics. Reports show the keyword, never
+# the surrounding text. Repository-specific keywords go in repos.yml.
+
+keywords:
+  - leaked
+  - proprietary
+  - confidential
+  - internal use only
+  - do not distribute

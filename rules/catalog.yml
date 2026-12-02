@@ -1,0 +1,129 @@
+# Every rule VIgil can report. The methodology page is generated from this file.
+# Wording must stay descriptive and neutral: describe what was found, never judge it.
+
+rules:
+  LIC-INFO:
+    category: license
+    title: Detected project license
+    description: The license that GitHub detected for this repository.
+    rationale: >
+      Informational. A clear license tells users under which terms the project's own code is offered.
+
+  LIC-UNRECOGNIZED:
+    category: license
+    title: License file not recognized
+    description: A license file exists, but GitHub could not match it to a known license.
+    rationale: >
+      Custom or modified license texts make the terms harder for users to determine automatically.
+
+  LIC-NONE:
+    category: license
+    title: No license found
+    description: No license file was found at the repository root and GitHub reports no license.
+    rationale: >
+      Without a license, the terms under which others may use the code are not stated.
+
+  DMCA-REPO:
+    category: dmca
+    title: Repository mentioned in a DMCA notice
+    description: This repository's URL appears in a notice published in the github/dmca repository.
+    rationale: >
+      GitHub publishes the DMCA notices it processes. A mention is a matter of public record; it does not
+      say whether the notice was valid or what action was taken.
+
+  DMCA-OWNER:
+    category: dmca
+    title: Owner mentioned in a DMCA notice
+    description: The repository owner's GitHub URL appears in a published notice (this repository itself is not named in it).
+    rationale: >
+      Notices sometimes target several repositories of the same account. A mention is informational only.
+
+  DMCA-PARENT:
+    category: dmca
+    title: Parent repository mentioned in a DMCA notice
+    description: The repository this one was forked from appears in a published notice.
+    rationale: >
+      GitHub may process notices against an entire fork network, so notices naming the parent can be
+      relevant to forks.
+
+  ASSET-ROM:
+    category: assets
+    title: Console ROM or disc image
+    description: A file whose extension or signature matches a game console ROM or disc image format.
+    rationale: >
+      These formats frequently contain commercially published games. Homebrew, test and public-domain
+      files use the same formats, so a finding only describes the file type.
+
+  ASSET-FIRMWARE:
+    category: assets
+    title: Firmware or BIOS image
+    description: A file whose name or extension matches common firmware or BIOS image naming.
+    rationale: >
+      Device firmware and BIOS images are often distributed under restrictive terms.
+
+  ASSET-FONT:
+    category: assets
+    title: Font file
+    description: A font file. Fonts accompanied by an open font license in the same folder are annotated.
+    rationale: >
+      Many commercial fonts may not be redistributed; many others are openly licensed.
+
+  ASSET-MEDIA:
+    category: assets
+    title: Audio or video file
+    description: An audio or video file.
+    rationale: >
+      Music and video are frequent subjects of copyright notices. Many media files are original or openly
+      licensed.
+
+  ASSET-BINARY:
+    category: assets
+    title: Executable or compiled binary
+    description: An executable, library or package file, identified by extension or file signature.
+    rationale: >
+      Compiled third-party software committed to a repository may be subject to its own license terms.
+
+  CIRC-KEYWORD:
+    category: circumvention
+    title: Circumvention-related term or key format
+    description: A term or text pattern commonly associated with bypassing technical protection measures.
+    rationale: >
+      Section 1201 of the DMCA concerns circumvention of technological protection measures. Such terms
+      also appear in security research, documentation and unrelated contexts.
+
+  CIRC-KEYFILE:
+    category: circumvention
+    title: Key file name
+    description: A file whose name matches files that commonly store console or media decryption keys.
+    rationale: >
+      Distribution of decryption keys has been the subject of DMCA notices. Only the file name is checked.
+
+  VENDOR-LICENSE:
+    category: vendor
+    title: License file in a subdirectory
+    description: A license or notice file outside the repository root, which usually indicates bundled third-party code.
+    rationale: >
+      Informational. Bundled code carries its own license terms that users may need to be aware of.
+
+  VENDOR-COPYRIGHT:
+    category: vendor
+    title: Copyright notice naming another holder
+    description: A copyright notice near the top of a file names a holder other than the repository owner.
+    rationale: >
+      Informational. Indicates code originally authored by others; this is common and usually licensed.
+
+  KW-GLOBAL:
+    category: keywords
+    title: Keyword match (global list)
+    description: A keyword from VIgil's global keyword list was found.
+    rationale: >
+      The global list contains terms that sometimes accompany material distributed without permission
+      (for example "leaked" or "confidential"). The terms also appear in many unrelated contexts.
+
+  KW-REPO:
+    category: keywords
+    title: Keyword match (repository list)
+    description: A keyword configured specifically for this repository was found.
+    rationale: >
+      Repository-specific keywords (for example names of third-party works or brands) are set by the
+      VIgil maintainer and listed publicly in repos.yml.

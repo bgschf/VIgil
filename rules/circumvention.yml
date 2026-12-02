@@ -1,0 +1,18 @@
+# Circumvention-related indicators. Reports show only the pattern NAME, never the matched text.
+# Term regexes are matched case-insensitively and wrapped in word boundaries by the detector.
+
+terms:
+  - {name: keygen, regex: "keygen"}
+  - {name: crack, regex: "crack(ed)?"}
+  - {name: serial-generator, regex: "serial[ _-]?generator"}
+  - {name: drm-bypass, regex: "drm[ _-]?(bypass|removal|strip(per|ping)?)"}
+  - {name: widevine-cdm-key, regex: "widevine[ _-]?(cdm|l3|keys?)"}
+  - {name: denuvo, regex: "denuvo"}
+
+# File name globs (case-insensitive) of files that commonly store decryption keys.
+keyfiles: ["prod.keys", "title.keys", "dev.keys", "keys.txt", "*.vuk"]
+
+# Line patterns that look like key assignments.
+key_formats:
+  - name: aacs-key-assignment
+    regex: "\\b(aacs|vuk|device[_ ]?key|processing[_ ]?key)\\b\\s*[:=]"

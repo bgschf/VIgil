@@ -1,0 +1,25 @@
+# File type rules. A file matches a rule by extension, by name (glob), or by
+# signature bytes ("magic") at an offset. The first matching rule wins.
+
+rules:
+  - id: ASSET-ROM
+    extensions: [.nes, .sfc, .smc, .gb, .gbc, .gba, .n64, .z64, .v64, .nds, .3ds, .cia,
+                 .xci, .nsp, .wbfs, .iso, .cue, .chd, .gcm]
+    magic:
+      - {offset: 0, hex: "4E45531A"}   # iNES header
+
+  - id: ASSET-FIRMWARE
+    extensions: [.bios]
+    names: ["bios*.bin", "scph*.bin", "*firmware*.bin"]
+
+  - id: ASSET-FONT
+    extensions: [.ttf, .otf, .woff, .woff2]
+
+  - id: ASSET-MEDIA
+    extensions: [.mp3, .flac, .wav, .ogg, .m4a, .mp4, .mkv, .avi, .mov, .webm]
+
+  - id: ASSET-BINARY
+    extensions: [.exe, .dll, .so, .dylib, .jar, .apk, .ipa]
+    magic:
+      - {offset: 0, hex: "4D5A"}       # MZ (Windows executable)
+      - {offset: 0, hex: "7F454C46"}   # ELF
