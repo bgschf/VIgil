@@ -26,7 +26,7 @@ A license file exists, but GitHub could not match it to a known license.
 
 Custom or modified license texts make the terms harder for users to determine automatically.
 
-Legal context: 17 U.S.C. §106 — the permissions others have depend entirely on the license terms, so unclear terms leave users unsure of what is allowed.
+Legal context: 17 U.S.C. §106 — beyond limitations such as fair use (§107), the permissions others have depend largely on the license terms, so unclear terms leave users unsure of what is allowed.
 
 Common remediation: If the custom wording is not intentional, consider adopting a recognized license text unchanged.
 
@@ -37,7 +37,7 @@ No license file was found at the repository root and GitHub reports no license.
 
 Without a license, the terms under which others may use the code are not stated.
 
-Legal context: 17 U.S.C. §106 — without a license, the default is that the author reserves all exclusive rights.
+Legal context: 17 U.S.C. §106 — without a license, the default is that the copyright owner reserves all exclusive rights.
 
 Common remediation: If the project is meant to be reused or forked, add a recognized license file at the repository root.
 
@@ -151,9 +151,9 @@ A term or text pattern commonly associated with bypassing technical protection m
 
 Section 1201 of the DMCA concerns circumvention of technological protection measures. Such terms also appear in security research, documentation and unrelated contexts.
 
-Legal context: 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures; §1201 also lists specific exemptions.
+Legal context: 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
 
-Common remediation: If the code or text provides a way to bypass a protection measure, review whether a §1201 exemption applies; otherwise remove it from the repository and its git history.
+Common remediation: If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
 
 <a id="circ-keyfile"></a>
 ### `CIRC-KEYFILE` Key file name
@@ -162,7 +162,7 @@ A file whose name matches files that commonly store console or media decryption 
 
 Distribution of decryption keys has been the subject of DMCA notices. Only the file name is checked.
 
-Legal context: 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures; §1201 also lists specific exemptions.
+Legal context: 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
 
 Common remediation: If the file contains real keys or decryption data, keep it out of the repository and its git history and have users supply their own.
 
@@ -175,7 +175,7 @@ A license or notice file outside the repository root, which usually indicates bu
 
 Informational. Bundled code carries its own license terms that users may need to be aware of.
 
-Legal context: 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text.
+Legal context: 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
 
 Common remediation: If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
 

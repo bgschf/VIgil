@@ -164,3 +164,11 @@ def test_create_issue_timeout_recorded_not_retried(tmp_path):
     notify_owners(tmp_path, Slow(), SITE, PROJECT, NOW)
     rec = status_of(tmp_path)["acme-dev/widget"]
     assert rec["issue_url"] is None and rec["error"] == "request failed (the issue may or may not have been created)"
+
+
+def test_record_lookup_is_case_insensitive(tmp_path):
+    setup(tmp_path, ONE, reports={"acme-dev/widget": ANALYZED},
+          status={"notifications": {"Acme-Dev/Widget": {"notified_at": "x", "issue_url": "u", "error": None}}})
+    client = FakeClient()
+    notify_owners(tmp_path, client, SITE, PROJECT, NOW)
+    assert client.issues == []

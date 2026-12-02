@@ -93,7 +93,9 @@ Both can be run manually from the Actions tab.
 When enabled, VIgil opens a single, neutral Issue in each repository the first time its report is published. The
 Issue contains only links (report, methodology, dispute form), never findings.
 
-Notifications are **off** by default. To turn them on:
+Notifications are **off** by default. Turning them on applies to every listed repository, including all
+PortWatch VI entries (about 60 third-party repositories at once); use `notify: false` in `repos.yml` for any that
+should not receive one. To turn them on:
 
 1. Create a classic personal access token with the `public_repo` scope, ideally from a dedicated bot account.
 2. Save it as the repository secret `NOTIFY_TOKEN`.

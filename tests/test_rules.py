@@ -91,3 +91,12 @@ def test_keyword_group_unknown_rule_raises(tmp_path):
 def test_gamedata_before_binary():
     ids = [r.id for r in load_rules(RULES_DIR).assets]
     assert ids.index("ASSET-GAMEDATA") < ids.index("ASSET-BINARY")
+
+
+def test_legal_texts_reviewed_wording():
+    catalog = load_rules(RULES_DIR).catalog
+    assert "exemption" not in catalog["CIRC-KEYWORD"].remediation.lower()
+    assert "act of circumvention" in catalog["CIRC-KEYWORD"].legal_basis
+    assert "copyright owner" in catalog["LIC-NONE"].legal_basis
+    assert "entirely" not in catalog["LIC-UNRECOGNIZED"].legal_basis
+    assert "§1202" in catalog["VENDOR-LICENSE"].legal_basis

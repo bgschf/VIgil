@@ -98,3 +98,8 @@ def test_sync_workflow_valid():
     assert wf["permissions"]["contents"] == "write"
     for needle in ("python -m scanner sync", "gh pr create", "gh pr edit", "sync/portwatch"):
         assert needle in text
+
+
+def test_sync_workflow_closes_stale_pr():
+    text = (ROOT / ".github/workflows/sync.yml").read_text(encoding="utf-8")
+    assert "gh pr close sync/portwatch" in text

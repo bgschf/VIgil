@@ -39,8 +39,14 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          open_prs="$(gh pr list --head sync/portwatch --state open --json number --jq length)"
           if [ -z "$(git status --porcelain portwatch.yml)" ]; then
             echo "No changes to propose."
+            # The tracker matches main again: an older open proposal would re-add stale or flagged entries.
+            if [ "$open_prs" != "0" ]; then
+              gh pr close sync/portwatch --delete-branch \
+                --comment "Closed automatically: the PortWatch VI tracker matches main again, so this proposal is outdated."
+            fi
             exit 0
           fi
           git config user.name "github-actions[bot]"
@@ -49,7 +55,7 @@ jobs:
           git add portwatch.yml
           git commit -m "chore: sync repository list from PortWatch VI"
           git push --force origin sync/portwatch
-          if [ "$(gh pr list --head sync/portwatch --state open --json number --jq length)" != "0" ]; then
+          if [ "$open_prs" != "0" ]; then
             gh pr edit sync/portwatch --body-file "$RUNNER_TEMP/body.md"
           else
             gh pr create --base main --head sync/portwatch \

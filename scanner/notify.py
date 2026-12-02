@@ -50,7 +50,7 @@ def notify_owners(root: Path, client, site_url: str, project_repo: str, now: str
                                encoding="utf-8", newline="\n")
 
     for entry in config.repos:
-        if not entry.notify or entry.repo in notifications:
+        if not entry.notify or entry.repo.lower() in {k.lower() for k in notifications}:
             continue
         report_path = root / "reports" / entry.owner / f"{entry.name}.json"
         if not report_path.exists():

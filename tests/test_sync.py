@@ -156,3 +156,38 @@ def test_untrusted_tier_cannot_inject_yaml(tmp_path):
     assert parsed["repos"] == [{"repo": "a/b", "added": parsed["repos"][0]["added"],
                                 "portwatch": "effort/trackednotifications_enabledtrue"}]
     assert "notifications_enabled" not in parsed
+
+
+def test_mass_removal_refused_and_file_kept(tmp_path):
+    many = [{"name": f"n{i}", "repo": f"o/r{i}", "tier": "tracked"} for i in range(40)]
+    sync_portwatch(tmp_path, tracker(efforts=many, tools=[]), "2026-12-02")
+    before = (tmp_path / "portwatch.yml").read_bytes()
+    with pytest.raises(SyncError):
+        sync_portwatch(tmp_path, tracker(efforts=many[:20], tools=[]), "2026-12-03")
+    assert (tmp_path / "portwatch.yml").read_bytes() == before
+
+
+def test_small_removal_allowed(tmp_path):
+    many = [{"name": f"n{i}", "repo": f"o/r{i}", "tier": "tracked"} for i in range(40)]
+    sync_portwatch(tmp_path, tracker(efforts=many, tools=[]), "2026-12-02")
+    assert len(sync_portwatch(tmp_path, tracker(efforts=many[:35], tools=[]), "2026-12-03").removed) == 5
+
+
+def test_efforts_missing_repo_key_refused(tmp_path):
+    data = tracker(efforts=[{"name": f"n{i}", "github": f"o/r{i}", "tier": "tracked"} for i in range(10)])
+    with pytest.raises(SyncError):
+        sync_portwatch(tmp_path, data, "2026-12-02")
+
+
+@pytest.mark.parametrize("flagged", [{"x": {"members": ["a/b"]}}, ["a/b"], [{"id": "x", "members": "a/b"}]])
+def test_flagged_schema_drift_fails_closed(tmp_path, flagged):
+    with pytest.raises(SyncError):
+        sync_portwatch(tmp_path, tracker(flagged=flagged), "2026-12-02")
+
+
+def test_casing_change_keeps_existing_spelling(tmp_path):
+    sync_portwatch(tmp_path, tracker(efforts=[{"name": "K", "repo": "Owner/Repo", "tier": "tracked"}]), "2026-12-02")
+    result = sync_portwatch(tmp_path, tracker(efforts=[{"name": "K", "repo": "owner/repo", "tier": "tracked"}]),
+                            "2026-12-03")
+    assert result.changed is False
+    assert "repo: Owner/Repo" in (tmp_path / "portwatch.yml").read_text(encoding="utf-8")
