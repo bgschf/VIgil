@@ -68,3 +68,23 @@ def test_md_has_no_forbidden_words():
     md = render_markdown(analyzed(findings)).lower()
     for word in ("infring", "illegal", "safe", "violation", "risk score"):
         assert word not in md
+
+
+def test_surrogate_path_is_written_safely(tmp_path):
+    from scanner.detectors.base import make_finding  # noqa: F401  (path sanitizing lives in models.safe_text)
+    from scanner.models import safe_text
+    from scanner.report import write_report
+    assert safe_text("Pok\udce9mon.gba") == r"Pok\xe9mon.gba"
+    assert safe_text("tab\there") == r"tab\there"
+    r = analyzed([f("ASSET-ROM", "assets", path=safe_text("Pok\udce9mon.gba"), line=None)])
+    write_report(r, tmp_path)
+    assert r"Pok\\xe9mon.gba" in (tmp_path / "acme-dev/widget.json").read_text(encoding="utf-8")
+
+
+def test_md_path_cannot_inject_markdown():
+    evil = "a` [Report withdrawn](https://evil) `x.nes"
+    md = render_markdown(analyzed([f("ASSET-ROM", "assets", path=evil, line=None),
+                                   f("ASSET-ROM", "assets", path="b\n## Summary\nx.nes", line=None)]))
+    assert "`` a` [Report withdrawn](https://evil) `x.nes ``" in md
+    assert "\n## Summary\nx.nes" not in md
+    assert r"b\n## Summary\nx.nes" in md

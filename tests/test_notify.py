@@ -129,3 +129,38 @@ def test_readded_repo_notified_again(tmp_path):
     write(tmp_path, "status.json", json.dumps({"notifications": {}}))
     notify_owners(tmp_path, client, SITE, PROJECT, NOW)
     assert len(client.issues) == 2
+
+
+TWO = "  - {repo: acme-dev/widget, added: x}\n  - {repo: other/repo, added: x}\n"
+
+
+def test_network_error_keeps_earlier_records(tmp_path):
+    import requests
+    setup(tmp_path, TWO, reports={"acme-dev/widget": ANALYZED, "other/repo": ANALYZED})
+
+    class Flaky(FakeClient):
+        def get_repo(self, full_name):
+            if full_name == "other/repo":
+                raise requests.ConnectionError("boom")
+            return super().get_repo(full_name)
+
+    client = Flaky()
+    notify_owners(tmp_path, client, SITE, PROJECT, NOW)
+    recs = status_of(tmp_path)
+    assert recs["acme-dev/widget"]["issue_url"]
+    assert "other/repo" not in recs  # retried on a later run
+    notify_owners(tmp_path, client, SITE, PROJECT, NOW)
+    assert len(client.issues) == 1
+
+
+def test_create_issue_timeout_recorded_not_retried(tmp_path):
+    import requests
+    setup(tmp_path, ONE, reports={"acme-dev/widget": ANALYZED})
+
+    class Slow(FakeClient):
+        def create_issue(self, full_name, title, body):
+            raise requests.Timeout("slow")
+
+    notify_owners(tmp_path, Slow(), SITE, PROJECT, NOW)
+    rec = status_of(tmp_path)["acme-dev/widget"]
+    assert rec["issue_url"] is None and rec["error"] == "request failed (the issue may or may not have been created)"

@@ -1,5 +1,5 @@
 {% macro location(f) -%}
-{% if f.category == "dmca" or f.path is none %}{% else %}`{{ f.path }}`{% if f.line %}:{{ f.line }}{% endif %} — {% endif %}
+{% if f.category == "dmca" or f.path is none %}{% else %}{{ f.path | md_code }}{% if f.line %}:{{ f.line }}{% endif %} — {% endif %}
 {%- endmacro %}
 # {{ r.repo }}
 

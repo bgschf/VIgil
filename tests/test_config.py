@@ -70,3 +70,10 @@ def test_duplicate_repo_case_insensitive(tmp_path):
 def test_ignore_requires_reason(tmp_path):
     with pytest.raises(ConfigError):
         load_config(write(tmp_path, "repos:\n  - repo: a/b\n    added: x\n    ignore:\n      - rule: ASSET-ROM\n"))
+
+
+def test_quoted_boolean_rejected(tmp_path):
+    with pytest.raises(ConfigError):
+        load_config(write(tmp_path, 'notifications_enabled: "false"\nrepos: []\n'))
+    with pytest.raises(ConfigError):
+        load_config(write(tmp_path, 'repos:\n  - {repo: a/b, added: x, notify: "no"}\n'))

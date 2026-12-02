@@ -16,6 +16,14 @@ class ConfigError(Exception):
     pass
 
 
+def _bool(value, default: bool, what: str) -> bool:
+    if value is None:
+        return default
+    if not isinstance(value, bool):
+        raise ConfigError(f"{what} must be true or false (without quotes), got {value!r}")
+    return value
+
+
 def _ignore(raw: dict, repo: str) -> IgnoreRule:
     if not isinstance(raw, dict) or not raw.get("rule") or not raw.get("reason"):
         raise ConfigError(f"{repo}: every ignore entry needs 'rule' and 'reason'")
@@ -34,7 +42,7 @@ def _entry(raw: dict) -> RepoEntry:
         repo=repo,
         added=str(raw["added"]),
         issue=raw.get("issue"),
-        notify=bool(raw.get("notify", True)),
+        notify=_bool(raw.get("notify"), True, f"{repo}: notify"),
         keywords=tuple(str(k) for k in raw.get("keywords") or ()),
         ignore=tuple(_ignore(i, repo) for i in raw.get("ignore") or ()),
     )
@@ -52,5 +60,5 @@ def load_config(path: Path) -> Config:
     return Config(
         max_repo_size_mb=int(data.get("max_repo_size_mb", 1000)),
         repos=repos,
-        notifications_enabled=bool(data.get("notifications_enabled", False)),
+        notifications_enabled=_bool(data.get("notifications_enabled"), False, "notifications_enabled"),
     )

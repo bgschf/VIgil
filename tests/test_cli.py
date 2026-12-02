@@ -45,3 +45,22 @@ def test_issue_forms_valid_yaml():
         assert isinstance(data, dict)
     inclusion = yaml.safe_load((ROOT / ".github/ISSUE_TEMPLATE/inclusion-request.yml").read_text(encoding="utf-8"))
     assert inclusion["body"]
+
+
+def test_site_url_derived_from_repository(monkeypatch):
+    calls = {}
+    monkeypatch.setattr(cli, "notify_owners", lambda root, client, site_url, project_repo, now: calls.update(
+        site_url=site_url) or {})
+    monkeypatch.delenv("SITE_URL", raising=False)
+    monkeypatch.setenv("GITHUB_REPOSITORY", "bgschf/VIgil")
+    cli.main(["notify"])
+    assert calls["site_url"] == "https://bgschf.github.io/VIgil"
+
+
+def test_workflow_rebases_before_push_and_always_commits_log():
+    text = (ROOT / ".github/workflows/scan.yml").read_text(encoding="utf-8")
+    assert text.count("git pull --rebase") >= 2
+    wf = yaml.safe_load(text)
+    steps = {s.get("name"): s for s in wf["jobs"]["scan"]["steps"]}
+    assert steps["Commit notification log"].get("if") == "always()"
+    assert "github.event.repository.name" not in text

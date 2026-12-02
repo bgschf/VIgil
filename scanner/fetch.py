@@ -24,6 +24,20 @@ class CloneError(Exception):
     pass
 
 
+def _rate_limited(resp) -> bool:
+    if resp.status_code == 429:
+        return True
+    if resp.status_code != 403:
+        return False
+    if resp.headers.get("X-RateLimit-Remaining") == "0":
+        return True
+    try:
+        message = str(resp.json().get("message", ""))
+    except ValueError:
+        message = ""
+    return "rate limit" in message.lower()
+
+
 class GitHubClient:
     def __init__(self, token: str | None):
         self.session = requests.Session()
@@ -38,6 +52,8 @@ class GitHubClient:
     def get_repo(self, full_name: str) -> RepoMeta | None:
         """Repository metadata, or None when it does not exist or is not public."""
         resp = self.session.get(f"{API}/repos/{full_name}", timeout=_TIMEOUT)
+        if _rate_limited(resp):
+            raise GitHubError("GitHub API rate limit reached")
         if resp.status_code in (403, 404, 451):
             return None
         resp.raise_for_status()

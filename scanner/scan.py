@@ -123,21 +123,30 @@ def run_scan(root: Path, client, dmca_dir: Path | None, now: str) -> dict:
     status_path = root / "status.json"
     status = _read_json(status_path) or {}
 
-    results = {}
+    reports_dir.mkdir(exist_ok=True)
+    (reports_dir / ".gitkeep").touch()
+    results, errors = {}, {}
     for entry in config.repos:
         previous = _read_json(reports_dir / entry.owner / f"{entry.name}.json")
-        try:
+        has_published = (previous or {}).get("status") in ("analyzed", "unavailable")
+        try:  # one repository must never stop the run
             report = scan_repo(entry, client, rules, dmca, workdir, config.max_repo_size_mb, previous, now[:10])
-        except Exception as exc:  # one repository must never stop the run
+            if report["status"] == "error":
+                errors[entry.repo] = report["reason"]
+            if report["status"] != "error" or not has_published:
+                write_report(report, reports_dir)
+            # else: keep the last published report; the error is recorded in status.json only
+        except Exception as exc:
             print(f"[VIgil] {entry.repo}: unexpected error: {type(exc).__name__}")
-            report = build_report(entry.repo, "error", [], reason="unexpected error during analysis")
-        write_report(report, reports_dir)
-        results[entry.repo] = report["status"]
-        print(f"[VIgil] {entry.repo}: {report['status']}")
+            errors[entry.repo] = "unexpected error during analysis"
+            if not has_published:
+                write_report(build_report(entry.repo, "error", [], reason=errors[entry.repo]), reports_dir)
+        results[entry.repo] = "error" if entry.repo in errors else report["status"]
+        print(f"[VIgil] {entry.repo}: {results[entry.repo]}")
 
     listed = {e.repo.lower() for e in config.repos}
     _remove_unlisted_reports(reports_dir, listed)
     notifications = {k: v for k, v in (status.get("notifications") or {}).items() if k.lower() in listed}
-    status = {"last_run": now, "results": results, "notifications": notifications}
+    status = {"last_run": now, "results": results, "errors": errors, "notifications": notifications}
     _write_json(status_path, status)
     return status

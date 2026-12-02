@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from scanner.models import Finding, RepoMeta
+from scanner.models import Finding, RepoMeta, safe_text
 from scanner.rules import Rules
 
 if TYPE_CHECKING:
@@ -30,8 +30,8 @@ def make_finding(ctx: ScanContext, rule_id: str, path: str | None, line: int | N
     return Finding(
         rule_id=rule_id,
         category=ctx.rules.catalog[rule_id].category,
-        path=path,
+        path=safe_text(path) if path is not None else None,
         line=line,
         file_sha256=file_sha256,
-        description=description,
+        description=safe_text(description),
     )

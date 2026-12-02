@@ -6,13 +6,14 @@ Reports never contain the run timestamp, so they only change when findings or th
 from __future__ import annotations
 
 import json
+import re
 from collections import defaultdict
 from dataclasses import asdict
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
-from scanner.models import CATEGORIES, CATEGORY_KEYS, NOT_EVALUATED, Finding
+from scanner.models import CATEGORIES, CATEGORY_KEYS, NOT_EVALUATED, Finding, safe_text
 
 SCHEMA_VERSION = 1
 TEMPLATES_DIR = Path(__file__).resolve().parent.parent / "templates"
@@ -58,10 +59,19 @@ def build_report(repo: str, status: str, findings: list[Finding], *, reason: str
     }
 
 
+def md_code(text: str) -> str:
+    """A Markdown code span that the text cannot break out of."""
+    text = safe_text(text)
+    longest = max((len(run) for run in re.findall(r"`+", text)), default=0)
+    fence = "`" * (longest + 1)
+    return f"{fence} {text} {fence}" if longest else f"{fence}{text}{fence}"
+
+
 def _env() -> Environment:
     env = Environment(loader=FileSystemLoader(TEMPLATES_DIR), undefined=StrictUndefined,
                       keep_trailing_newline=True, trim_blocks=True, lstrip_blocks=True)
     env.globals.update(summary_label=summary_label, DISCLAIMER=DISCLAIMER)
+    env.filters["md_code"] = md_code
     return env
 
 

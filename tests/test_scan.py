@@ -188,3 +188,48 @@ def test_no_content_leak(project, fixture_sources, tmp_path):
     assert r["summary"]["circumvention"] >= 1 and r["summary"]["vendor"] >= 1 and r["summary"]["keywords"] >= 1
     for p in (root / "reports").rglob("*.*"):
         assert SENTINEL not in p.read_text(encoding="utf-8")
+
+
+def test_empty_list_creates_reports_dir(project):
+    root, dmca = project
+    set_repos(root, "  []\n".replace("  []\n", ""))
+    (root / "repos.yml").write_text("repos: []\n", encoding="utf-8")
+    run_scan(root, FakeClient({}), dmca, now="2026-12-02T00:00:00Z")
+    assert (root / "reports/.gitkeep").exists()
+
+
+def test_error_keeps_previous_report_file(project, fixture_sources, tmp_path):
+    root, dmca = project
+    src = tmp_path / "src"
+    write(src, "a.mp3", b"x")
+    fixture_sources["acme-dev/widget"] = src
+    set_repos(root, "  - {repo: acme-dev/widget, added: x}\n")
+    client = FakeClient({"acme-dev/widget": meta("acme-dev/widget")})
+    run_scan(root, client, dmca, now="2026-12-02T00:00:00Z")
+    before = (root / "reports/acme-dev/widget.json").read_bytes()
+    del fixture_sources["acme-dev/widget"]  # clone now fails
+    status = run_scan(root, client, dmca, now="2026-12-03T00:00:00Z")
+    assert (root / "reports/acme-dev/widget.json").read_bytes() == before
+    assert status["results"]["acme-dev/widget"] == "error"
+    assert status["errors"] == {"acme-dev/widget": "clone failed"}
+
+
+def test_write_failure_does_not_stop_run(project, fixture_sources, tmp_path, monkeypatch):
+    import scanner.scan as scan_mod
+    root, dmca = project
+    src = tmp_path / "src"
+    write(src, "README.md", "hi")
+    fixture_sources["a/one"] = src
+    fixture_sources["b/two"] = src
+    set_repos(root, "  - {repo: a/one, added: x}\n  - {repo: b/two, added: x}\n")
+    real = scan_mod.write_report
+
+    def flaky(report, reports_dir):
+        if report["repo"] == "a/one" and report["status"] == "analyzed":
+            raise UnicodeEncodeError("utf-8", "x", 0, 1, "surrogates not allowed")
+        real(report, reports_dir)
+
+    monkeypatch.setattr(scan_mod, "write_report", flaky)
+    status = run_scan(root, FakeClient({"a/one": meta("a/one"), "b/two": meta("b/two")}), dmca, now="2026-12-02T00:00:00Z")
+    assert status["results"]["b/two"] == "analyzed"
+    assert status["results"]["a/one"] == "error"

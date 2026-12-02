@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+import requests
 from jinja2 import Environment, FileSystemLoader
 
 from scanner.config import load_config
@@ -43,6 +44,11 @@ def notify_owners(root: Path, client, site_url: str, project_repo: str, now: str
         print("[VIgil] notification skipped: NOTIFY_TOKEN not set")
         return notifications
 
+    def save() -> None:  # after every record, so a later failure cannot cause a repeated notice
+        status["notifications"] = notifications
+        status_path.write_text(json.dumps(status, sort_keys=True, indent=2, ensure_ascii=False) + "\n",
+                               encoding="utf-8", newline="\n")
+
     for entry in config.repos:
         if not entry.notify or entry.repo in notifications:
             continue
@@ -51,9 +57,13 @@ def notify_owners(root: Path, client, site_url: str, project_repo: str, now: str
             continue
         if json.loads(report_path.read_text(encoding="utf-8")).get("status") != "analyzed":
             continue
-        meta = client.get_repo(entry.repo)
+        try:
+            meta = client.get_repo(entry.repo)
+        except (GitHubError, requests.RequestException):
+            meta = None
         if meta is None:
-            continue  # temporarily unavailable; try again on a later run
+            print(f"[VIgil] {entry.repo}: notification postponed (repository metadata unavailable)")
+            continue  # nothing was sent; try again on a later run
         if meta.archived:
             notifications[entry.repo] = _record(None, None, "repository is archived")
         elif not meta.has_issues:
@@ -64,9 +74,11 @@ def notify_owners(root: Path, client, site_url: str, project_repo: str, now: str
                 notifications[entry.repo] = _record(now, url, None)
             except GitHubError as exc:
                 notifications[entry.repo] = _record(None, None, exc.reason)
+            except requests.RequestException:
+                notifications[entry.repo] = _record(
+                    None, None, "request failed (the issue may or may not have been created)")
+        save()
         print(f"[VIgil] {entry.repo}: notification {'sent' if notifications[entry.repo]['issue_url'] else 'not delivered'}")
 
-    status["notifications"] = notifications
-    status_path.write_text(json.dumps(status, sort_keys=True, indent=2, ensure_ascii=False) + "\n",
-                           encoding="utf-8", newline="\n")
+    save()
     return notifications

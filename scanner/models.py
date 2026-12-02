@@ -23,6 +23,20 @@ NOT_EVALUATED: list[str] = [
 ]
 
 
+def safe_text(text: str) -> str:
+    """Make text from file names safe to publish: undecodable bytes and control characters become escapes."""
+    out = []
+    for ch in text:
+        code = ord(ch)
+        if 0xDC80 <= code <= 0xDCFF:  # byte that was not valid UTF-8 (surrogateescape)
+            out.append(f"\\x{code - 0xDC00:02x}")
+        elif ch.isprintable():
+            out.append(ch)
+        else:
+            out.append(f"\\u{code:04x}" if 0xD800 <= code <= 0xDFFF else repr(ch)[1:-1])
+    return "".join(out)
+
+
 @dataclass(frozen=True)
 class Finding:
     rule_id: str

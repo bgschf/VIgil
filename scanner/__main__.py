@@ -18,6 +18,14 @@ def _now() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
+def _site_url(project_repo: str) -> str:
+    """SITE_URL if set, otherwise the default GitHub Pages URL of the project repository."""
+    if os.environ.get("SITE_URL"):
+        return os.environ["SITE_URL"]
+    owner, _, name = project_repo.partition("/")
+    return f"https://{owner.lower()}.github.io/{name}"
+
+
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(prog="python -m scanner", description="VIgil scanner")
     sub = parser.add_subparsers(dest="command", required=True)
@@ -34,8 +42,8 @@ def main(argv: list[str] | None = None) -> None:
         run_scan(root, GitHubClient(os.environ.get("GITHUB_TOKEN")), args.dmca_dir, _now())
     elif args.command == "notify":
         token = os.environ.get("NOTIFY_TOKEN")
-        notify_owners(root, GitHubClient(token) if token else None, os.environ.get("SITE_URL", ""),
-                      os.environ.get("GITHUB_REPOSITORY", ""), _now())
+        project_repo = os.environ.get("GITHUB_REPOSITORY", "")
+        notify_owners(root, GitHubClient(token) if token else None, _site_url(project_repo), project_repo, _now())
     elif args.command == "site":
         build_site(root, args.out, os.environ.get("GITHUB_REPOSITORY", ""))
     elif args.command == "methodology":
