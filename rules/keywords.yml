@@ -1,10 +1,32 @@
-# Global keywords, matched case-insensitively as whole words in file paths, text file
-# contents, the repository description and topics. Reports show the keyword, never
-# the surrounding text. Repository-specific keywords go in repos.yml.
+# Keyword groups, matched case-insensitively as whole words in file paths, text file contents, the
+# repository description and topics. Each group reports under its own rule, so a noisy group cannot
+# crowd out another one in the per-rule finding cap. Reports show the keyword, never the surrounding
+# text. Repository-specific keywords go in repos.yml (rule KW-REPO).
 
-keywords:
-  - leaked
-  - proprietary
-  - confidential
-  - internal use only
-  - do not distribute
+groups:
+  - rule: KW-GLOBAL
+    keywords:
+      - leaked
+      - leaked build
+      - leaked executable
+      - proprietary
+      - confidential
+      - internal use only
+      - do not distribute
+      - not for public release
+      - under NDA
+      - XDK
+
+  - rule: KW-PORTWATCH
+    keywords:
+      - GTA VI
+      - GTA 6
+      - GTA6
+      - GTAVI
+      - Grand Theft Auto
+      - Vice City
+      - Rockstar
+      - Take-Two
+      - Take Two Interactive
+      - RAGE engine
+      - Rockstar Advanced Game Engine

@@ -18,6 +18,8 @@ class RuleDoc:
     title: str
     description: str
     rationale: str
+    legal_basis: str
+    remediation: str | None
 
 
 @dataclass(frozen=True)
@@ -41,7 +43,7 @@ class Rules:
     circ_terms: tuple[NamedPattern, ...]
     circ_keyfiles: tuple[str, ...]
     circ_key_formats: tuple[NamedPattern, ...]
-    keywords: tuple[str, ...]
+    keyword_groups: tuple[tuple[str, tuple[str, ...]], ...]
 
 
 def _yaml(path: Path) -> dict:
@@ -58,12 +60,16 @@ def load_rules(rules_dir: Path) -> Rules:
     for rule_id, raw in (_yaml(rules_dir / "catalog.yml").get("rules") or {}).items():
         if raw.get("category") not in CATEGORY_KEYS:
             raise ValueError(f"{rule_id}: unknown category {raw.get('category')!r}")
+        if not str(raw.get("legal_basis") or "").strip():
+            raise ValueError(f"{rule_id}: legal_basis is required")
         catalog[rule_id] = RuleDoc(
             id=rule_id,
             category=raw["category"],
             title=str(raw["title"]).strip(),
             description=str(raw["description"]).strip(),
             rationale=str(raw["rationale"]).strip(),
+            legal_basis=str(raw["legal_basis"]).strip(),
+            remediation=str(raw["remediation"]).strip() if raw.get("remediation") else None,
         )
 
     assets = []
@@ -78,12 +84,17 @@ def load_rules(rules_dir: Path) -> Rules:
         ))
 
     circ = _yaml(rules_dir / "circumvention.yml")
-    keywords = _yaml(rules_dir / "keywords.yml")
+    groups = []
+    for raw in _yaml(rules_dir / "keywords.yml").get("groups") or ():
+        rule_id = raw.get("rule")
+        if rule_id not in catalog or catalog[rule_id].category != "keywords":
+            raise ValueError(f"keyword group rule {rule_id!r} must be a 'keywords' rule in catalog.yml")
+        groups.append((rule_id, tuple(str(k) for k in raw.get("keywords") or ())))
     return Rules(
         catalog=catalog,
         assets=tuple(assets),
         circ_terms=_patterns(circ.get("terms")),
         circ_keyfiles=tuple(k.lower() for k in circ.get("keyfiles") or ()),
         circ_key_formats=_patterns(circ.get("key_formats")),
-        keywords=tuple(str(k) for k in keywords.get("keywords") or ()),
+        keyword_groups=tuple(groups),
     )

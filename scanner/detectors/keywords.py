@@ -10,8 +10,13 @@ from scanner.models import Finding
 
 
 def _keywords(ctx: ScanContext) -> list[tuple[str, str, re.Pattern]]:
-    repo_lower = {k.lower() for k in ctx.extra_keywords}
-    entries = [("KW-GLOBAL", k) for k in ctx.rules.keywords if k.lower() not in repo_lower]
+    taken = {k.lower() for k in ctx.extra_keywords}  # repository keywords win over every group
+    entries = []
+    for rule_id, group in ctx.rules.keyword_groups:
+        for keyword in group:
+            if keyword.lower() not in taken:  # a keyword in two groups reports under the first only
+                taken.add(keyword.lower())
+                entries.append((rule_id, keyword))
     entries += [("KW-REPO", k) for k in ctx.extra_keywords]
     return [(rule, kw, re.compile(rf"(?<!\w){re.escape(kw)}(?!\w)", re.IGNORECASE)) for rule, kw in entries]
 

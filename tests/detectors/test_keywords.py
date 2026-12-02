@@ -50,3 +50,21 @@ def test_no_surrounding_text(tmp_path, make_ctx):
     findings = detect(make_ctx(tmp_path))
     assert findings
     assert all("SENTINEL_KW" not in f.description for f in findings)
+
+
+def test_portwatch_group_rule(tmp_path, make_ctx):
+    write(tmp_path, "README.md", "Runs GTA VI on PC\n")
+    assert rows(detect(make_ctx(tmp_path))) == [
+        ("KW-PORTWATCH", "README.md", 1, 'Matched keyword "GTA VI"'),
+    ]
+
+
+def test_take_two_hyphen_whole_word(tmp_path, make_ctx):
+    write(tmp_path, "a.txt", "notice from Take-Two\nTake-Twofold\n")
+    assert [(f.line, f.description) for f in detect(make_ctx(tmp_path))] == [(1, 'Matched keyword "Take-Two"')]
+
+
+def test_repo_keyword_overrides_group(tmp_path, make_ctx):
+    write(tmp_path, "a.txt", "rockstar\n")
+    ctx = make_ctx(tmp_path, extra_keywords=("Rockstar",))
+    assert [f.rule_id for f in detect(ctx)] == ["KW-REPO"]

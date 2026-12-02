@@ -18,6 +18,10 @@ rules:
   - id: ASSET-MEDIA
     extensions: [.mp3, .flac, .wav, .ogg, .m4a, .mp4, .mkv, .avi, .mov, .webm]
 
+  - id: ASSET-GAMEDATA
+    # RAGE engine archives/textures/models/maps/audio/scripts; Xbox application packages and executables.
+    extensions: [.rpf, .ytd, .ydr, .ydd, .yft, .ybn, .ymap, .ytyp, .awc, .ysc, .xvd, .xvc, .xex, .msixvc]
+
   - id: ASSET-BINARY
     extensions: [.exe, .dll, .so, .dylib, .jar, .apk, .ipa]
     magic:

@@ -1,5 +1,7 @@
 # Every rule VIgil can report. The methodology page is generated from this file.
 # Wording must stay descriptive and neutral: describe what was found, never judge it.
+#   legal_basis  (required) relevant U.S. provision as general context, never an assessment.
+#   remediation  (optional) must start with "If " so it never presumes anything about the repository.
 
 rules:
   LIC-INFO:
@@ -8,6 +10,9 @@ rules:
     description: The license that GitHub detected for this repository.
     rationale: >
       Informational. A clear license tells users under which terms the project's own code is offered.
+    legal_basis: >
+      17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the
+      work under stated terms.
 
   LIC-UNRECOGNIZED:
     category: license
@@ -15,6 +20,11 @@ rules:
     description: A license file exists, but GitHub could not match it to a known license.
     rationale: >
       Custom or modified license texts make the terms harder for users to determine automatically.
+    legal_basis: >
+      17 U.S.C. §106 — the permissions others have depend entirely on the license terms, so unclear terms leave
+      users unsure of what is allowed.
+    remediation: >
+      If the custom wording is not intentional, consider adopting a recognized license text unchanged.
 
   LIC-NONE:
     category: license
@@ -22,6 +32,10 @@ rules:
     description: No license file was found at the repository root and GitHub reports no license.
     rationale: >
       Without a license, the terms under which others may use the code are not stated.
+    legal_basis: >
+      17 U.S.C. §106 — without a license, the default is that the author reserves all exclusive rights.
+    remediation: >
+      If the project is meant to be reused or forked, add a recognized license file at the repository root.
 
   DMCA-REPO:
     category: dmca
@@ -30,6 +44,12 @@ rules:
     rationale: >
       GitHub publishes the DMCA notices it processes. A mention is a matter of public record; it does not
       say whether the notice was valid or what action was taken.
+    legal_basis: >
+      17 U.S.C. §512(c) sets out the notice-and-takedown process service providers such as GitHub follow;
+      §512(g) provides for counter-notices. GitHub applies it through its DMCA Takedown Policy.
+    remediation: >
+      If the notice applies to current content, GitHub's process allows removing the identified material or, if
+      the notice is believed mistaken, filing a counter-notice under §512(g).
 
   DMCA-OWNER:
     category: dmca
@@ -37,6 +57,8 @@ rules:
     description: The repository owner's GitHub URL appears in a published notice (this repository itself is not named in it).
     rationale: >
       Notices sometimes target several repositories of the same account. A mention is informational only.
+    legal_basis: >
+      17 U.S.C. §512(c) notice-and-takedown process, as applied by GitHub's DMCA Takedown Policy.
 
   DMCA-PARENT:
     category: dmca
@@ -45,6 +67,12 @@ rules:
     rationale: >
       GitHub may process notices against an entire fork network, so notices naming the parent can be
       relevant to forks.
+    legal_basis: >
+      17 U.S.C. §512(c) and §512(g); GitHub's DMCA Takedown Policy allows a notice to cover a whole fork network
+      when the notice says so.
+    remediation: >
+      If the material named in the parent's notice is also present in this fork, the same options apply:
+      remove it or file a counter-notice.
 
   ASSET-ROM:
     category: assets
@@ -53,6 +81,12 @@ rules:
     rationale: >
       These formats frequently contain commercially published games. Homebrew, test and public-domain
       files use the same formats, so a finding only describes the file type.
+    legal_basis: &asset_basis >
+      17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub
+      these rights are usually enforced through §512(c) notices.
+    remediation: &asset_fix >
+      If the file is not original or openly licensed, remove it from the repository and from its git history;
+      otherwise document its source and license next to it.
 
   ASSET-FIRMWARE:
     category: assets
@@ -60,6 +94,8 @@ rules:
     description: A file whose name or extension matches common firmware or BIOS image naming.
     rationale: >
       Device firmware and BIOS images are often distributed under restrictive terms.
+    legal_basis: *asset_basis
+    remediation: *asset_fix
 
   ASSET-FONT:
     category: assets
@@ -67,6 +103,10 @@ rules:
     description: A font file. Fonts accompanied by an open font license in the same folder are annotated.
     rationale: >
       Many commercial fonts may not be redistributed; many others are openly licensed.
+    legal_basis: *asset_basis
+    remediation: >
+      If the font is not openly licensed, replace it with an openly licensed font or remove it; otherwise keep
+      its license file next to it.
 
   ASSET-MEDIA:
     category: assets
@@ -75,6 +115,20 @@ rules:
     rationale: >
       Music and video are frequent subjects of copyright notices. Many media files are original or openly
       licensed.
+    legal_basis: *asset_basis
+    remediation: *asset_fix
+
+  ASSET-GAMEDATA:
+    category: assets
+    title: Game data archive or console package
+    description: >
+      A file whose extension matches a game engine data format (for example RAGE archives, textures, models,
+      audio or scripts) or a console application package.
+    rationale: >
+      These formats normally hold a game's own assets or a packaged console build. Tools and test suites
+      sometimes include small synthetic samples in the same formats.
+    legal_basis: *asset_basis
+    remediation: *asset_fix
 
   ASSET-BINARY:
     category: assets
@@ -82,6 +136,10 @@ rules:
     description: An executable, library or package file, identified by extension or file signature.
     rationale: >
       Compiled third-party software committed to a repository may be subject to its own license terms.
+    legal_basis: *asset_basis
+    remediation: >
+      If the binary is third-party or built from someone else's code, distribute it only as its license allows
+      (or fetch it at build time) and document its source.
 
   CIRC-KEYWORD:
     category: circumvention
@@ -90,6 +148,12 @@ rules:
     rationale: >
       Section 1201 of the DMCA concerns circumvention of technological protection measures. Such terms
       also appear in security research, documentation and unrelated contexts.
+    legal_basis: &circ_basis >
+      17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to
+      circumvent technological protection measures; §1201 also lists specific exemptions.
+    remediation: >
+      If the code or text provides a way to bypass a protection measure, review whether a §1201 exemption
+      applies; otherwise remove it from the repository and its git history.
 
   CIRC-KEYFILE:
     category: circumvention
@@ -97,6 +161,10 @@ rules:
     description: A file whose name matches files that commonly store console or media decryption keys.
     rationale: >
       Distribution of decryption keys has been the subject of DMCA notices. Only the file name is checked.
+    legal_basis: *circ_basis
+    remediation: >
+      If the file contains real keys or decryption data, keep it out of the repository and its git history and
+      have users supply their own.
 
   VENDOR-LICENSE:
     category: vendor
@@ -104,6 +172,11 @@ rules:
     description: A license or notice file outside the repository root, which usually indicates bundled third-party code.
     rationale: >
       Informational. Bundled code carries its own license terms that users may need to be aware of.
+    legal_basis: >
+      17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text.
+    remediation: >
+      If the bundled code's license requires attribution, keep this file with the code and mention it in the
+      project's documentation.
 
   VENDOR-COPYRIGHT:
     category: vendor
@@ -111,6 +184,12 @@ rules:
     description: A copyright notice near the top of a file names a holder other than the repository owner.
     rationale: >
       Informational. Indicates code originally authored by others; this is common and usually licensed.
+    legal_basis: >
+      17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices,
+      against removal or alteration.
+    remediation: >
+      If the file came from another project, keep its original notice intact and include that project's license
+      text.
 
   KW-GLOBAL:
     category: keywords
@@ -119,6 +198,21 @@ rules:
     rationale: >
       The global list contains terms that sometimes accompany material distributed without permission
       (for example "leaked" or "confidential"). The terms also appear in many unrelated contexts.
+    legal_basis: &kw_basis >
+      No specific DMCA provision; such terms can accompany material distributed without the right holder's
+      permission, which 17 U.S.C. §106 reserves to the holder.
+    remediation: &kw_fix >
+      If the referenced material belongs to someone else, confirm that it is distributed with permission.
+
+  KW-PORTWATCH:
+    category: keywords
+    title: Keyword match (game and publisher names)
+    description: A game title, location, publisher or engine name from the PortWatch VI context was found.
+    rationale: >
+      Names of the game, its publisher and its engine are expected in projects about it; they are listed so
+      readers can see where third-party names and material are referenced.
+    legal_basis: *kw_basis
+    remediation: *kw_fix
 
   KW-REPO:
     category: keywords
@@ -127,3 +221,5 @@ rules:
     rationale: >
       Repository-specific keywords (for example names of third-party works or brands) are set by the
       VIgil maintainer and listed publicly in repos.yml.
+    legal_basis: *kw_basis
+    remediation: *kw_fix

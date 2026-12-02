@@ -8,9 +8,10 @@ terms:
   - {name: drm-bypass, regex: "drm[ _-]?(bypass|removal|strip(per|ping)?)"}
   - {name: widevine-cdm-key, regex: "widevine[ _-]?(cdm|l3|keys?)"}
   - {name: denuvo, regex: "denuvo"}
+  - {name: decrypted-executable, regex: "decrypt(ed)?[ _-]?(exe|executable|xex|xvd|build)"}
 
 # File name globs (case-insensitive) of files that commonly store decryption keys.
-keyfiles: ["prod.keys", "title.keys", "dev.keys", "keys.txt", "*.vuk"]
+keyfiles: ["prod.keys", "title.keys", "dev.keys", "keys.txt", "*.vuk", "*.cik"]
 
 # Line patterns that look like key assignments.
 key_formats:
