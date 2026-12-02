@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}VIgil{% endblock %}</title>
+<link rel="stylesheet" href="{{ prefix }}style.css">
+</head>
+<body>
+<header>
+  <a class="brand" href="{{ prefix }}index.html">VIgil</a>
+  <span class="tagline">Verification &amp; Integrity Guard for Intellectual Licensing</span>
+  <nav><a href="{{ prefix }}index.html">Reports</a> <a href="{{ prefix }}methodology.html">Methodology</a> <a href="https://github.com/{{ project_repo }}">Source</a></nav>
+</header>
+<main>
+<p class="notice">{{ DISCLAIMER }}</p>
+{% block content %}{% endblock %}
+</main>
+<footer>
+  Reports are generated automatically from public repositories. To request a correction or removal,
+  <a href="https://github.com/{{ project_repo }}/issues/new?template=dispute-or-removal.yml">open an issue</a>.
+</footer>
+</body>
+</html>

@@ -1,0 +1,30 @@
+# VIgil methodology
+
+> {{ DISCLAIMER }}
+
+VIgil clones the default branch of each listed repository (current state only, no history) and applies the rules below.
+Reports show the rule, the file path and line, and a file hash where useful. They never reproduce file contents.
+A finding describes a signal; it does not mean that anything is unlawful.
+
+_This file is generated from `rules/catalog.yml`._
+
+{% for group in groups %}
+## {{ group.title }}
+
+{% for rule in group.rules %}
+<a id="{{ rule.id | lower }}"></a>
+### `{{ rule.id }}` {{ rule.title }}
+
+{{ rule.description }}
+
+{{ rule.rationale }}
+
+{% endfor %}
+{% endfor %}
+## Not evaluated
+
+{% for item in not_evaluated %}
+- {{ item }}
+{% endfor %}
+
+Subjective questions such as fair use, ownership, or whether similar code was copied require human judgment and are outside the scope of VIgil.

@@ -1,0 +1,28 @@
+{% extends "site/base.html.j2" %}
+{% block content %}
+<h1>Reports</h1>
+<p>VIgil runs automated static analysis on a curated list of public GitHub repositories and describes signals commonly
+associated with DMCA take-down risk. Each report lists what was found and what was not evaluated.</p>
+{% if last_run %}<p class="meta">Last run: {{ last_run }}</p>{% endif %}
+<div class="table-wrap">
+<table>
+<thead><tr><th>Repository</th><th>Status</th><th>Analyzed commit</th>
+{% for key, title in categories %}<th>{{ title }}</th>{% endfor %}
+</tr></thead>
+<tbody>
+{% for r in reports %}
+<tr>
+  <td><a href="repos/{{ r.repo }}.html">{{ r.repo }}</a></td>
+  <td>{{ status_label(r) }}</td>
+  <td>{% if r.analyzed_commit %}<code>{{ r.analyzed_commit.sha[:7] }}</code> {{ r.analyzed_commit.date[:10] }}{% else %}—{% endif %}</td>
+  {% for key, title in categories %}<td>{% if r.status == "analyzed" %}{{ r.summary[key] }}{% else %}—{% endif %}</td>{% endfor %}
+</tr>
+{% else %}
+<tr><td colspan="{{ 3 + categories|length }}">No repositories are listed yet.</td></tr>
+{% endfor %}
+</tbody>
+</table>
+</div>
+<p>Want a repository included? <a href="https://github.com/{{ project_repo }}/issues/new?template=inclusion-request.yml">Request inclusion</a>.
+Requests are reviewed manually.</p>
+{% endblock %}

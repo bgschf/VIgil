@@ -1,0 +1,21 @@
+{% extends "site/base.html.j2" %}
+{% block title %}Methodology · VIgil{% endblock %}
+{% block content %}
+<h1>Methodology</h1>
+<p>VIgil clones the default branch of each listed repository (current state only, no history) and applies the rules
+below. Reports show the rule, the file path and line, and a file hash where useful. They never reproduce file contents.
+A finding describes a signal; it does not mean that anything is unlawful.</p>
+{% for group in groups %}
+<h2>{{ group.title }}</h2>
+{% for rule in group.rules %}
+<section class="rule" id="{{ rule.id | lower }}">
+<h3><code>{{ rule.id }}</code> {{ rule.title }}</h3>
+<p>{{ rule.description }}</p>
+<p class="meta">{{ rule.rationale }}</p>
+</section>
+{% endfor %}
+{% endfor %}
+<h2>Not evaluated</h2>
+<ul>{% for item in not_evaluated %}<li>{{ item }}</li>{% endfor %}</ul>
+<p>Subjective questions such as fair use, ownership, or whether similar code was copied require human judgment and are outside the scope of VIgil.</p>
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends "site/base.html.j2" %}
+{% block title %}{{ r.repo }} · VIgil{% endblock %}
+{% block content %}
+<h1><a href="https://github.com/{{ r.repo }}">{{ r.repo }}</a></h1>
+{% if r.status == "analyzed" %}
+<p class="meta">Analyzed commit: <code>{{ r.analyzed_commit.sha[:7] }}</code> ({{ r.analyzed_commit.date[:10] }}) · Branch: <code>{{ r.branch }}</code> · Detected license: {{ r.license or "none detected" }}</p>
+{% else %}
+<p><strong>Could not be analyzed: {{ r.reason }}</strong></p>
+{% if r.unavailable_since %}<p>Unavailable since: {{ r.unavailable_since }}</p>{% endif %}
+{% endif %}
+<p class="meta"><a href="https://github.com/{{ project_repo }}/commits/main/reports/{{ r.repo }}.json">History</a> ·
+<a href="https://github.com/{{ project_repo }}/blob/main/reports/{{ r.repo }}.json">JSON</a>
+{% if notification and notification.error %} · Owner notification: not delivered ({{ notification.error }}){% endif %}</p>
+
+{% if r.status == "analyzed" %}
+<h2>Summary</h2>
+<table class="summary">
+<thead><tr><th>Category</th><th>Status</th></tr></thead>
+<tbody>
+{% for key, title in categories %}<tr><td>{{ title }}</td><td>{{ summary_label(r.summary[key]) }}</td></tr>
+{% endfor %}
+{% for item in r.not_evaluated %}<tr><td>{{ item }}</td><td>Not evaluated</td></tr>
+{% endfor %}
+</tbody>
+</table>
+{% endif %}
+
+{% if sections %}
+<h2>Details</h2>
+{% for s in sections %}
+<h3>{{ s.title }}</h3>
+<ul class="findings">
+{% for f in s.findings %}
+<li><code>{{ f.rule_id }}</code>
+{% if f.category != "dmca" and f.path is not none %} <code>{{ f.path }}{% if f.line %}:{{ f.line }}{% endif %}</code>{% endif %}
+ — {{ f.description }} <a href="../../methodology.html#{{ f.rule_id | lower }}">about this rule</a></li>
+{% endfor %}
+{% for rule_id, extra in s.truncated %}<li>… and {{ extra }} more occurrences of <code>{{ rule_id }}</code></li>{% endfor %}
+</ul>
+{% endfor %}
+{% endif %}
+
+{% if r.suppressed %}
+<h2>Suppressed by exception</h2>
+<p>These findings matched a public exception listed in <code>repos.yml</code>.</p>
+<ul class="findings">
+{% for f in r.suppressed %}
+<li><code>{{ f.rule_id }}</code>{% if f.path is not none %} <code>{{ f.path }}{% if f.line %}:{{ f.line }}{% endif %}</code>{% endif %} — {{ f.description }} — reason: {{ f.reason }}</li>
+{% endfor %}
+</ul>
+{% endif %}
+{% endblock %}
