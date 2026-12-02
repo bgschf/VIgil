@@ -1,0 +1,70 @@
+from scanner.models import Finding
+from scanner.report import DISCLAIMER, SCHEMA_VERSION, build_report, render_markdown, summary_label
+
+
+def f(rule, cat, path="a.txt", line=1, desc="d"):
+    return Finding(rule_id=rule, category=cat, path=path, line=line, file_sha256=None, description=desc)
+
+
+def analyzed(findings=(), suppressed=(), truncated=None):
+    return build_report(
+        repo="acme-dev/widget", status="analyzed", branch="main",
+        commit={"sha": "abcdef1234567", "date": "2026-11-30T10:00:00+00:00"},
+        license="MIT License (MIT)", findings=list(findings), suppressed=list(suppressed),
+        truncated=truncated or {},
+    )
+
+
+def test_summary_labels():
+    assert summary_label(0) == "Nothing found"
+    assert summary_label(1) == "1 finding"
+    assert summary_label(7) == "7 findings"
+
+
+def test_report_dict_shape_and_counts():
+    r = analyzed([f("ASSET-ROM", "assets"), f("ASSET-ROM", "assets", path="b")], truncated={"ASSET-ROM": 3})
+    assert r["schema_version"] == SCHEMA_VERSION
+    assert r["summary"]["assets"] == 5
+    assert r["summary"]["dmca"] == 0
+    assert r["not_evaluated"] == ["Copied snippets", "Dependency licenses", "Subjective analysis (fair use, etc.)"]
+    assert r["findings"][0]["rule_id"] == "ASSET-ROM"
+
+
+def test_md_contains_disclaimer_and_not_evaluated_rows():
+    md = render_markdown(analyzed([f("ASSET-ROM", "assets", path="roms/x.nes", line=None)]))
+    assert DISCLAIMER in md
+    assert "| Copied snippets | Not evaluated |" in md
+    assert "| Commonly protected file types | 1 finding |" in md
+    assert "| DMCA notice history | Nothing found |" in md
+    assert "`roms/x.nes`" in md
+    assert "Analyzed commit: `abcdef1` (2026-11-30)" in md
+
+
+def test_md_truncated_and_suppressed():
+    supp = [(f("KW-GLOBAL", "keywords", path="tests/x"), "synthetic test data")]
+    md = render_markdown(analyzed([f("ASSET-ROM", "assets")], suppressed=supp, truncated={"ASSET-ROM": 4}))
+    assert "and 4 more occurrences" in md
+    assert "Suppressed by exception" in md
+    assert "synthetic test data" in md
+
+
+def test_md_unavailable():
+    r = build_report(repo="a/b", status="unavailable", reason="repository not found or not public",
+                     unavailable_since="2026-11-01",
+                     findings=[f("DMCA-REPO", "dmca", path="2026/x.md", line=None, desc="Mentioned in ...")])
+    md = render_markdown(r)
+    assert "Could not be analyzed: repository not found or not public" in md
+    assert "Unavailable since: 2026-11-01" in md
+    assert "Mentioned in ..." in md
+    assert DISCLAIMER in md
+
+
+def test_md_has_no_forbidden_words():
+    findings = [
+        f("LIC-NONE", "license", path=None, line=None, desc="No license file was found at the repository root and GitHub reports no license."),
+        f("ASSET-ROM", "assets"), f("CIRC-KEYWORD", "circumvention"), f("VENDOR-LICENSE", "vendor"),
+        f("KW-GLOBAL", "keywords"), f("DMCA-REPO", "dmca"),
+    ]
+    md = render_markdown(analyzed(findings)).lower()
+    for word in ("infring", "illegal", "safe", "violation", "risk score"):
+        assert word not in md

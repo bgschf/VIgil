@@ -1,0 +1,85 @@
+"""GitHub API access and shallow cloning."""
+
+from __future__ import annotations
+
+import os
+import subprocess
+from pathlib import Path
+
+import requests
+
+from scanner.models import RepoMeta
+
+API = "https://api.github.com"
+_TIMEOUT = 30
+
+
+class GitHubError(Exception):
+    def __init__(self, reason: str):
+        super().__init__(reason)
+        self.reason = reason
+
+
+class CloneError(Exception):
+    pass
+
+
+class GitHubClient:
+    def __init__(self, token: str | None):
+        self.session = requests.Session()
+        self.session.headers.update({
+            "Accept": "application/vnd.github+json",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "User-Agent": "VIgil",
+        })
+        if token:
+            self.session.headers["Authorization"] = f"Bearer {token}"
+
+    def get_repo(self, full_name: str) -> RepoMeta | None:
+        """Repository metadata, or None when it does not exist or is not public."""
+        resp = self.session.get(f"{API}/repos/{full_name}", timeout=_TIMEOUT)
+        if resp.status_code in (403, 404, 451):
+            return None
+        resp.raise_for_status()
+        data = resp.json()
+        lic = data.get("license") or {}
+        return RepoMeta(
+            full_name=data["full_name"],
+            default_branch=data["default_branch"],
+            description=data.get("description") or "",
+            topics=tuple(data.get("topics") or ()),
+            license_spdx=lic.get("spdx_id"),
+            license_name=lic.get("name"),
+            parent=(data.get("parent") or {}).get("full_name"),
+            size_kb=int(data.get("size") or 0),
+            archived=bool(data.get("archived")),
+            has_issues=bool(data.get("has_issues")),
+        )
+
+    def create_issue(self, full_name: str, title: str, body: str) -> str:
+        resp = self.session.post(f"{API}/repos/{full_name}/issues", json={"title": title, "body": body},
+                                 timeout=_TIMEOUT)
+        if not resp.ok:
+            try:
+                message = resp.json().get("message", "")
+            except ValueError:
+                message = ""
+            raise GitHubError(f"GitHub API returned {resp.status_code}" + (f": {message}" if message else ""))
+        return resp.json()["html_url"]
+
+
+def clone(full_name: str, branch: str, dest: Path) -> tuple[str, str]:
+    """Shallow-clone the branch into dest; return (commit sha, commit date ISO 8601)."""
+    try:
+        subprocess.run(
+            ["git", "clone", "--quiet", "--depth", "1", "--branch", branch, "--single-branch",
+             f"https://github.com/{full_name}.git", str(dest)],
+            check=True, capture_output=True, timeout=1800,
+            env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
+        )
+        out = subprocess.run(["git", "-C", str(dest), "log", "-1", "--format=%H%n%cI"],
+                             check=True, capture_output=True, text=True).stdout.split()
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError) as exc:
+        raise CloneError("clone failed") from exc
+    return out[0], out[1]
+
