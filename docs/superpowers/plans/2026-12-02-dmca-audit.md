@@ -1,4 +1,4 @@
-# dmca-audit Implementation Plan
+# VIgil Implementation Plan
 
 > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
@@ -8,10 +8,12 @@
 
 **Tech Stack:** Python 3.12, pyyaml, jinja2, requests, pytest. GitHub Actions + GitHub Pages.
 
-**Spec:** `docs/superpowers/specs/2026-12-02-dmca-audit-design.md`
+**Spec:** `docs/superpowers/specs/2026-12-02-VIgil-design.md`
 
 ## Global Constraints
 
+- Product name is **VIgil** (capital V and I) = "Verification & Integrity Guard for Intellectual Licensing"; repository `bgschf/VIgil`. Python package stays `scanner`.
+- Owner notifications ship **disabled** (`notifications_enabled: false` in `repos.yml`); nothing in this plan turns them on. README documents the switch.
 - All user-facing text (reports, site, Issues, templates, README, methodology) in English.
 - Never write analyzed file content into any output (report, JSON, site, Issue, log). Allowed: path, line, rule id, file SHA-256, matched keyword (maintainer-defined) or pattern *name*.
 - Fixed vocabulary: "finding(s)", "Nothing found", "Not evaluated", "Could not be analyzed: <reason>". Never "infringes", "illegal", "safe", "violation", "risk score", pass/fail, or alert colors.
@@ -74,7 +76,7 @@ tests/...                         # one test file per module; fixtures built in 
 ### Task 1: Project scaffold, models, config loading
 
 **Files:**
-- Create: `requirements.txt`, `requirements-dev.txt`, `pyproject.toml` (pytest config only, `testpaths = ["tests"]`), `.gitignore` (`__pycache__/`, `.pytest_cache/`, `_site/`, `.work/`), `repos.yml`, `scanner/__init__.py`, `scanner/models.py`, `scanner/config.py`
+- Create: `requirements.txt`, `requirements-dev.txt`, `pyproject.toml` (pytest config only, `testpaths = ["tests"]`), `.gitignore` (`__pycache__/`, `.pytest_cache/`, `_site/`, `.work/`), `repos.yml` (`notifications_enabled: false`, `max_repo_size_mb: 1000`, `repos: []`), `scanner/__init__.py`, `scanner/models.py`, `scanner/config.py`
 - Test: `tests/test_config.py`
 
 **Interfaces:**
@@ -83,12 +85,12 @@ tests/...                         # one test file per module; fixtures built in 
   - `@dataclass(frozen=True) Finding(rule_id: str, category: str, path: str | None, line: int | None, file_sha256: str | None, description: str)`; `Finding.sort_key() -> tuple` = `(category index, rule_id, path or "", line or 0, description)`
   - `@dataclass(frozen=True) IgnoreRule(rule: str, path: str | None, reason: str)`
   - `@dataclass(frozen=True) RepoEntry(repo: str, added: str, issue: int | None = None, notify: bool = True, keywords: tuple[str, ...] = (), ignore: tuple[IgnoreRule, ...] = ())`; property `owner`, `name`
-  - `@dataclass(frozen=True) Config(max_repo_size_mb: int, repos: tuple[RepoEntry, ...])`
+  - `@dataclass(frozen=True) Config(max_repo_size_mb: int, repos: tuple[RepoEntry, ...], notifications_enabled: bool = False)`
   - `@dataclass(frozen=True) RepoMeta(full_name: str, default_branch: str, description: str, topics: tuple[str, ...], license_spdx: str | None, license_name: str | None, parent: str | None, size_kb: int, archived: bool, has_issues: bool)`
 - Produces (`scanner/config.py`): `class ConfigError(Exception)`; `load_config(path: Path) -> Config`
 
 - [ ] **Step 1: Write failing tests** in `tests/test_config.py`:
-  - `test_load_minimal`: yaml `repos: [{repo: a/b, added: 2026-12-02}]` → `max_repo_size_mb == 1000`, `repos[0].notify is True`, `repos[0].owner == "a"`, `added == "2026-12-02"` (string, even though YAML parses dates).
+  - `test_load_minimal`: yaml `repos: [{repo: a/b, added: 2026-12-02}]` → `max_repo_size_mb == 1000`, `notifications_enabled is False`, `repos[0].notify is True`, `repos[0].owner == "a"`, `added == "2026-12-02"` (string, even though YAML parses dates).
   - `test_load_full`: keywords and ignore (with and without `path`) parsed into tuples of the right types.
   - `test_empty_repos`: `repos: []` → `Config.repos == ()`.
   - `test_invalid_repo_name` (`"not-a-repo"`, `"a/b/c"`) → `ConfigError`.
@@ -280,17 +282,18 @@ The report `.md` follows spec §6.7 exactly (header line, disclaimer quote with 
 
 **Interfaces:**
 - Consumes: `load_config`, `GitHubClient.get_repo/create_issue`, `GitHubError`, report JSON files.
-- Produces: `ISSUE_TITLE = "A dmca-audit report for this repository is available"`; `notify_owners(root: Path, client: GitHubClient | None, site_url: str, project_repo: str, now: str) -> dict` — reads/updates/writes `status.json["notifications"]`, returns it.
+- Produces: `ISSUE_TITLE = "A VIgil report for this repository is available"`; `notify_owners(root: Path, client: GitHubClient | None, site_url: str, project_repo: str, now: str) -> dict` — reads/updates/writes `status.json["notifications"]`, returns it.
 
 Behavior:
 - Candidates: entries with `notify: true`, report `status == "analyzed"`, no existing `notifications[repo]` record.
+- `config.notifications_enabled is False` → log `notifications disabled in repos.yml`, create nothing, record nothing, return unchanged. Checked first.
 - `client is None` (no `NOTIFY_TOKEN`) → log `notification skipped: NOTIFY_TOKEN not set`, record nothing (so it is sent once a token exists).
 - `meta.archived` → record `{"notified_at": None, "issue_url": None, "error": "repository is archived"}`; `not meta.has_issues` → error `issues are disabled`; `GitHubError` → error `<reason>`. Error records are never retried.
 - Success → `{"notified_at": now, "issue_url": url, "error": None}`.
 - Body = spec §6.5 text verbatim with links: report page `<site_url>/repos/<owner>/<repo>.html`, project `https://github.com/<project_repo>`, methodology `<site_url>/methodology.html`, dispute form `https://github.com/<project_repo>/issues/new?template=dispute-or-removal.yml`. Body contains no findings.
 - Report page shows "Owner notification: not delivered (<error>)" when an error record exists: `site.py` reads `status.json` (Task 11).
 
-- [ ] **Step 1: Failing tests** (FakeClient): `test_notifies_once` (second call creates no issue), `test_skips_without_client`, `test_archived_recorded_not_retried`, `test_issues_disabled_recorded`, `test_api_error_recorded`, `test_notify_false_skipped`, `test_unavailable_report_not_notified`, `test_body_has_links_and_no_findings` (rule ids from report absent from body), `test_readded_repo_notified_again` (record pruned by run_scan → notified again).
+- [ ] **Step 1: Failing tests** (FakeClient; all except the first set `notifications_enabled: true`): `test_disabled_globally_creates_and_records_nothing`, `test_notifies_once` (second call creates no issue), `test_skips_without_client`, `test_archived_recorded_not_retried`, `test_issues_disabled_recorded`, `test_api_error_recorded`, `test_notify_false_skipped`, `test_unavailable_report_not_notified`, `test_body_has_links_and_no_findings` (rule ids from report absent from body), `test_readded_repo_notified_again` (record pruned by run_scan → notified again).
 - [ ] **Steps 2–4:** FAIL → implement → PASS.
 - [ ] **Step 5: Commit** `feat: one-time owner notification`.
 
@@ -324,7 +327,7 @@ Behavior:
 Workflow `scan.yml`:
 - `on: schedule: - cron: "17 6 * * *"` (daily; comment explaining how to switch to every 2 days: `"17 6 */2 * *"`) and `workflow_dispatch`.
 - `permissions: contents: write, pages: write, id-token: write`; `concurrency: group: scan, cancel-in-progress: false`.
-- Job `scan` (ubuntu-latest, `timeout-minutes: 300`): checkout → setup-python 3.12 → `pip install -r requirements.txt` → `git clone --depth 1 https://github.com/github/dmca.git .work/dmca` → `python -m scanner scan --dmca-dir .work/dmca` → `python -m scanner methodology` → commit & push `reports/ status.json docs/methodology.md` as `dmca-audit-bot` (commit message `chore: scan <date>`; `status.json` always changes) → `python -m scanner notify` with `NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}`, `SITE_URL: ${{ vars.SITE_URL }}` → commit & push `status.json` if changed → `python -m scanner site --out _site` → `actions/upload-pages-artifact@v3` (`path: _site`).
+- Job `scan` (ubuntu-latest, `timeout-minutes: 300`): checkout → setup-python 3.12 → `pip install -r requirements.txt` → `git clone --depth 1 https://github.com/github/dmca.git .work/dmca` → `python -m scanner scan --dmca-dir .work/dmca` → `python -m scanner methodology` → commit & push `reports/ status.json docs/methodology.md` as `vigil-bot` (commit message `chore: scan <date>`; `status.json` always changes) → `python -m scanner notify` with `NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}`, `SITE_URL: ${{ vars.SITE_URL }}` → commit & push `status.json` if changed → `python -m scanner site --out _site` → `actions/upload-pages-artifact@v3` (`path: _site`).
 - Job `deploy` (needs scan, `environment: github-pages`): `actions/deploy-pages@v4`.
 
 Issue forms (English): inclusion-request fields — repository URL (required), reason (required), relationship to the repo (dropdown: owner / maintainer / dependent user / other), acknowledgement checkbox "I understand reports are public and describe automated findings only". Dispute-or-removal — repository, type (dropdown: report correction / removal request / other), details.

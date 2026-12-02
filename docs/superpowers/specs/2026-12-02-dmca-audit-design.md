@@ -1,7 +1,11 @@
-# dmca-audit — Design
+# VIgil — Design
+
+**VIgil** = **V**erification & **I**ntegrity **G**uard for **I**ntellectual **L**icensing
+(always written with capital "V" and "I").
 
 Date: 2026-12-02
-Status: draft for approval
+Status: approved
+Repository: `bgschf/VIgil`
 
 ## 1. Intent
 
@@ -79,7 +83,7 @@ The maintainer chose **B**.
 ### 6.1 Repository layout
 
 ```
-dmca-audit/
+VIgil/
 ├── repos.yml                       # approved list (edited only by the maintainer)
 ├── scanner/                        # Python package
 │   ├── __main__.py                 # entrypoint: python -m scanner {scan,site,notify}
@@ -133,7 +137,7 @@ Suppressed findings are shown in the report as "suppressed by exception: <reason
 
 - Triggers: `schedule` (cron, initially daily) and `workflow_dispatch` (maintainer testing only).
 - Steps:
-  1. Check out dmca-audit; set up Python 3.12; `pip install -r requirements.txt`.
+  1. Check out VIgil; set up Python 3.12; `pip install -r requirements.txt`.
   2. Shallow clone of `github/dmca` (used by the notice-history detector).
   3. For each listed repository: API metadata → `git clone --depth 1` of the default branch into a temp dir
      → run detectors → write `reports/<owner>/<repo>.{md,json}` → delete clone.
@@ -174,9 +178,9 @@ rules); cap at M findings per rule per repository (the rest becomes "and X more 
   re-adds a repository, it is notified again.
 - **How:** open an Issue in the owner's repository with a fixed, neutral template, for example:
 
-  > **Title:** A dmca-audit report for this repository is available
+  > **Title:** A VIgil report for this repository is available
   >
-  > Hello! This repository is included in [dmca-audit](<link>), a public project that publishes automated
+  > Hello! This repository is included in [VIgil](<link>), a public project that publishes automated
   > static-analysis reports about signals commonly associated with DMCA take-down risk.
   >
   > Your report: <link to page>
@@ -196,6 +200,9 @@ rules); cap at M findings per rule per repository (the rest becomes "and X more 
 - **If it can't be delivered** (Issues disabled, archived repo, API error): record the reason in `status.json`,
   don't retry daily, and show "owner notification: not delivered (<reason>)" on the report page.
 - Per-repo `notify: false` lets the maintainer turn it off.
+- **Global switch:** top-level `notifications_enabled` in `repos.yml`, default `false`. While false, no
+  Issue is ever opened and nothing is recorded, so every repository is notified once the switch is turned
+  on. It starts **off**; the maintainer turns it on only after the project is fully working.
 
 ### 6.6 Activity and history (60-day rule)
 
