@@ -4,6 +4,38 @@
 <p>VIgil runs automated static analysis on a curated list of public GitHub repositories and describes signals commonly
 associated with DMCA take-down risk. Each report lists what was found and what was not evaluated.</p>
 {% if last_run %}<p class="meta">Last run: {{ last_run }}</p>{% endif %}
+
+<section class="overview" aria-labelledby="overview-title">
+<h2 id="overview-title">Overview — {{ stats.total }} {{ "repository" if stats.total == 1 else "repositories" }}</h2>
+<p class="tiles">
+  <span><strong>{{ stats.analyzed }}</strong> analyzed</span>
+  <span><strong>{{ stats.unavailable }}</strong> unavailable</span>
+  <span><strong>{{ stats.error }}</strong> could not be analyzed</span>
+</p>
+<p>Of the {{ stats.analyzed }} analyzed: <strong>{{ stats.no_findings }}</strong> with no findings ·
+<strong>{{ stats.with_findings }}</strong> with one or more findings</p>
+<h3>Analyzed repositories with findings, by category</h3>
+<table class="bars">
+<caption class="sr-only">Number of analyzed repositories with at least one finding in each category</caption>
+<thead class="sr-only"><tr><th>Category</th><th>Repositories</th></tr></thead>
+<tbody>
+{% for key, title in categories %}
+{% set n = stats.by_category[key] %}
+<tr title="{{ title }}: {{ n }} of {{ stats.analyzed }} analyzed repositories">
+  <th scope="row">{{ title }}</th>
+  <td class="bar-cell"><span class="bar-track"><span class="bar" style="width: {{ (100 * n / stats.analyzed) | round(1) if stats.analyzed else 0 }}%"></span></span></td>
+  <td class="bar-value">{{ n }}</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+<p>Mentioned in a published DMCA notice (the repository or its parent): <strong>{{ stats.dmca_mentioned }}</strong>.
+Unavailable repositories that are also mentioned in a notice: <strong>{{ stats.unavailable_with_dmca }}</strong> of {{ stats.unavailable }}.</p>
+<p class="meta">“No findings” means these rules found no signals; it is not a statement that a repository is lawful or free of issues.
+The detected license is informational and is not counted as a finding. These numbers are also available as <a href="stats.json">stats.json</a>.</p>
+</section>
+
+<h2>All reports</h2>
 <div class="table-wrap">
 <table>
 <thead><tr><th>Repository</th><th>Status</th><th>Analyzed commit</th>

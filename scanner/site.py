@@ -12,6 +12,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from scanner.models import CATEGORIES, NOT_EVALUATED
 from scanner.report import DISCLAIMER, TEMPLATES_DIR, summary_label, view_model
 from scanner.rules import Rules, load_rules
+from scanner.stats import compute_stats
 
 
 def _env(autoescape: bool) -> Environment:
@@ -61,8 +62,11 @@ def build_site(root: Path, out_dir: Path, project_repo: str) -> None:
     shutil.copyfile(TEMPLATES_DIR / "site" / "style.css", out_dir / "style.css")
     common = {"project_repo": project_repo}
 
+    stats = compute_stats(reports)
+    (out_dir / "stats.json").write_text(json.dumps(stats, sort_keys=True, indent=2) + "\n", encoding="utf-8")
     (out_dir / "index.html").write_text(env.get_template("site/index.html.j2").render(
-        prefix="", reports=reports, last_run=_format_run(status.get("last_run")), **common), encoding="utf-8")
+        prefix="", reports=reports, stats=stats, last_run=_format_run(status.get("last_run")), **common),
+        encoding="utf-8")
     for report in reports:
         target = out_dir / "repos" / f"{report['repo']}.html"
         target.parent.mkdir(parents=True, exist_ok=True)

@@ -143,3 +143,34 @@ def test_methodology_lists_legal_basis(tmp_path):
     write_methodology(load_rules(RULES_DIR), md_path)
     md = md_path.read_text(encoding="utf-8")
     assert "Legal context:" in md and "Common remediation:" in md
+
+
+def test_index_shows_overview_and_note(tmp_path):
+    root = project(tmp_path, [F()])
+    out = tmp_path / "_site"
+    build_site(root, out, PROJECT)
+    import re
+    index = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", (out / "index.html").read_text(encoding="utf-8")))
+    assert "Overview" in index
+    assert "2 repositories" in index
+    assert "1 analyzed" in index and "1 unavailable" in index
+    assert "1 with one or more findings" in index and "0 with no findings" in index
+    assert ("“No findings” means these rules found no signals; it is not a statement that a repository is "
+            "lawful or free of issues.") in index
+
+
+def test_index_overview_with_no_reports(tmp_path):
+    root = tmp_path / "project"
+    shutil.copytree(RULES_DIR, root / "rules")
+    out = tmp_path / "_site"
+    build_site(root, out, PROJECT)
+    assert "0 repositories" in (out / "index.html").read_text(encoding="utf-8")
+    assert json.loads((out / "stats.json").read_text(encoding="utf-8"))["total"] == 0
+
+
+def test_stats_json_written(tmp_path):
+    root = project(tmp_path, [F()])
+    out = tmp_path / "_site"
+    build_site(root, out, PROJECT)
+    stats = json.loads((out / "stats.json").read_text(encoding="utf-8"))
+    assert stats["total"] == 2 and stats["by_category"]["assets"] == 1
