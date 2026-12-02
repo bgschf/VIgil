@@ -2,8 +2,8 @@ name: VIgil scan
 
 on:
   schedule:
-    # Daily at 06:17 UTC. For every 2 days use: "17 6 */2 * *"
-    - cron: "17 6 * * *"
+    # Daily at 15:00 UTC = 12:00 in Brasília (UTC-3, no daylight saving). Every 2 days: "0 15 */2 * *"
+    - cron: "0 15 * * *"
   workflow_dispatch:
 
 permissions:
