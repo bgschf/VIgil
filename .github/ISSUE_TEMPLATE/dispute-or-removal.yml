@@ -1,0 +1,29 @@
+name: Dispute or removal
+description: Report an incorrect finding, or ask for a repository to be removed from VIgil.
+title: "Dispute/removal: <owner/repo>"
+labels: ["dispute-or-removal"]
+body:
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      placeholder: owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Request type
+      options:
+        - Report correction (a finding is wrong or misleading)
+        - Removal request
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Please do not paste copyrighted material or keys here. Refer to files by path.
+    validations:
+      required: true

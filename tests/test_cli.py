@@ -1,0 +1,47 @@
+from pathlib import Path
+
+import yaml
+
+import scanner.__main__ as cli
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def test_cli_scan_invokes_run_scan(monkeypatch):
+    calls = {}
+    monkeypatch.setattr(cli, "run_scan", lambda root, client, dmca_dir, now: calls.update(
+        root=root, client=client, dmca_dir=dmca_dir, now=now) or {})
+    monkeypatch.setenv("GITHUB_TOKEN", "t")
+    cli.main(["scan", "--dmca-dir", "some/dmca"])
+    assert calls["dmca_dir"] == Path("some/dmca")
+    assert calls["client"] is not None
+    assert calls["now"].endswith("Z") and len(calls["now"]) == 20
+
+
+def test_cli_notify_without_token_passes_none(monkeypatch):
+    calls = {}
+    monkeypatch.setattr(cli, "notify_owners", lambda root, client, site_url, project_repo, now: calls.update(
+        client=client, site_url=site_url, project_repo=project_repo) or {})
+    monkeypatch.delenv("NOTIFY_TOKEN", raising=False)
+    monkeypatch.setenv("SITE_URL", "https://example.test/VIgil")
+    monkeypatch.setenv("GITHUB_REPOSITORY", "bgschf/VIgil")
+    cli.main(["notify"])
+    assert calls == {"client": None, "site_url": "https://example.test/VIgil", "project_repo": "bgschf/VIgil"}
+
+
+def test_workflow_yaml_valid():
+    wf = yaml.safe_load((ROOT / ".github/workflows/scan.yml").read_text(encoding="utf-8"))
+    triggers = wf[True] if True in wf else wf["on"]  # PyYAML parses the key `on` as True
+    assert "schedule" in triggers and "workflow_dispatch" in triggers
+    text = (ROOT / ".github/workflows/scan.yml").read_text(encoding="utf-8")
+    assert "secrets.NOTIFY_TOKEN" in text
+    assert "actions/deploy-pages" in text
+    assert "python -m scanner scan" in text
+
+
+def test_issue_forms_valid_yaml():
+    for name in ("inclusion-request.yml", "dispute-or-removal.yml", "config.yml"):
+        data = yaml.safe_load((ROOT / ".github/ISSUE_TEMPLATE" / name).read_text(encoding="utf-8"))
+        assert isinstance(data, dict)
+    inclusion = yaml.safe_load((ROOT / ".github/ISSUE_TEMPLATE/inclusion-request.yml").read_text(encoding="utf-8"))
+    assert inclusion["body"]

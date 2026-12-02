@@ -1,0 +1,82 @@
+name: VIgil scan
+
+on:
+  schedule:
+    # Daily at 06:17 UTC. For every 2 days use: "17 6 */2 * *"
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: false
+
+env:
+  SITE_URL: ${{ vars.SITE_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch published DMCA notices
+        run: git clone --quiet --depth 1 https://github.com/github/dmca.git .work/dmca
+
+      - name: Scan repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -m scanner scan --dmca-dir .work/dmca
+
+      - name: Regenerate methodology
+        run: python -m scanner methodology
+
+      - name: Commit reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports status.json docs/methodology.md
+          git commit -m "chore: scan $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git push
+
+      # Owner notifications are off unless repos.yml sets notifications_enabled: true.
+      - name: Notify owners
+        env:
+          NOTIFY_TOKEN: ${{ secrets.NOTIFY_TOKEN }}
+        run: python -m scanner notify
+
+      - name: Commit notification log
+        run: |
+          git add status.json
+          git commit -m "chore: notification log $(date -u +%Y-%m-%d)" || echo "nothing to commit"
+          git push
+
+      - name: Build site
+        run: python -m scanner site --out _site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: scan
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
