@@ -64,3 +64,26 @@ def test_workflow_rebases_before_push_and_always_commits_log():
     steps = {s.get("name"): s for s in wf["jobs"]["scan"]["steps"]}
     assert steps["Commit notification log"].get("if") == "always()"
     assert "github.event.repository.name" not in text
+
+
+def test_cli_sync_unchanged_writes_no_body(monkeypatch, tmp_path, capsys):
+    from scanner.sync import SyncResult
+    monkeypatch.setattr(cli, "fetch_tracker", lambda: {"efforts": []})
+    monkeypatch.setattr(cli, "sync_portwatch", lambda root, tracker, today: SyncResult([], [], [], False))
+    body = tmp_path / "body.md"
+    cli.main(["sync", "--body-file", str(body)])
+    assert not body.exists()
+    assert "unchanged" in capsys.readouterr().out
+
+
+def test_cli_sync_error_exits_nonzero(monkeypatch, tmp_path):
+    import pytest
+    from scanner.sync import SyncError
+
+    def boom():
+        raise SyncError("tracker unavailable")
+
+    monkeypatch.setattr(cli, "fetch_tracker", boom)
+    with pytest.raises(SystemExit) as exc:
+        cli.main(["sync", "--body-file", str(tmp_path / "b.md")])
+    assert exc.value.code == 1

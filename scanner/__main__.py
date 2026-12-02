@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import os
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -12,6 +13,7 @@ from scanner.notify import notify_owners
 from scanner.rules import load_rules
 from scanner.scan import run_scan
 from scanner.site import build_site, write_methodology
+from scanner.sync import SyncError, fetch_tracker, sync_portwatch, pr_body
 
 
 def _now() -> str:
@@ -35,6 +37,8 @@ def main(argv: list[str] | None = None) -> None:
     site = sub.add_parser("site", help="build the static site")
     site.add_argument("--out", type=Path, default=Path("_site"))
     sub.add_parser("methodology", help="regenerate docs/methodology.md")
+    sync = sub.add_parser("sync", help="update portwatch.yml from the PortWatch VI tracker")
+    sync.add_argument("--body-file", type=Path, required=True, help="where to write the pull request body")
     args = parser.parse_args(argv)
 
     root = Path.cwd()
@@ -46,6 +50,17 @@ def main(argv: list[str] | None = None) -> None:
         notify_owners(root, GitHubClient(token) if token else None, _site_url(project_repo), project_repo, _now())
     elif args.command == "site":
         build_site(root, args.out, os.environ.get("GITHUB_REPOSITORY", ""))
+    elif args.command == "sync":
+        try:
+            result = sync_portwatch(root, fetch_tracker(), _now()[:10])
+        except SyncError as exc:
+            print(f"[VIgil] sync failed: {exc}")
+            sys.exit(1)
+        if result.changed:
+            args.body_file.write_text(pr_body(result), encoding="utf-8")
+            print(f"[VIgil] portwatch.yml changed: +{len(result.added)} -{len(result.removed)}")
+        else:
+            print("[VIgil] portwatch.yml unchanged")
     elif args.command == "methodology":
         write_methodology(load_rules(root / "rules"), root / "docs" / "methodology.md")
 
