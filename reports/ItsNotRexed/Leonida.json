@@ -1,0 +1,43 @@
+{
+  "analyzed_commit": null,
+  "branch": null,
+  "findings": [
+    {
+      "category": "dmca",
+      "description": "Mentioned in GitHub DMCA notice dated 2026-11-24: https://github.com/github/dmca/blob/master/2026/11/2026-11-24-take-two.md",
+      "file_sha256": null,
+      "line": null,
+      "path": "2026/11/2026-11-24-take-two.md",
+      "rule_id": "DMCA-REPO"
+    }
+  ],
+  "license": null,
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": "repository not found or not public",
+  "repo": "ItsNotRexed/Leonida",
+  "rules": {
+    "DMCA-REPO": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §512(c) sets out the notice-and-takedown process service providers such as GitHub follow; §512(g) provides for counter-notices. GitHub applies it through its DMCA Takedown Policy.",
+      "remediation": "If the notice applies to current content, GitHub's process allows removing the identified material or, if the notice is believed mistaken, filing a counter-notice under §512(g).",
+      "title": "Repository mentioned in a DMCA notice"
+    }
+  },
+  "schema_version": 2,
+  "status": "unavailable",
+  "summary": {
+    "assets": 0,
+    "circumvention": 0,
+    "dmca": 1,
+    "keywords": 0,
+    "license": 0,
+    "vendor": 0
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": "2026-12-02"
+}

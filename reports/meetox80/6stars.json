@@ -1,0 +1,136 @@
+{
+  "analyzed_commit": {
+    "date": "2026-11-22T13:37:13+01:00",
+    "sha": "480d9a4d00ed11560f7b4d989643723a0f5c451c"
+  },
+  "branch": "main",
+  "findings": [
+    {
+      "category": "license",
+      "description": "No license file was found at the repository root and GitHub reports no license.",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "LIC-NONE"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 30,
+      "path": "Sources/CImGui/imgui/imgui.cpp",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "cf6a4390b1ae5b4dfbc79a4ab33c58852db4f17b3f5c6d9300f278050223884d",
+      "line": null,
+      "path": "Sources/CImGui/LICENSE.cimgui",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "173506a2d6f7fb67990d257fb2507f188690eca39060c39469ae7bef43aae2a3",
+      "line": null,
+      "path": "Sources/CImGui/imgui/LICENSE.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\" in repository description",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\" in repository topics",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 67,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 67,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
+      "file_sha256": null,
+      "line": 67,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    }
+  ],
+  "license": null,
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "meetox80/6stars",
+  "rules": {
+    "KW-PORTWATCH": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (game and publisher names)"
+    },
+    "LIC-NONE": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 — without a license, the default is that the copyright owner reserves all exclusive rights.",
+      "remediation": "If the project is meant to be reused or forked, add a recognized license file at the repository root.",
+      "title": "No license found"
+    },
+    "VENDOR-COPYRIGHT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
+      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
+      "title": "Copyright notice naming another holder"
+    },
+    "VENDOR-LICENSE": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
+      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
+      "title": "License file in a subdirectory"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 0,
+    "circumvention": 0,
+    "dmca": 0,
+    "keywords": 6,
+    "license": 1,
+    "vendor": 3
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": null
+}

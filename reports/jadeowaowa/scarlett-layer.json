@@ -1,0 +1,140 @@
+{
+  "analyzed_commit": {
+    "date": "2026-11-23T19:30:33-05:00",
+    "sha": "0e436b3e1c654765b193c1cb705918fbf101b10b"
+  },
+  "branch": "main",
+  "findings": [
+    {
+      "category": "license",
+      "description": "Detected license: Apache License 2.0 (Apache-2.0)",
+      "file_sha256": null,
+      "line": null,
+      "path": "LICENSE",
+      "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 10,
+      "path": "AGENTS.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "CONTRIBUTING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "CONTRIBUTING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 52,
+      "path": "README.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 157,
+      "path": "README.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "THIRD_PARTY.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 28,
+      "path": "docs/ARCHITECTURE_PAPER.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 17,
+      "path": "docs/NEXT_STEPS.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 17,
+      "path": "docs/NEXT_STEPS.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 53,
+      "path": "docs/NEXT_STEPS.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 1702,
+      "path": "src/tests/scarlett_tests/tests_d3d12_shaders_present.cpp",
+      "rule_id": "KW-GLOBAL"
+    }
+  ],
+  "license": "Apache License 2.0 (Apache-2.0)",
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "jadeowaowa/scarlett-layer",
+  "rules": {
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 0,
+    "circumvention": 0,
+    "dmca": 0,
+    "keywords": 11,
+    "license": 0,
+    "vendor": 0
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": null
+}

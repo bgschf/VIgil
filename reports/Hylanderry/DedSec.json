@@ -1,0 +1,646 @@
+{
+  "analyzed_commit": {
+    "date": "2026-11-23T19:48:01-03:00",
+    "sha": "c44b38ca0207900cd27c687bb9213a6c8474bc69"
+  },
+  "branch": "dedsec-clean",
+  "findings": [
+    {
+      "category": "license",
+      "description": "Detected license: MIT License (MIT)",
+      "file_sha256": null,
+      "line": null,
+      "path": "LICENSE",
+      "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Include/XAsync.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Include/XAsyncProvider.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Include/XTaskQueue.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Source/Task/AsyncLib.cpp",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 2,
+      "path": "third_party/xtaskqueue/Source/Task/AtomicVector.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Source/Task/LocklessQueue.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Source/Task/StaticArray.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Source/Task/TaskQueue.cpp",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Source/Task/TaskQueueImpl.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Source/Task/TaskQueueP.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Source/Task/XAsyncProviderPriv.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Source/Task/XTaskQueueDiagnostics.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Source/Task/XTaskQueuePriv.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/xtaskqueue/Source/Task/referenced_ptr.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "d889d2995fd80a7eddc656e5e782d4755c4344cd2f80a6c7cc4529177829bc5f",
+      "line": null,
+      "path": "third_party/xtaskqueue/LICENSE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 292,
+      "path": "docs/d3d12_xs_surface.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 109,
+      "path": "docs/fssm_crosscheck.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 2,
+      "path": "runtime/shims/gdeflate_decompressor.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 2,
+      "path": "runtime/shims/gdeflate_decompressor.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "tests/test_rtti_scan.py",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "tests/test_shader_carve.py",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "tests/test_shader_profile.py",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1666,
+      "path": "tests/test_world_build.py",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"internal use only\"",
+      "file_sha256": null,
+      "line": 75,
+      "path": "third_party/xtaskqueue/Include/XAsync.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 154,
+      "path": "third_party/xtaskqueue/Source/Task/LocklessQueue.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 258,
+      "path": "third_party/xtaskqueue/Source/Task/LocklessQueue.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 25,
+      "path": "third_party/xtaskqueue/Source/Task/TaskQueueImpl.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 192,
+      "path": "third_party/xtaskqueue/Source/Task/XTaskQueuePriv.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 34,
+      "path": ".leonida-changes.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "AGENTS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 20,
+      "path": "AGENTS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 14,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 250,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 1,
+      "path": "ROADMAP.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "ROADMAP.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 91,
+      "path": "ROADMAP.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 61,
+      "path": "SECURITY.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "build_cmake.bat",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "build_log.txt",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 2,
+      "path": "build_runtime.bat",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "build_runtime.bat",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 12,
+      "path": "build_runtime.ps1",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "dedsec_launcher.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 18,
+      "path": "dedsec_launcher.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 25,
+      "path": "dedsec_launcher.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 25,
+      "path": "dedsec_launcher.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 47,
+      "path": "dedsec_launcher.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 178,
+      "path": "dedsec_launcher.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 1,
+      "path": "docs/BOOT_ROADMAP.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 37,
+      "path": "docs/BOOT_ROADMAP.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 51,
+      "path": "docs/BOOT_ROADMAP.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 50,
+      "path": "docs/D3D12_VULKAN_GAPS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 958,
+      "path": "docs/d3d12_vulkan.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/design.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 346,
+      "path": "docs/design.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/rpf.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 555,
+      "path": "docs/textures.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 556,
+      "path": "docs/textures.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 562,
+      "path": "docs/textures.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "run_ninja.ps1",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 2,
+      "path": "runtime/shims/dedsec_fsr3.h",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 2,
+      "path": "runtime/src/rpf9_reader.cpp",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"RAGE engine\"",
+      "file_sha256": null,
+      "line": 25,
+      "path": "runtime/src/rpf9_reader.cpp",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 2,
+      "path": "runtime/src/rpf9_reader.h",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 140,
+      "path": "runtime/src/vfs.h",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"RAGE engine\"",
+      "file_sha256": null,
+      "line": 52,
+      "path": "runtime/test/rpf9_reader_test.cpp",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 99,
+      "path": "runtime/test/vfs_test.cpp",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 100,
+      "path": "runtime/test/vfs_test.cpp",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 39,
+      "path": "scripts/rebrand_to_dedsec.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "tools/classify_carve.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "tools/fssm_unpack.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "tools/tex_headers.py",
+      "rule_id": "KW-PORTWATCH"
+    }
+  ],
+  "license": "MIT License (MIT)",
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "Hylanderry/DedSec",
+  "rules": {
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
+    "KW-PORTWATCH": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (game and publisher names)"
+    },
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
+    },
+    "VENDOR-COPYRIGHT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
+      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
+      "title": "Copyright notice naming another holder"
+    },
+    "VENDOR-LICENSE": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
+      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
+      "title": "License file in a subdirectory"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 0,
+    "circumvention": 0,
+    "dmca": 0,
+    "keywords": 57,
+    "license": 0,
+    "vendor": 15
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": null
+}

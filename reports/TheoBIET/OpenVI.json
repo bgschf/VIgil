@@ -1,0 +1,410 @@
+{
+  "analyzed_commit": {
+    "date": "2026-11-29T23:02:49+01:00",
+    "sha": "c31a85494d50185bb7514b4def9239091deb9003"
+  },
+  "branch": "main",
+  "findings": [
+    {
+      "category": "license",
+      "description": "Detected license: GNU General Public License v3.0 (GPL-3.0)",
+      "file_sha256": null,
+      "line": null,
+      "path": "LICENSE",
+      "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"confidential\"",
+      "file_sha256": null,
+      "line": 63,
+      "path": "CODE_OF_CONDUCT.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 65,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 670,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 671,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\" in repository description",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\" in repository topics",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\" in repository description",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 173,
+      "path": ".impeccable/design.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "AGENTS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 328,
+      "path": "CHANGELOG.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "DESIGN.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 242,
+      "path": "DESIGN.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "PRODUCT.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 62,
+      "path": "PRODUCT.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 24,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 88,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 145,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 148,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 149,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 156,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
+      "file_sha256": null,
+      "line": 156,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 157,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "THIRD_PARTY_NOTICES.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 165,
+      "path": "apps/desktop/src-tauri/src/fs.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 173,
+      "path": "apps/desktop/src-tauri/src/fs.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 236,
+      "path": "apps/desktop/src-tauri/src/fs.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 394,
+      "path": "apps/desktop/src-tauri/src/index.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 395,
+      "path": "apps/desktop/src-tauri/src/index.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 397,
+      "path": "apps/desktop/src-tauri/src/index.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 43,
+      "path": "apps/desktop/src-tauri/tauri.conf.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 250,
+      "path": "apps/desktop/src/App.tsx",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 10,
+      "path": "apps/desktop/src/components/EmptyState.tsx",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "apps/site/index.html",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 15,
+      "path": "apps/site/index.html",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 445,
+      "path": "apps/site/index.html",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 447,
+      "path": "apps/site/index.html",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 477,
+      "path": "apps/site/index.html",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
+      "file_sha256": null,
+      "line": 477,
+      "path": "apps/site/index.html",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 478,
+      "path": "apps/site/index.html",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 10,
+      "path": "docs/HANDOFF.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "docs/LEGAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "docs/LEGAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "package.json",
+      "rule_id": "KW-PORTWATCH"
+    }
+  ],
+  "license": "GNU General Public License v3.0 (GPL-3.0)",
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "TheoBIET/OpenVI",
+  "rules": {
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
+    "KW-PORTWATCH": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (game and publisher names)"
+    },
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 0,
+    "circumvention": 0,
+    "dmca": 0,
+    "keywords": 44,
+    "license": 0,
+    "vendor": 0
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": null
+}

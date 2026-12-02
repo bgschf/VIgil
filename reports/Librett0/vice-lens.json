@@ -1,0 +1,114 @@
+{
+  "analyzed_commit": {
+    "date": "2026-11-22T22:34:56+02:00",
+    "sha": "8b8c8a847ef926d8d6298ecfade142db19cfce5d"
+  },
+  "branch": "main",
+  "findings": [
+    {
+      "category": "license",
+      "description": "Detected license: MIT License (MIT)",
+      "file_sha256": null,
+      "line": null,
+      "path": "LICENSE",
+      "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
+      "file_sha256": null,
+      "line": 22,
+      "path": "crates/rage/examples/effects.rs",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\" in repository description",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 237,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 237,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
+      "file_sha256": null,
+      "line": 237,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "crates/vice-lens/Cargo.toml",
+      "rule_id": "KW-PORTWATCH"
+    }
+  ],
+  "license": "MIT License (MIT)",
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "Librett0/vice-lens",
+  "rules": {
+    "CIRC-KEYWORD": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.",
+      "remediation": "If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.",
+      "title": "Circumvention-related term or key format"
+    },
+    "KW-PORTWATCH": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (game and publisher names)"
+    },
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 0,
+    "circumvention": 1,
+    "dmca": 0,
+    "keywords": 6,
+    "license": 0,
+    "vendor": 0
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": null
+}

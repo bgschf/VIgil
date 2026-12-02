@@ -1,0 +1,154 @@
+{
+  "analyzed_commit": {
+    "date": "2026-11-29T22:48:00-03:00",
+    "sha": "1e59305492559c2cfa0a2212fc944ff18b329550"
+  },
+  "branch": "main",
+  "findings": [
+    {
+      "category": "license",
+      "description": "Detected license: GNU General Public License v3.0 (GPL-3.0)",
+      "file_sha256": null,
+      "line": null,
+      "path": "LICENSE",
+      "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 14,
+      "path": "THIRD-PARTY.md",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 4,
+      "path": "src/analysis/xbdepends_data.hpp",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 17,
+      "path": "src/runtime/libs/xg_x/xg_x_layout.hpp",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 100,
+      "path": "ARCHITECTURE.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"under NDA\"",
+      "file_sha256": null,
+      "line": 11,
+      "path": "CONTRIBUTING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 65,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 670,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 671,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 12,
+      "path": "SECURITY.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "docs/research/d3d12x.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/research/era-title.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/research/unreal-input.md",
+      "rule_id": "KW-GLOBAL"
+    }
+  ],
+  "license": "GNU General Public License v3.0 (GPL-3.0)",
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "sammwyy/xvalkyrie",
+  "rules": {
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
+    },
+    "VENDOR-COPYRIGHT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
+      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
+      "title": "Copyright notice naming another holder"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 0,
+    "circumvention": 0,
+    "dmca": 0,
+    "keywords": 9,
+    "license": 0,
+    "vendor": 3
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": null
+}

@@ -1,0 +1,420 @@
+{
+  "analyzed_commit": {
+    "date": "2026-11-25T07:19:29-06:00",
+    "sha": "a618736df799d21d9a565d08893355fc3c96fdf5"
+  },
+  "branch": "main",
+  "findings": [
+    {
+      "category": "license",
+      "description": "Detected license: GNU General Public License v3.0 (GPL-3.0)",
+      "file_sha256": null,
+      "line": null,
+      "path": "LICENSE",
+      "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"aacs-key-assignment\"",
+      "file_sha256": null,
+      "line": 18,
+      "path": "crates/compat/advapi32legacy/src/passwordless.rs",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 29,
+      "path": "crates/tombox-xshader/tests/isa_table/gfx1013.txt",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "line": null,
+      "path": "THIRD_PARTY/LICENSE-TuxBox-APACHE-2.0.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551",
+      "line": null,
+      "path": "crates/compat/opus/COPYING",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "86ca66e42fb78cdaf54fed746d6a4417c19bc9eb6f50d45d9747947917a5514c",
+      "line": null,
+      "path": "crates/compat/opus/NOTICE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "c7963d5f486ca7f94b9141d20a08f0f2ec6f44447ceab499d8adc6ca516cf71e",
+      "line": null,
+      "path": "crates/compat/xcrdapi/src/bcpack/LICENSE-bcpack-rs-APACHE.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "42a4bfbfaa721325ce5b6d15aba21a2eea8679f2b320289abe24b55e9df85bf2",
+      "line": null,
+      "path": "crates/compat/xcrdapi/src/bcpack/LICENSE-bcpack-rs-MIT.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "line": null,
+      "path": "crates/compat/xcrdapi/src/bcpack/LICENSE-silicon-rans-MIT.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "246041b6ecf9bc32d718a62c57877c78b5eb397b6467e74ed7ae2626ab189c30",
+      "line": null,
+      "path": "crates/compat/xma/COPYING.LGPLv2.1",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "3737a213fa1740d58e8ab8742defa7ff7d8526e4d94e489cf016f982cf452c85",
+      "line": null,
+      "path": "crates/compat/xma/NOTICE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "db2b404afc0123cc1ffbb0a1f6aab7a3bcff20e936f9437e359768ed62033b2d",
+      "line": null,
+      "path": "crates/tombox-xshader/src/trans32/LICENSE-rocjitsu.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 65,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 670,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 671,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 262,
+      "path": "crates/compat/d3d12_xs/src/blend_probe.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 190,
+      "path": "crates/compat/d3d12_xs/src/device_x.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 191,
+      "path": "crates/compat/d3d12_xs/src/device_x.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 192,
+      "path": "crates/compat/d3d12_xs/src/device_x.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 120,
+      "path": "crates/compat/pixrt/src/transport_stream.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 181,
+      "path": "crates/compat/pixrt10/tests/transport_stream.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 328,
+      "path": "crates/compat/xma/COPYING.LGPLv2.1",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1,
+      "path": "crates/compat/xtfeventserver/exports.txt",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "crates/compat/xtfpix/exports.txt",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 275,
+      "path": "crates/compat/xtfpix/src/api.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 286,
+      "path": "crates/compat/xtfpix/src/api.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 1004,
+      "path": "crates/compat/xtfpix/src/pix_client.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 1042,
+      "path": "crates/compat/xtfpix/src/pix_client.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 619,
+      "path": "crates/compat/xtfpix/src/pix_client_tests.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 620,
+      "path": "crates/compat/xtfpix/src/pix_client_tests.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 621,
+      "path": "crates/compat/xtfpix/src/pix_client_tests.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 626,
+      "path": "crates/compat/xtfpix/src/pix_client_tests.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 627,
+      "path": "crates/compat/xtfpix/src/pix_client_tests.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 629,
+      "path": "crates/compat/xtfpix/src/pix_client_tests.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 35,
+      "path": "crates/compat/xtfpix/src/server.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 419,
+      "path": "crates/compat/xtfpix/src/server_tests.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 4860,
+      "path": "tools/progress/data/emulator_exports.json",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 4896,
+      "path": "tools/progress/data/emulator_exports.json",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 837,
+      "path": "tools/progress/progress.json",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 56,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 493,
+      "path": "docs/BLOCKERS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 494,
+      "path": "docs/BLOCKERS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 852,
+      "path": "tools/progress/progress.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 40,
+      "path": "tools/progress/summary.json",
+      "rule_id": "KW-PORTWATCH"
+    }
+  ],
+  "license": "GNU General Public License v3.0 (GPL-3.0)",
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "omonkeyz/xbox-emulator",
+  "rules": {
+    "CIRC-KEYWORD": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.",
+      "remediation": "If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.",
+      "title": "Circumvention-related term or key format"
+    },
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
+    "KW-PORTWATCH": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (game and publisher names)"
+    },
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
+    },
+    "VENDOR-COPYRIGHT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
+      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
+      "title": "Copyright notice naming another holder"
+    },
+    "VENDOR-LICENSE": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
+      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
+      "title": "License file in a subdirectory"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 0,
+    "circumvention": 1,
+    "dmca": 0,
+    "keywords": 32,
+    "license": 0,
+    "vendor": 10
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": null
+}

@@ -1,0 +1,927 @@
+{
+  "analyzed_commit": {
+    "date": "2026-11-24T23:33:32+03:00",
+    "sha": "b3087ce0ab191227dc9e7af37cab97a0b097bb98"
+  },
+  "branch": "main",
+  "findings": [
+    {
+      "category": "license",
+      "description": "Detected license: MIT License (MIT)",
+      "file_sha256": null,
+      "line": null,
+      "path": "LICENSE",
+      "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"drm-bypass\"",
+      "file_sha256": null,
+      "line": 14,
+      "path": "docs/NATIVE_TARGET.md",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"drm-bypass\"",
+      "file_sha256": null,
+      "line": 21,
+      "path": "docs/PE32_AMD64_EXCEPTION_DIRECTORY_2026-11-22.md",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"drm-bypass\"",
+      "file_sha256": null,
+      "line": 14,
+      "path": "docs/PUBLIC_SCOPE.md",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/microsoft-gameinput/DualSenseHelper.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "third_party/microsoft-gameinput/GameInput.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "2414c782587f6e96661cb0d19d752432ddecfcc1a221b4cb12bc2253a54dc5ac",
+      "line": null,
+      "path": "third_party/iOrange-bcdec/LICENSE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 548,
+      "path": "CMakeLists.txt",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 987,
+      "path": "CMakeLists.txt",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 988,
+      "path": "CMakeLists.txt",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"confidential\"",
+      "file_sha256": null,
+      "line": 6,
+      "path": "CONTRIBUTING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 6,
+      "path": "CONTRIBUTING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 54,
+      "path": "README.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 58,
+      "path": "README.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "SECURITY.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"confidential\"",
+      "file_sha256": null,
+      "line": 10,
+      "path": "SECURITY.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 11,
+      "path": "docs/D3D12_WARP_FIXTURE.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/INPUT_UPSTREAM_REVIEW_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 11,
+      "path": "docs/INPUT_UPSTREAM_REVIEW_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 32,
+      "path": "docs/NATIVE_ABI_GPU_MEMORY_THIRD_PASS_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "docs/NATIVE_ASSET_STREAMING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_BC1_BC3_TEXTURE_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 15,
+      "path": "docs/NATIVE_BC7_MODE6_D3D12_ORACLE_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 11,
+      "path": "docs/NATIVE_PC_AUDIO_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 17,
+      "path": "docs/NATIVE_PC_AUDIO_RESAMPLE_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_PC_BC4_BC5_TEXTURE_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 15,
+      "path": "docs/NATIVE_PC_GAMEPAD_ANALOG_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 20,
+      "path": "docs/NATIVE_PC_GPU_SDK_GATES_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 22,
+      "path": "docs/NATIVE_PC_GPU_SDK_GATES_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 56,
+      "path": "docs/NATIVE_PC_INPUT_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 13,
+      "path": "docs/NATIVE_PC_NV12_SURFACE_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 26,
+      "path": "docs/NATIVE_PC_PE_EXCEPTION_TLS_INTEGRATION_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 35,
+      "path": "docs/NATIVE_PC_PE_EXCEPTION_TLS_INTEGRATION_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 27,
+      "path": "docs/NATIVE_PC_RAW_MOUSE_FRAME_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 37,
+      "path": "docs/NATIVE_PC_REMAPPABLE_INPUT_2026-11-23.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 59,
+      "path": "docs/NATIVE_PC_TECH_STACK.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 59,
+      "path": "docs/NATIVE_PC_TECH_STACK.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 41,
+      "path": "docs/NATIVE_PC_VERTICAL_SLICE_2026-11-23.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 43,
+      "path": "docs/NATIVE_PORT_GATES_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 14,
+      "path": "docs/NATIVE_TARGET.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_WIN_D3D12_BC4_BC5_GPU_CPU_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 17,
+      "path": "docs/NATIVE_WIN_D3D12_BC_GPU_CPU_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 13,
+      "path": "docs/NATIVE_WIN_DYNAMIC_SEH_UNWIND_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "docs/NATIVE_WIN_PLACEHOLDER64_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 30,
+      "path": "docs/NATIVE_X64_CPU_DISPATCH_2026-11-23.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 21,
+      "path": "docs/PE32_AMD64_EXCEPTION_DIRECTORY_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 15,
+      "path": "docs/PE32_AMD64_XDATA_V1_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 12,
+      "path": "docs/PE32_COMPILED_TLS_PDATA_INTEGRATION_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 25,
+      "path": "docs/PE32_IMPORT_SYMBOLS_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 15,
+      "path": "docs/PE_EXPORT_INTAKE.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 14,
+      "path": "docs/PE_INTAKE.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"confidential\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "docs/PRIMARY_PUBLIC_REFERENCES_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 26,
+      "path": "docs/PRIMARY_PUBLIC_REFERENCES_2026-11-22.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"confidential\"",
+      "file_sha256": null,
+      "line": 14,
+      "path": "docs/PUBLIC_SCOPE.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 14,
+      "path": "docs/PUBLIC_SCOPE.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/SOURCES.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "docs/STATE.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "docs/ANYXBOXX_NATIVE_BUILD_GATE.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 22,
+      "path": "docs/ANYXBOXX_NATIVE_BUILD_GATE.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 35,
+      "path": "docs/ANYXBOXX_NATIVE_BUILD_GATE.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 43,
+      "path": "docs/ANYXBOXX_NATIVE_BUILD_GATE.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "docs/D3D12_RASTER_READBACK_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 36,
+      "path": "docs/GPU_API_INTEGRATION_GATES_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/INPUT_UPSTREAM_REVIEW_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_ABI_GPU_MEMORY_THIRD_PASS_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_ABI_GPU_MEMORY_THIRD_PASS_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "docs/NATIVE_ABI_GPU_MEMORY_THIRD_PASS_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 10,
+      "path": "docs/NATIVE_ABI_GPU_MEMORY_THIRD_PASS_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 20,
+      "path": "docs/NATIVE_ABI_GPU_MEMORY_THIRD_PASS_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "docs/NATIVE_ASSET_PRIORITY_STREAMING_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 29,
+      "path": "docs/NATIVE_ASSET_PRIORITY_STREAMING_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 35,
+      "path": "docs/NATIVE_ASSET_PRIORITY_STREAMING_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "docs/NATIVE_BC1_BC3_TEXTURE_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "docs/NATIVE_BC7_FULL_WARP_DIFFERENTIAL_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 13,
+      "path": "docs/NATIVE_BC7_MODE6_D3D12_ORACLE_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_BC_STREAM_PUBLICATION_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "docs/NATIVE_BC_STREAM_PUBLICATION_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 12,
+      "path": "docs/NATIVE_BC_STREAM_PUBLICATION_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "docs/NATIVE_CPU_CROSSPROCESS_64K_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 34,
+      "path": "docs/NATIVE_FULL_BC7_CPU_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "docs/NATIVE_LINUX_VULKAN.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 19,
+      "path": "docs/NATIVE_PC_ACTION_REMAP_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 18,
+      "path": "docs/NATIVE_PC_BC4_BC5_TEXTURE_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_PC_FRAME_TIMING_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 11,
+      "path": "docs/NATIVE_PC_FRAME_TIMING_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_PC_GPU_SDK_GATES_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 36,
+      "path": "docs/NATIVE_PC_GPU_SDK_GATES_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 36,
+      "path": "docs/NATIVE_PC_GPU_SDK_GATES_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_PC_INPUT_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 54,
+      "path": "docs/NATIVE_PC_INPUT_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_PC_NV12_SURFACE_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_PC_PE_EXCEPTION_TLS_INTEGRATION_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_PC_PE_EXCEPTION_TLS_INTEGRATION_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "docs/NATIVE_PC_PRESENT_CADENCE_BUDGET_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 19,
+      "path": "docs/NATIVE_PC_PRESENT_CADENCE_BUDGET_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 30,
+      "path": "docs/NATIVE_PC_PRESENT_CADENCE_BUDGET_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_PC_RAW_MOUSE_FRAME_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "docs/NATIVE_PC_REMAPPABLE_INPUT_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "docs/NATIVE_PC_REMAPPABLE_INPUT_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 27,
+      "path": "docs/NATIVE_PC_REMAPPABLE_INPUT_2026-11-23.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_PC_SAVE_RECOVERY_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/NATIVE_PC_SAVE_RECOVERY_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 29,
+      "path": "docs/NATIVE_PC_SAVE_RECOVERY_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 31,
+      "path": "docs/NATIVE_PC_SAVE_RECOVERY_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "docs/NATIVE_PC_SDK_API_SUPPORT_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 17,
+      "path": "docs/NATIVE_PC_TCP_LOOPBACK_2026-11-22.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 16,
+      "path": "docs/NATIVE_PC_TECH_STACK.md",
+      "rule_id": "KW-PORTWATCH"
+    }
+  ],
+  "license": "MIT License (MIT)",
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "ProhorovIlja/NativeX-Runtime",
+  "rules": {
+    "CIRC-KEYWORD": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.",
+      "remediation": "If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.",
+      "title": "Circumvention-related term or key format"
+    },
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
+    "KW-PORTWATCH": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (game and publisher names)"
+    },
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
+    },
+    "VENDOR-COPYRIGHT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
+      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
+      "title": "Copyright notice naming another holder"
+    },
+    "VENDOR-LICENSE": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
+      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
+      "title": "License file in a subdirectory"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 0,
+    "circumvention": 3,
+    "dmca": 0,
+    "keywords": 220,
+    "license": 0,
+    "vendor": 3
+  },
+  "suppressed": [],
+  "truncated": {
+    "KW-GLOBAL": 47,
+    "KW-PORTWATCH": 73
+  },
+  "unavailable_since": null
+}

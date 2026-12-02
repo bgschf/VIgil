@@ -1,0 +1,418 @@
+{
+  "analyzed_commit": {
+    "date": "2026-11-26T17:55:42-05:00",
+    "sha": "b3524e6882e514d423c911fba2390100aac805f3"
+  },
+  "branch": "main",
+  "findings": [
+    {
+      "category": "license",
+      "description": "Detected license: MIT License (MIT)",
+      "file_sha256": null,
+      "line": null,
+      "path": "LICENSE",
+      "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 24,
+      "path": "README.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 8,
+      "path": "defs/AcpHal.def",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "defs/d3d11_x.def",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 6,
+      "path": "defs/xg_x.def",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 8,
+      "path": "docs/ERA-GDK-MAPPING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 13,
+      "path": "docs/ERA-GDK-MAPPING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 19,
+      "path": "docs/ERA-GDK-MAPPING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 129,
+      "path": "docs/ERA-GDK-MAPPING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 256,
+      "path": "docs/ERA-GDK-MAPPING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 258,
+      "path": "docs/ERA-GDK-MAPPING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 107,
+      "path": "docs/SCAFFOLDING-NOTES.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 77,
+      "path": "docs/STATUS.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "include/era_to_gdk.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 6,
+      "path": "include/era_to_gdk.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 26,
+      "path": "include/era_to_gdk.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 45,
+      "path": "include/era_to_gdk.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 112,
+      "path": "include/era_to_gdk.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 135,
+      "path": "include/era_to_gdk.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 159,
+      "path": "include/era_to_gdk.h",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 6,
+      "path": "src/era_to_gdk.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 72,
+      "path": "src/era_to_gdk.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 148,
+      "path": "src/era_to_gdk.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 395,
+      "path": "src/era_to_gdk.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 401,
+      "path": "src/era_to_gdk.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 473,
+      "path": "src/era_to_gdk.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 581,
+      "path": "src/era_to_gdk.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 733,
+      "path": "src/era_to_gdk.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 753,
+      "path": "src/era_to_gdk.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 913,
+      "path": "src/hle_registry.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "tests/guest_era.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 31,
+      "path": "tests/guest_era.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 57,
+      "path": "tests/guest_era.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 60,
+      "path": "tests/guest_era.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 61,
+      "path": "tests/guest_era.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 62,
+      "path": "tests/guest_era.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 63,
+      "path": "tests/guest_era.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 64,
+      "path": "tests/guest_era.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 78,
+      "path": "tests/guest_era.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 205,
+      "path": "tests/guest_era.cpp",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 201,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 57,
+      "path": "docs/BOOT182-DIAGNOSIS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 42,
+      "path": "docs/SHADER-PIPELINE-CONFORMANCE.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 193,
+      "path": "docs/SHADER-PIPELINE-PHASE5.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 75,
+      "path": "docs/STATUS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "mesh-translator/README.md",
+      "rule_id": "KW-PORTWATCH"
+    }
+  ],
+  "license": "MIT License (MIT)",
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "SSTGxf/ScarlettCompat",
+  "rules": {
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
+    "KW-PORTWATCH": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (game and publisher names)"
+    },
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 0,
+    "circumvention": 0,
+    "dmca": 0,
+    "keywords": 45,
+    "license": 0,
+    "vendor": 0
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": null
+}

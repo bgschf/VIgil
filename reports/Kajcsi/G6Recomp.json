@@ -1,0 +1,27 @@
+{
+  "analyzed_commit": null,
+  "branch": null,
+  "findings": [],
+  "license": null,
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": "repository not found or not public",
+  "repo": "Kajcsi/G6Recomp",
+  "rules": {},
+  "schema_version": 2,
+  "status": "unavailable",
+  "summary": {
+    "assets": 0,
+    "circumvention": 0,
+    "dmca": 0,
+    "keywords": 0,
+    "license": 0,
+    "vendor": 0
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": "2026-12-02"
+}
