@@ -12,6 +12,8 @@ A finding describes a signal; it does not mean that anything is unlawful.</p>
 <h3><code>{{ rule.id }}</code> {{ rule.title }}</h3>
 <p>{{ rule.description }}</p>
 <p class="meta">{{ rule.rationale }}</p>
+<p class="legal"><strong>Legal context:</strong> {{ rule.legal_basis }}</p>
+{% if rule.remediation %}<p class="legal"><strong>Common remediation:</strong> {{ rule.remediation }}</p>{% endif %}
 </section>
 {% endfor %}
 {% endfor %}

@@ -15,11 +15,12 @@ from jinja2 import Environment, FileSystemLoader, StrictUndefined
 
 from scanner.models import CATEGORIES, CATEGORY_KEYS, NOT_EVALUATED, Finding, safe_text
 
-SCHEMA_VERSION = 1
+SCHEMA_VERSION = 2
 TEMPLATES_DIR = Path(__file__).resolve().parent.parent / "templates"
 DISCLAIMER = (
     "Notice: automated static analysis. This report describes signals that were found; "
-    "it is not a judgment about legality and not legal advice."
+    "it is not a judgment about legality and not legal advice. "
+    "Legal references are general context about U.S. law, not an assessment of this repository."
 )
 
 
@@ -32,7 +33,8 @@ def summary_label(count: int) -> str:
 def build_report(repo: str, status: str, findings: list[Finding], *, reason: str | None = None,
                  unavailable_since: str | None = None, branch: str | None = None,
                  commit: dict | None = None, license: str | None = None,
-                 suppressed: list[tuple[Finding, str]] = (), truncated: dict[str, int] | None = None) -> dict:
+                 suppressed: list[tuple[Finding, str]] = (), truncated: dict[str, int] | None = None,
+                 rule_docs: dict | None = None) -> dict:
     findings = sorted(findings, key=Finding.sort_key)
     truncated = dict(sorted((truncated or {}).items()))
     summary = {key: 0 for key in CATEGORY_KEYS}
@@ -56,6 +58,14 @@ def build_report(repo: str, status: str, findings: list[Finding], *, reason: str
         "findings": [asdict(x) for x in findings],
         "suppressed": [{**asdict(x), "reason": why} for x, why in sorted(suppressed, key=lambda p: p[0].sort_key())],
         "truncated": truncated,
+        "rules": _rule_texts(rule_docs or {}, [f.rule_id for f in findings] + [f.rule_id for f, _ in suppressed]),
+    }
+
+
+def _rule_texts(rule_docs: dict, rule_ids: list[str]) -> dict:
+    return {
+        rule_id: {"title": doc.title, "legal_basis": doc.legal_basis, "remediation": doc.remediation}
+        for rule_id in sorted(set(rule_ids)) if (doc := rule_docs.get(rule_id)) is not None
     }
 
 
@@ -76,18 +86,30 @@ def _env() -> Environment:
 
 
 def view_model(report: dict) -> dict:
-    """Group a report's findings by category for templates (shared by the Markdown and the site)."""
-    by_category = defaultdict(list)
+    """Group a report's findings by category, then by rule (shared by the Markdown and the site)."""
+    texts = report.get("rules") or {}
+    by_rule: dict[str, list[dict]] = defaultdict(list)
     for finding in report["findings"]:
-        by_category[finding["category"]].append(finding)
-    truncated_by_category = defaultdict(list)
-    for finding_rule, extra in report["truncated"].items():
-        category = next(f["category"] for f in report["findings"] if f["rule_id"] == finding_rule)
-        truncated_by_category[category].append((finding_rule, extra))
-    sections = [
-        {"key": key, "title": title, "findings": by_category[key], "truncated": truncated_by_category[key]}
-        for key, title in CATEGORIES if by_category[key]
-    ]
+        by_rule[finding["rule_id"]].append(finding)
+    sections = []
+    for key, title in CATEGORIES:
+        rules = []
+        for rule_id, findings in by_rule.items():
+            if findings[0]["category"] != key:
+                continue
+            doc = texts.get(rule_id, {})
+            extra = report["truncated"].get(rule_id, 0)
+            rules.append({
+                "id": rule_id,
+                "title": doc.get("title") or rule_id,
+                "legal_basis": doc.get("legal_basis"),
+                "remediation": doc.get("remediation"),
+                "count": len(findings) + extra,
+                "findings": findings,
+                "truncated": extra,
+            })
+        if rules:
+            sections.append({"key": key, "title": title, "rules": rules})
     return {"r": report, "categories": CATEGORIES, "sections": sections}
 
 

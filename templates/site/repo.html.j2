@@ -29,14 +29,20 @@
 <h2>Details</h2>
 {% for s in sections %}
 <h3>{{ s.title }}</h3>
+{% for rule in s.rules %}
+<section class="rule-block">
+<h4>{{ rule.title }} <code>{{ rule.id }}</code> <span class="meta">— {{ summary_label(rule.count) }}</span></h4>
+{% if rule.legal_basis %}<p class="legal"><strong>Legal context:</strong> {{ rule.legal_basis }}</p>{% endif %}
+{% if rule.remediation %}<p class="legal"><strong>Common remediation:</strong> {{ rule.remediation }}</p>{% endif %}
+<p class="meta"><a href="../../methodology.html#{{ rule.id | lower }}">About this rule</a></p>
 <ul class="findings">
-{% for f in s.findings %}
-<li><code>{{ f.rule_id }}</code>
-{% if f.category != "dmca" and f.path is not none %} <code>{{ f.path }}{% if f.line %}:{{ f.line }}{% endif %}</code>{% endif %}
- — {{ f.description }} <a href="../../methodology.html#{{ f.rule_id | lower }}">about this rule</a></li>
+{% for f in rule.findings %}
+<li>{% if f.category != "dmca" and f.path is not none %}<code>{{ f.path }}{% if f.line %}:{{ f.line }}{% endif %}</code> — {% endif %}{{ f.description }}</li>
 {% endfor %}
-{% for rule_id, extra in s.truncated %}<li>… and {{ extra }} more occurrences of <code>{{ rule_id }}</code></li>{% endfor %}
+{% if rule.truncated %}<li>… and {{ rule.truncated }} more occurrences</li>{% endif %}
 </ul>
+</section>
+{% endfor %}
 {% endfor %}
 {% endif %}
 

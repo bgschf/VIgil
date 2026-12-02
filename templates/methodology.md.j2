@@ -19,6 +19,12 @@ _This file is generated from `rules/catalog.yml`._
 
 {{ rule.rationale }}
 
+Legal context: {{ rule.legal_basis }}
+
+{% if rule.remediation %}
+Common remediation: {{ rule.remediation }}
+
+{% endif %}
 {% endfor %}
 {% endfor %}
 ## Not evaluated

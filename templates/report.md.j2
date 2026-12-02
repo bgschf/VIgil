@@ -35,13 +35,27 @@ Unavailable since: {{ r.unavailable_since }}
 {% for s in sections %}
 ### {{ s.title }}
 
-{% for f in s.findings %}
-- `{{ f.rule_id }}` — {{ location(f) }}{{ f.description }} ([about this rule](../../docs/methodology.md#{{ f.rule_id | lower }}))
-{% endfor %}
-{% for rule_id, extra in s.truncated %}
-- … and {{ extra }} more occurrences of `{{ rule_id }}`
-{% endfor %}
+{% for rule in s.rules %}
+#### {{ rule.title }} (`{{ rule.id }}`) — {{ summary_label(rule.count) }}
 
+{% if rule.legal_basis %}
+Legal context: {{ rule.legal_basis }}
+
+{% endif %}
+{% if rule.remediation %}
+Common remediation: {{ rule.remediation }}
+
+{% endif %}
+[About this rule](../../docs/methodology.md#{{ rule.id | lower }})
+
+{% for f in rule.findings %}
+- {{ location(f) }}{{ f.description }}
+{% endfor %}
+{% if rule.truncated %}
+- … and {{ rule.truncated }} more occurrences
+{% endif %}
+
+{% endfor %}
 {% endfor %}
 {% endif %}
 {% if r.suppressed %}

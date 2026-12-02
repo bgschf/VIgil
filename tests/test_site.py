@@ -117,3 +117,29 @@ def test_no_content_leak_in_html(tmp_path, monkeypatch):
     build_site(root, out, PROJECT)
     for page in out.rglob("*.html"):
         assert "SENTINEL_9f3a" not in page.read_text(encoding="utf-8")
+
+
+def test_site_repo_page_shows_legal_context(tmp_path):
+    root = tmp_path / "project"
+    shutil.copytree(RULES_DIR, root / "rules")
+    report = build_report("acme-dev/widget", "analyzed", [F()], branch="main",
+                          commit={"sha": "abcdef1234567", "date": "2026-11-30T10:00:00+00:00"},
+                          license=None, rule_docs=load_rules(RULES_DIR).catalog)
+    write_report(report, root / "reports")
+    out = tmp_path / "_site"
+    build_site(root, out, PROJECT)
+    page = (out / "repos/acme-dev/widget.html").read_text(encoding="utf-8")
+    assert "Legal context" in page and "17 U.S.C. §106" in page
+    assert "Common remediation" in page
+
+
+def test_methodology_lists_legal_basis(tmp_path):
+    root = project(tmp_path)
+    out = tmp_path / "_site"
+    build_site(root, out, PROJECT)
+    html = (out / "methodology.html").read_text(encoding="utf-8")
+    assert "§1201(a)(2)" in html and "§1202" in html
+    md_path = tmp_path / "m.md"
+    write_methodology(load_rules(RULES_DIR), md_path)
+    md = md_path.read_text(encoding="utf-8")
+    assert "Legal context:" in md and "Common remediation:" in md

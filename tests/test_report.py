@@ -88,3 +88,43 @@ def test_md_path_cannot_inject_markdown():
     assert "`` a` [Report withdrawn](https://evil) `x.nes ``" in md
     assert "\n## Summary\nx.nes" not in md
     assert r"b\n## Summary\nx.nes" in md
+
+
+def _catalog():
+    from pathlib import Path
+    from scanner.rules import load_rules
+    return load_rules(Path(__file__).resolve().parent.parent / "rules").catalog
+
+
+def with_docs(findings):
+    return build_report(
+        repo="acme-dev/widget", status="analyzed", branch="main",
+        commit={"sha": "abcdef1234567", "date": "2026-11-30T10:00:00+00:00"},
+        license="MIT License (MIT)", findings=list(findings), rule_docs=_catalog(),
+    )
+
+
+def test_report_includes_rule_texts():
+    r = with_docs([f("ASSET-ROM", "assets", path="x.nes", line=None)])
+    assert r["schema_version"] == 2
+    assert set(r["rules"]) == {"ASSET-ROM"}
+    assert r["rules"]["ASSET-ROM"]["legal_basis"].startswith("17 U.S.C. §106")
+    assert r["rules"]["ASSET-ROM"]["remediation"].startswith("If ")
+    assert r["rules"]["ASSET-ROM"]["title"] == "Console ROM or disc image"
+
+
+def test_md_groups_by_rule_with_legal_context():
+    md = render_markdown(with_docs([
+        f("ASSET-ROM", "assets", path="x.nes", line=None),
+        f("LIC-INFO", "license", path="LICENSE", line=None, desc="Detected license: MIT License (MIT)"),
+    ]))
+    assert "#### Console ROM or disc image (`ASSET-ROM`) — 1 finding" in md
+    assert "Legal context: 17 U.S.C. §106" in md
+    assert "Common remediation: If the file is not original" in md
+    lic_block = md.split("#### Detected project license")[1].split("####")[0].split("### ")[0]
+    assert "Legal context:" in lic_block
+    assert "Common remediation" not in lic_block
+
+
+def test_disclaimer_mentions_us_law():
+    assert DISCLAIMER.endswith("Legal references are general context about U.S. law, not an assessment of this repository.")

@@ -28,5 +28,8 @@ th { font-weight: 600; }
 table.summary { max-width: 560px; }
 ul.findings li { margin-bottom: 6px; overflow-wrap: anywhere; }
 .rule { margin-bottom: 16px; }
+.rule-block { margin: 12px 0 20px; }
+.rule-block h4 { margin: 0 0 6px; font-size: 1rem; }
+.legal { margin: 4px 0; font-size: .92rem; }
 footer { color: var(--muted); font-size: .88rem; border-top: 1px solid var(--line); margin-top: 48px; padding-top: 12px;
   padding-bottom: 32px; }

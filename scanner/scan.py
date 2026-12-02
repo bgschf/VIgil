@@ -65,7 +65,7 @@ def scan_repo(entry: RepoEntry, client, rules: Rules, dmca: DmcaIndex | None, wo
                           rules=rules, dmca=dmca)
         findings, _ = apply_ignores(_run(UNAVAILABLE_DETECTORS, ctx), entry.ignore)
         return build_report(entry.repo, "unavailable", findings, reason="repository not found or not public",
-                            unavailable_since=since or today)
+                            rule_docs=rules.catalog,                             unavailable_since=since or today)
     if meta.size_kb > max_size_mb * 1024:
         return build_report(entry.repo, "error", [], reason=f"exceeds size limit of {max_size_mb} MB")
 
@@ -85,7 +85,7 @@ def scan_repo(entry: RepoEntry, client, rules: Rules, dmca: DmcaIndex | None, wo
     license_text = f"{meta.license_name} ({meta.license_spdx})" if meta.license_spdx else None
     return build_report(entry.repo, "analyzed", findings, branch=meta.default_branch,
                         commit={"sha": sha, "date": date}, license=license_text,
-                        suppressed=suppressed, truncated=truncated)
+                        suppressed=suppressed, truncated=truncated, rule_docs=rules.catalog)
 
 
 def _read_json(path: Path) -> dict | None:
