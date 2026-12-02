@@ -100,3 +100,9 @@ def test_legal_texts_reviewed_wording():
     assert "copyright owner" in catalog["LIC-NONE"].legal_basis
     assert "entirely" not in catalog["LIC-UNRECOGNIZED"].legal_basis
     assert "§1202" in catalog["VENDOR-LICENSE"].legal_basis
+
+
+def test_lic_info_is_informational():
+    catalog = load_rules(RULES_DIR).catalog
+    assert catalog["LIC-INFO"].informational is True
+    assert [r for r, doc in catalog.items() if doc.informational] == ["LIC-INFO"]

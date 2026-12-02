@@ -36,7 +36,7 @@ Unavailable since: {{ r.unavailable_since }}
 ### {{ s.title }}
 
 {% for rule in s.rules %}
-#### {{ rule.title }} (`{{ rule.id }}`) — {{ summary_label(rule.count) }}
+#### {{ rule.title }} (`{{ rule.id }}`) — {{ 'informational' if rule.informational else summary_label(rule.count) }}
 
 {% if rule.legal_basis %}
 Legal context: {{ rule.legal_basis }}

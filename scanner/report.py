@@ -37,13 +37,17 @@ def build_report(repo: str, status: str, findings: list[Finding], *, reason: str
                  rule_docs: dict | None = None) -> dict:
     findings = sorted(findings, key=Finding.sort_key)
     truncated = dict(sorted((truncated or {}).items()))
+    rule_docs = rule_docs or {}
+    informational = {rule_id for rule_id, doc in rule_docs.items() if doc.informational}
     summary = {key: 0 for key in CATEGORY_KEYS}
     rule_category = {}
     for finding in findings:
-        summary[finding.category] += 1
         rule_category[finding.rule_id] = finding.category
+        if finding.rule_id not in informational:
+            summary[finding.category] += 1
     for rule_id, extra in truncated.items():
-        summary[rule_category[rule_id]] += extra
+        if rule_id not in informational:
+            summary[rule_category[rule_id]] += extra
     return {
         "schema_version": SCHEMA_VERSION,
         "repo": repo,
@@ -58,13 +62,14 @@ def build_report(repo: str, status: str, findings: list[Finding], *, reason: str
         "findings": [asdict(x) for x in findings],
         "suppressed": [{**asdict(x), "reason": why} for x, why in sorted(suppressed, key=lambda p: p[0].sort_key())],
         "truncated": truncated,
-        "rules": _rule_texts(rule_docs or {}, [f.rule_id for f in findings] + [f.rule_id for f, _ in suppressed]),
+        "rules": _rule_texts(rule_docs, [f.rule_id for f in findings] + [f.rule_id for f, _ in suppressed]),
     }
 
 
 def _rule_texts(rule_docs: dict, rule_ids: list[str]) -> dict:
     return {
-        rule_id: {"title": doc.title, "legal_basis": doc.legal_basis, "remediation": doc.remediation}
+        rule_id: {"title": doc.title, "legal_basis": doc.legal_basis, "remediation": doc.remediation,
+                  "informational": doc.informational}
         for rule_id in sorted(set(rule_ids)) if (doc := rule_docs.get(rule_id)) is not None
     }
 
@@ -104,6 +109,7 @@ def view_model(report: dict) -> dict:
                 "title": doc.get("title") or rule_id,
                 "legal_basis": doc.get("legal_basis"),
                 "remediation": doc.get("remediation"),
+                "informational": doc.get("informational") is True,
                 "count": len(findings) + extra,
                 "findings": findings,
                 "truncated": extra,

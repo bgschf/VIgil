@@ -128,3 +128,22 @@ def test_md_groups_by_rule_with_legal_context():
 
 def test_disclaimer_mentions_us_law():
     assert DISCLAIMER.endswith("Legal references are general context about U.S. law, not an assessment of this repository.")
+
+
+def test_summary_excludes_informational():
+    r = with_docs([f("LIC-INFO", "license", path="LICENSE", line=None, desc="Detected license: MIT License (MIT)"),
+                   f("ASSET-ROM", "assets", path="x.nes", line=None)])
+    assert r["summary"]["license"] == 0
+    assert r["summary"]["assets"] == 1
+    assert [x["rule_id"] for x in r["findings"]] == ["LIC-INFO", "ASSET-ROM"]
+
+
+def test_informational_flag_in_rule_texts():
+    r = with_docs([f("LIC-INFO", "license", path="LICENSE", line=None)])
+    assert r["rules"]["LIC-INFO"]["informational"] is True
+
+
+def test_informational_block_heading():
+    md = render_markdown(with_docs([f("LIC-INFO", "license", path="LICENSE", line=None, desc="Detected license: MIT")]))
+    assert "#### Detected project license (`LIC-INFO`) — informational" in md
+    assert "| Project license | Nothing found |" in md

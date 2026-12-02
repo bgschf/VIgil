@@ -31,7 +31,7 @@
 <h3>{{ s.title }}</h3>
 {% for rule in s.rules %}
 <section class="rule-block">
-<h4>{{ rule.title }} <code>{{ rule.id }}</code> <span class="meta">— {{ summary_label(rule.count) }}</span></h4>
+<h4>{{ rule.title }} <code>{{ rule.id }}</code> <span class="meta">— {{ "informational" if rule.informational else summary_label(rule.count) }}</span></h4>
 {% if rule.legal_basis %}<p class="legal"><strong>Legal context:</strong> {{ rule.legal_basis }}</p>{% endif %}
 {% if rule.remediation %}<p class="legal"><strong>Common remediation:</strong> {{ rule.remediation }}</p>{% endif %}
 <p class="meta"><a href="../../methodology.html#{{ rule.id | lower }}">About this rule</a></p>

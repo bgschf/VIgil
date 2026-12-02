@@ -20,6 +20,7 @@ class RuleDoc:
     rationale: str
     legal_basis: str
     remediation: str | None
+    informational: bool = False  # listed in reports, never counted as a finding
 
 
 @dataclass(frozen=True)
@@ -70,6 +71,7 @@ def load_rules(rules_dir: Path) -> Rules:
             rationale=str(raw["rationale"]).strip(),
             legal_basis=str(raw["legal_basis"]).strip(),
             remediation=str(raw["remediation"]).strip() if raw.get("remediation") else None,
+            informational=raw.get("informational") is True,
         )
 
     assets = []

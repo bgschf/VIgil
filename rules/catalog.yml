@@ -2,10 +2,12 @@
 # Wording must stay descriptive and neutral: describe what was found, never judge it.
 #   legal_basis  (required) relevant U.S. provision as general context, never an assessment.
 #   remediation  (optional) must start with "If " so it never presumes anything about the repository.
+#   informational (optional) true = shown in reports but never counted as a finding.
 
 rules:
   LIC-INFO:
     category: license
+    informational: true
     title: Detected project license
     description: The license that GitHub detected for this repository.
     rationale: >
