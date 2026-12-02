@@ -1,0 +1,9 @@
+# VIgil — list of approved repositories.
+# Only the maintainer edits this file. See README.md for the format.
+
+# Owner notification Issues. Keep false until the project is fully working.
+notifications_enabled: false
+
+max_repo_size_mb: 1000
+
+repos: []
