@@ -6,6 +6,9 @@ body:
   - type: markdown
     attributes:
       value: |
+        Projects tracked by PortWatch VI (https://portwatch-vi.xyz) are added automatically through the daily
+        sync pull request; use this form only for other repositories.
+
         VIgil publishes neutral, automated static-analysis reports. Requests are reviewed manually by the
         maintainer, and approval is not guaranteed. Reports describe what automated rules found; they are not a
         judgment about legality and not legal advice.

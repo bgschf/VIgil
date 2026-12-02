@@ -87,3 +87,14 @@ def test_cli_sync_error_exits_nonzero(monkeypatch, tmp_path):
     with pytest.raises(SystemExit) as exc:
         cli.main(["sync", "--body-file", str(tmp_path / "b.md")])
     assert exc.value.code == 1
+
+
+def test_sync_workflow_valid():
+    text = (ROOT / ".github/workflows/sync.yml").read_text(encoding="utf-8")
+    wf = yaml.safe_load(text)
+    triggers = wf[True] if True in wf else wf["on"]
+    assert "schedule" in triggers and "workflow_dispatch" in triggers
+    assert wf["permissions"]["pull-requests"] == "write"
+    assert wf["permissions"]["contents"] == "write"
+    for needle in ("python -m scanner sync", "gh pr create", "gh pr edit", "sync/portwatch"):
+        assert needle in text

@@ -26,6 +26,23 @@ For each repository, VIgil clones the current state of the default branch and re
 
 Not evaluated: copied snippets, dependency licenses, and anything that needs human judgment (fair use, ownership).
 
+Each rule in a report carries a short **legal context** (the relevant provision of U.S. copyright law, such as
+17 U.S.C. §512, §1201 or §1202) and, where it makes sense, a **common remediation** phrased conditionally
+("If …"). These are the same for every repository and are general context, not an assessment of the repository.
+
+## Where the list comes from
+
+The repositories are the projects and tools tracked by [PortWatch VI](https://portwatch-vi.xyz/). Every day a
+workflow reads PortWatch VI's public tracker and, if the list changed, opens (or updates) a pull request that
+updates [`portwatch.yml`](portwatch.yml). **Nothing is added or removed until the maintainer merges that pull
+request.**
+
+- Included: tracked and watchlist projects, and toolkit repositories.
+- Never included: candidates not yet accepted by PortWatch VI, ignored repositories, and repositories PortWatch VI
+  flags as malware.
+- `portwatch.yml` is generated; do not edit it by hand. To tune a PortWatch repository (keywords, exceptions,
+  notifications), add an entry for it in `repos.yml`, which takes precedence.
+
 Reports list the rule, the file path and line, and a file hash where useful. **They never reproduce file contents.**
 Each rule is described in the [methodology](docs/methodology.md).
 
@@ -34,7 +51,8 @@ Reports are only rewritten when findings or the analyzed commit change, so the g
 
 ## Requesting inclusion, corrections or removal
 
-- **Inclusion:** open an [inclusion request](../../issues/new?template=inclusion-request.yml). The maintainer
+- **Inclusion:** projects tracked by PortWatch VI are added through the sync pull request. For other
+  repositories, open an [inclusion request](../../issues/new?template=inclusion-request.yml); the maintainer
   reviews every request manually.
 - **Corrections or removal:** open a [dispute or removal request](../../issues/new?template=dispute-or-removal.yml).
 
@@ -62,8 +80,13 @@ Suppressed findings remain visible in the report, with the reason.
 
 ### Schedule
 
-The workflow in [`.github/workflows/scan.yml`](.github/workflows/scan.yml) runs daily at 06:17 UTC and can be run
-manually from the Actions tab. Each run commits `status.json`, which keeps the scheduled workflow active.
+- [`.github/workflows/sync.yml`](.github/workflows/sync.yml) runs daily at 05:47 UTC and proposes list changes as a
+  pull request from the `sync/portwatch` branch. It needs *Settings → Actions → General → Allow GitHub Actions to
+  create and approve pull requests*.
+- [`.github/workflows/scan.yml`](.github/workflows/scan.yml) runs daily at 06:17 UTC. Each run commits `status.json`,
+  which keeps the scheduled workflows active.
+
+Both can be run manually from the Actions tab.
 
 ### Owner notifications
 

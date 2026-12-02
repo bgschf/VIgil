@@ -1,0 +1,58 @@
+name: VIgil PortWatch sync
+
+# Proposes changes to the scanned repository list as a pull request.
+# Merging the pull request is the maintainer's approval.
+
+on:
+  schedule:
+    - cron: "47 5 * * *"   # daily, before the 06:17 UTC scan
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      # Fails (and proposes nothing) when the tracker is unreachable, malformed, empty or implausibly large.
+      - name: Update portwatch.yml from the tracker
+        run: python -m scanner sync --body-file "$RUNNER_TEMP/body.md"
+
+      - name: Open or update the sync pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain portwatch.yml)" ]; then
+            echo "No changes to propose."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -C sync/portwatch
+          git add portwatch.yml
+          git commit -m "chore: sync repository list from PortWatch VI"
+          git push --force origin sync/portwatch
+          if [ "$(gh pr list --head sync/portwatch --state open --json number --jq length)" != "0" ]; then
+            gh pr edit sync/portwatch --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh pr create --base main --head sync/portwatch \
+              --title "Sync repository list from PortWatch VI ($(date -u +%F))" \
+              --body-file "$RUNNER_TEMP/body.md"
+          fi
