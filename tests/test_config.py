@@ -77,3 +77,39 @@ def test_quoted_boolean_rejected(tmp_path):
         load_config(write(tmp_path, 'notifications_enabled: "false"\nrepos: []\n'))
     with pytest.raises(ConfigError):
         load_config(write(tmp_path, 'repos:\n  - {repo: a/b, added: x, notify: "no"}\n'))
+
+
+def write_pw(tmp_path, text):
+    p = tmp_path / "portwatch.yml"
+    p.write_text(text, encoding="utf-8")
+    return p
+
+
+def test_portwatch_entries_merged(tmp_path):
+    pw = write_pw(tmp_path, "repos:\n  - {repo: pw/one, added: 2026-12-01, portwatch: effort/tracked}\n")
+    cfg = load_config(write(tmp_path, "repos:\n  - {repo: man/two, added: x}\n"), pw)
+    assert [e.repo for e in cfg.repos] == ["pw/one", "man/two"]
+    assert cfg.repos[0].added == "2026-12-01"
+
+
+def test_repos_yml_overrides_portwatch_entry(tmp_path):
+    pw = write_pw(tmp_path, "repos:\n  - {repo: PW/One, added: 2026-12-01}\n  - {repo: pw/three, added: y}\n")
+    cfg = load_config(write(tmp_path, "repos:\n  - {repo: pw/one, added: x, keywords: [Foo]}\n"), pw)
+    assert [e.repo for e in cfg.repos] == ["pw/one", "pw/three"]
+    assert cfg.repos[0].keywords == ("Foo",)
+
+
+def test_missing_portwatch_file_ok(tmp_path):
+    cfg = load_config(write(tmp_path, "repos:\n  - {repo: a/b, added: x}\n"), tmp_path / "nope.yml")
+    assert [e.repo for e in cfg.repos] == ["a/b"]
+
+
+def test_duplicate_inside_portwatch_raises(tmp_path):
+    pw = write_pw(tmp_path, "repos:\n  - {repo: a/b, added: x}\n  - {repo: A/B, added: y}\n")
+    with pytest.raises(ConfigError):
+        load_config(write(tmp_path, "repos: []\n"), pw)
+
+
+def test_portwatch_cannot_set_top_level_settings(tmp_path):
+    pw = write_pw(tmp_path, "notifications_enabled: true\nrepos: []\n")
+    assert load_config(write(tmp_path, "repos: []\n"), pw).notifications_enabled is False

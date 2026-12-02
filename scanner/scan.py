@@ -114,7 +114,7 @@ def _remove_unlisted_reports(reports_dir: Path, listed: set[str]) -> None:
 
 def run_scan(root: Path, client, dmca_dir: Path | None, now: str) -> dict:
     root = Path(root)
-    config = load_config(root / "repos.yml")
+    config = load_config(root / "repos.yml", root / "portwatch.yml")
     rules = load_rules(root / "rules")
     dmca = DmcaIndex.load(dmca_dir) if dmca_dir else None
     reports_dir = root / "reports"

@@ -32,7 +32,7 @@ def _record(notified_at, issue_url, error) -> dict:
 
 def notify_owners(root: Path, client, site_url: str, project_repo: str, now: str) -> dict:
     root = Path(root)
-    config = load_config(root / "repos.yml")
+    config = load_config(root / "repos.yml", root / "portwatch.yml")
     status_path = root / "status.json"
     status = json.loads(status_path.read_text(encoding="utf-8")) if status_path.exists() else {}
     notifications = dict(status.get("notifications") or {})

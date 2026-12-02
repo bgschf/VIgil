@@ -48,17 +48,29 @@ def _entry(raw: dict) -> RepoEntry:
     )
 
 
-def load_config(path: Path) -> Config:
+def _load_entries(path: Path) -> tuple[dict, list[RepoEntry]]:
     data = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
-    repos = tuple(_entry(r) for r in data.get("repos") or ())
+    entries = [_entry(r) for r in data.get("repos") or ()]
     seen: set[str] = set()
-    for entry in repos:
+    for entry in entries:
         key = entry.repo.lower()
         if key in seen:
-            raise ConfigError(f"duplicate repository: {entry.repo}")
+            raise ConfigError(f"duplicate repository in {Path(path).name}: {entry.repo}")
         seen.add(key)
+    return data, entries
+
+
+def load_config(path: Path, portwatch_path: Path | None = None) -> Config:
+    """repos.yml merged over the generated portwatch.yml; settings come from repos.yml only."""
+    data, manual = _load_entries(path)
+    merged: dict[str, RepoEntry] = {}
+    if portwatch_path is not None and Path(portwatch_path).exists():
+        for entry in _load_entries(portwatch_path)[1]:
+            merged[entry.repo.lower()] = entry
+    for entry in manual:  # a repos.yml entry replaces the PortWatch one in place
+        merged[entry.repo.lower()] = entry
     return Config(
         max_repo_size_mb=int(data.get("max_repo_size_mb", 1000)),
-        repos=repos,
+        repos=tuple(merged.values()),
         notifications_enabled=_bool(data.get("notifications_enabled"), False, "notifications_enabled"),
     )

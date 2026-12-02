@@ -233,3 +233,14 @@ def test_write_failure_does_not_stop_run(project, fixture_sources, tmp_path, mon
     status = run_scan(root, FakeClient({"a/one": meta("a/one"), "b/two": meta("b/two")}), dmca, now="2026-12-02T00:00:00Z")
     assert status["results"]["b/two"] == "analyzed"
     assert status["results"]["a/one"] == "error"
+
+
+def test_run_scan_uses_portwatch_list(project, fixture_sources, tmp_path):
+    root, dmca = project
+    src = tmp_path / "src"
+    write(src, "README.md", "hi")
+    fixture_sources["pw/one"] = src
+    (root / "repos.yml").write_text("repos: []\n", encoding="utf-8")
+    (root / "portwatch.yml").write_text("repos:\n  - {repo: pw/one, added: x}\n", encoding="utf-8")
+    status = run_scan(root, FakeClient({"pw/one": meta("pw/one")}), dmca, now="2026-12-02T00:00:00Z")
+    assert status["results"] == {"pw/one": "analyzed"}
