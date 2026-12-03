@@ -39,9 +39,6 @@ repos:
   - repo: californiaAlmonds/OpenScarlett
     added: 2026-12-02
     portwatch: effort/watchlist
-  - repo: codefloe.com/TrustNo1/Darner
-    added: 2026-12-03
-    portwatch: lab
   - repo: composerdemon-design/HITMAN-V7
     added: 2026-12-03
     portwatch: lab
