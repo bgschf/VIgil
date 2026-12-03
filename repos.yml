@@ -1,8 +1,8 @@
 # VIgil — list of approved repositories.
 # Only the maintainer edits this file. See README.md for the format.
 
-# Owner notification Issues. Keep false until the project is fully working.
-notifications_enabled: false
+# Owner notification Issues (one per repository, never repeated while open). Needs the NOTIFY_TOKEN secret.
+notifications_enabled: true
 
 max_repo_size_mb: 1000
 

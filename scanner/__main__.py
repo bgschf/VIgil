@@ -13,7 +13,7 @@ from scanner.notify import notify_owners
 from scanner.rules import load_rules
 from scanner.scan import run_scan
 from scanner.site import build_site, write_methodology
-from scanner.sync import SyncError, fetch_tracker, sync_portwatch, pr_body
+from scanner.sync import SyncError, fetch_lab, fetch_tracker, sync_portwatch, pr_body
 
 
 def _now() -> str:
@@ -37,7 +37,7 @@ def main(argv: list[str] | None = None) -> None:
     site = sub.add_parser("site", help="build the static site")
     site.add_argument("--out", type=Path, default=Path("_site"))
     sub.add_parser("methodology", help="regenerate docs/methodology.md")
-    sync = sub.add_parser("sync", help="update portwatch.yml from the PortWatch VI tracker")
+    sync = sub.add_parser("sync", help="update portwatch.yml from PortWatch VI (tracker and Lab builds)")
     sync.add_argument("--body-file", type=Path, required=True, help="where to write the pull request body")
     args = parser.parse_args(argv)
 
@@ -52,7 +52,7 @@ def main(argv: list[str] | None = None) -> None:
         build_site(root, args.out, os.environ.get("GITHUB_REPOSITORY", ""))
     elif args.command == "sync":
         try:
-            result = sync_portwatch(root, fetch_tracker(), _now()[:10])
+            result = sync_portwatch(root, fetch_tracker(), _now()[:10], fetch_lab())
         except SyncError as exc:
             print(f"[VIgil] sync failed: {exc}")
             sys.exit(1)

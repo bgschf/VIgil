@@ -69,7 +69,8 @@ def test_workflow_rebases_before_push_and_always_commits_log():
 def test_cli_sync_unchanged_writes_no_body(monkeypatch, tmp_path, capsys):
     from scanner.sync import SyncResult
     monkeypatch.setattr(cli, "fetch_tracker", lambda: {"efforts": []})
-    monkeypatch.setattr(cli, "sync_portwatch", lambda root, tracker, today: SyncResult([], [], [], False))
+    monkeypatch.setattr(cli, "fetch_lab", lambda: {"builds": {}})
+    monkeypatch.setattr(cli, "sync_portwatch", lambda root, tracker, today, lab: SyncResult())
     body = tmp_path / "body.md"
     cli.main(["sync", "--body-file", str(body)])
     assert not body.exists()

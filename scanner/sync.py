@@ -1,4 +1,5 @@
-"""Generate portwatch.yml from the PortWatch VI tracker. Changes reach main only through a reviewed pull request."""
+"""Generate portwatch.yml from PortWatch VI (tracker and Lab builds). Changes reach main only through a reviewed
+pull request."""
 
 from __future__ import annotations
 
@@ -12,6 +13,8 @@ import yaml
 from scanner.config import REPO_RE
 
 TRACKER_URL = "https://portwatch-vi.xyz/data/tracker.json"
+# PortWatch Lab builds: the race and main progress bar on the PortWatch VI home page.
+LAB_URL = "https://portwatch-vi.xyz/data/community.json"
 MAX_REPOS = 300
 # A sync may remove at most this many entries, or this share of them, whichever is larger.
 MAX_REMOVALS = 10
@@ -30,6 +33,7 @@ class SyncResult:
     added: list[tuple[str, str, str]] = field(default_factory=list)  # (repo, PortWatch category, name)
     removed: list[str] = field(default_factory=list)
     skipped: list[str] = field(default_factory=list)
+    flagged: list[str] = field(default_factory=list)  # listed by PortWatch but flagged by it, so not proposed
     changed: bool = False
 
 
@@ -54,12 +58,22 @@ def _repo_of(item) -> str | None:
     return _normalize(item.get("repo") if isinstance(item, dict) else item)
 
 
-def select_repos(tracker: dict) -> tuple[dict[str, dict], list[str]]:
+def _lab_builds(lab) -> list[dict]:
+    if lab is None:
+        return []
+    builds = lab.get("builds") if isinstance(lab, dict) else None
+    if not isinstance(builds, dict) or not all(isinstance(b, dict) for b in builds.values()):
+        raise SyncError("the Lab builds list has an unexpected shape; refusing to sync")
+    return list(builds.values())
+
+
+def select_repos(tracker: dict, lab: dict | None = None) -> tuple[dict[str, dict], list[str], list[str]]:
+    """(selected repos, invalid names skipped, flagged repos left out).
+
+    Sources are what PortWatch VI shows on its site: efforts, tools and Lab builds. Being in `candidates` or
+    `ignored` (the scout's queues) does not remove an explicitly listed repo; only `flagged` does.
+    """
     excluded = set()
-    for key in ("ignored", "candidates"):
-        for item in tracker.get(key) or ():
-            if (repo := _repo_of(item)):
-                excluded.add(repo.lower())
     # The flagged list is the malware filter: an unexpected shape must stop the sync, not silently exclude nothing.
     flagged = tracker.get("flagged") or []
     if not isinstance(flagged, list) or not all(isinstance(g, dict) for g in flagged):
@@ -78,9 +92,11 @@ def select_repos(tracker: dict) -> tuple[dict[str, dict], list[str]]:
 
     sources = [(e, f"effort/{_slug(e.get('tier'))}") for e in efforts]
     sources += [(t, "tool") for t in tracker.get("tools") or () if isinstance(t, dict)]
+    sources += [(b, "lab") for b in _lab_builds(lab)]
     selected: dict[str, dict] = {}
     seen: set[str] = set()
     skipped: list[str] = []
+    flagged_hits: list[str] = []
     for item, category in sources:
         raw = item.get("repo")
         if not raw:
@@ -89,11 +105,14 @@ def select_repos(tracker: dict) -> tuple[dict[str, dict], list[str]]:
         if repo is None:
             skipped.append(str(raw))
             continue
-        if repo.lower() in excluded or repo.lower() in seen:
+        if repo.lower() in seen:
             continue
         seen.add(repo.lower())
+        if repo.lower() in excluded:
+            flagged_hits.append(repo.lower())
+            continue
         selected[repo] = {"portwatch": category, "name": str(item.get("name") or "")}
-    return selected, skipped
+    return selected, skipped, sorted(flagged_hits)
 
 
 def _render(entries: list[dict]) -> str:
@@ -103,8 +122,8 @@ def _render(entries: list[dict]) -> str:
     return "\n".join(lines) + "\n"
 
 
-def sync_portwatch(root: Path, tracker: dict, today: str) -> SyncResult:
-    selected, skipped = select_repos(tracker)
+def sync_portwatch(root: Path, tracker: dict, today: str, lab: dict | None = None) -> SyncResult:
+    selected, skipped, flagged = select_repos(tracker, lab)
     if not selected:
         raise SyncError("the tracker produced no repositories; refusing to propose removing every repository")
     if len(selected) > MAX_REPOS:
@@ -114,7 +133,7 @@ def sync_portwatch(root: Path, tracker: dict, today: str) -> SyncResult:
     old_text = path.read_text(encoding="utf-8") if path.exists() else ""
     existing = {str(e["repo"]).lower(): e for e in (yaml.safe_load(old_text) or {}).get("repos") or ()}
 
-    entries, result = [], SyncResult(skipped=skipped)
+    entries, result = [], SyncResult(skipped=skipped, flagged=flagged)
     for repo in sorted(selected, key=str.lower):
         previous = existing.get(repo.lower())
         if previous is None:
@@ -135,26 +154,38 @@ def sync_portwatch(root: Path, tracker: dict, today: str) -> SyncResult:
     return result
 
 
-def fetch_tracker(url: str = TRACKER_URL, session=None) -> dict:
+def _fetch_json(url: str, what: str, session) -> object:
     session = session or requests
     try:
         resp = session.get(url, timeout=60)
     except requests.RequestException as exc:
-        raise SyncError(f"could not fetch the tracker ({type(exc).__name__})") from exc
+        raise SyncError(f"could not fetch the {what} ({type(exc).__name__})") from exc
     if resp.status_code != 200:
-        raise SyncError(f"the tracker returned HTTP {resp.status_code}")
+        raise SyncError(f"the {what} returned HTTP {resp.status_code}")
     try:
-        data = resp.json()
+        return resp.json()
     except ValueError as exc:
-        raise SyncError("the tracker is not valid JSON") from exc
+        raise SyncError(f"the {what} is not valid JSON") from exc
+
+
+def fetch_tracker(url: str = TRACKER_URL, session=None) -> dict:
+    data = _fetch_json(url, "tracker", session)
     if not isinstance(data, dict) or not isinstance(data.get("efforts"), list):
         raise SyncError("the tracker has no 'efforts' list")
     return data
 
 
+def fetch_lab(url: str = LAB_URL, session=None) -> dict:
+    """Lab builds. A missing list fails the sync: dropping it would propose removing every Lab build."""
+    data = _fetch_json(url, "Lab builds list", session)
+    if not isinstance(data, dict) or not isinstance(data.get("builds"), dict):
+        raise SyncError("the Lab builds list has no 'builds' map")
+    return data
+
+
 def _cell(text: str) -> str:
     """Untrusted tracker text made safe for a Markdown table cell."""
-    return re.sub(r"[^\w .,()+'-]", "", text)[:80].strip() or "—"
+    return re.sub(r"[^\w .,()+'/-]", "", text)[:80].strip() or "—"
 
 
 def pr_body(result: SyncResult) -> str:
@@ -168,8 +199,14 @@ def pr_body(result: SyncResult) -> str:
         lines += [f"- `{repo}`" for repo in result.removed]
         lines.append("")
     if result.skipped:
-        lines += ["### Skipped (not a valid GitHub repository name)", ""]
+        lines += ["### Skipped (not a GitHub repository name)", ""]
         lines += [f"- {_cell(raw)}" for raw in result.skipped]
+        lines.append("")
+    if result.flagged:
+        lines += ["### Not proposed (flagged by PortWatch VI)", "",
+                  "Listed on PortWatch VI but also in its flagged list, so left out. To scan one anyway, add it to "
+                  "`repos.yml`.", ""]
+        lines += [f"- `{repo}`" for repo in result.flagged]
         lines.append("")
     if not (result.added or result.removed):
         lines += ["Only spelling or metadata of existing entries changed.", ""]

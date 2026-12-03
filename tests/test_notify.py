@@ -17,9 +17,17 @@ class FakeClient:
         self.metas = metas or {}
         self.fail = fail
         self.issues = []
+        self.closed = set()  # issue URLs closed by the repository owner
 
     def get_repo(self, full_name):
         return self.metas.get(full_name, replace(DEFAULT_META, full_name=full_name))
+
+    def find_open_issue(self, full_name, title):
+        for i, (repo, issue_title, _) in enumerate(self.issues, start=1):
+            url = f"https://github.com/{repo}/issues/{i}"
+            if repo.lower() == full_name.lower() and issue_title == title and url not in self.closed:
+                return url
+        return None
 
     def create_issue(self, full_name, title, body):
         if self.fail:
@@ -121,14 +129,49 @@ def test_body_has_links_and_no_findings(tmp_path):
         assert word not in body.lower()
 
 
-def test_readded_repo_notified_again(tmp_path):
+def test_readded_repo_notified_again_once_earlier_issue_closed(tmp_path):
     setup(tmp_path, ONE, reports={"acme-dev/widget": ANALYZED})
     client = FakeClient()
     notify_owners(tmp_path, client, SITE, PROJECT, NOW)
+    client.closed.add("https://github.com/acme-dev/widget/issues/1")
     # run_scan prunes the record when the repo is removed from repos.yml; simulate that
     write(tmp_path, "status.json", json.dumps({"notifications": {}}))
     notify_owners(tmp_path, client, SITE, PROJECT, NOW)
     assert len(client.issues) == 2
+
+
+def test_open_issue_reused_never_duplicated(tmp_path):
+    # The record was lost (re-added repo, or the log commit failed): the issue still open is not opened again.
+    setup(tmp_path, ONE, reports={"acme-dev/widget": ANALYZED})
+    client = FakeClient()
+    notify_owners(tmp_path, client, SITE, PROJECT, NOW)
+    for _ in range(3):  # three more daily scans
+        write(tmp_path, "status.json", json.dumps({"notifications": {}}))
+        notify_owners(tmp_path, client, SITE, PROJECT, "2026-12-03T15:00:00Z")
+    assert len(client.issues) == 1
+    assert status_of(tmp_path)["acme-dev/widget"] == {
+        "notified_at": "2026-12-03T15:00:00Z", "issue_url": "https://github.com/acme-dev/widget/issues/1",
+        "error": None}
+
+
+def test_open_issue_lookup_failure_postpones(tmp_path):
+    import requests
+    setup(tmp_path, ONE, reports={"acme-dev/widget": ANALYZED})
+
+    class Blind(FakeClient):
+        def find_open_issue(self, full_name, title):
+            raise requests.ConnectionError("boom")
+
+    client = Blind()
+    notify_owners(tmp_path, client, SITE, PROJECT, NOW)
+    assert client.issues == [] and "acme-dev/widget" not in status_of(tmp_path)
+
+
+def test_pauses_between_created_issues(tmp_path):
+    setup(tmp_path, TWO, reports={"acme-dev/widget": ANALYZED, "other/repo": ANALYZED})
+    pauses = []
+    notify_owners(tmp_path, FakeClient(), SITE, PROJECT, NOW, pause=pauses.append)
+    assert pauses == [2.0]  # between the two issues, not before the first
 
 
 TWO = "  - {repo: acme-dev/widget, added: x}\n  - {repo: other/repo, added: x}\n"

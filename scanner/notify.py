@@ -1,8 +1,12 @@
-"""One-time owner notification Issues. Disabled unless repos.yml sets notifications_enabled: true."""
+"""One-time owner notification Issues. Disabled unless repos.yml sets notifications_enabled: true.
+
+A repository never gets a second VIgil issue while one is open, even if the local record is lost.
+"""
 
 from __future__ import annotations
 
 import json
+import time
 from pathlib import Path
 
 import requests
@@ -13,6 +17,8 @@ from scanner.fetch import GitHubError
 from scanner.report import TEMPLATES_DIR
 
 ISSUE_TITLE = "A VIgil report for this repository is available"
+# Seconds between created issues: GitHub asks clients to space out content-creating requests.
+PAUSE_BETWEEN_ISSUES = 2.0
 
 
 def _body(repo: str, site_url: str, project_repo: str) -> str:
@@ -30,7 +36,7 @@ def _record(notified_at, issue_url, error) -> dict:
     return {"notified_at": notified_at, "issue_url": issue_url, "error": error}
 
 
-def notify_owners(root: Path, client, site_url: str, project_repo: str, now: str) -> dict:
+def notify_owners(root: Path, client, site_url: str, project_repo: str, now: str, pause=time.sleep) -> dict:
     root = Path(root)
     config = load_config(root / "repos.yml", root / "portwatch.yml")
     status_path = root / "status.json"
@@ -49,6 +55,7 @@ def notify_owners(root: Path, client, site_url: str, project_repo: str, now: str
         status_path.write_text(json.dumps(status, sort_keys=True, indent=2, ensure_ascii=False) + "\n",
                                encoding="utf-8", newline="\n")
 
+    created = 0
     for entry in config.repos:
         if not entry.notify or entry.repo.lower() in {k.lower() for k in notifications}:
             continue
@@ -69,6 +76,19 @@ def notify_owners(root: Path, client, site_url: str, project_repo: str, now: str
         elif not meta.has_issues:
             notifications[entry.repo] = _record(None, None, "issues are disabled")
         else:
+            try:
+                existing = client.find_open_issue(entry.repo, ISSUE_TITLE)
+            except (GitHubError, requests.RequestException):
+                print(f"[VIgil] {entry.repo}: notification postponed (could not check for an open VIgil issue)")
+                continue  # never risk a duplicate; try again on a later run
+            if existing:
+                notifications[entry.repo] = _record(now, existing, None)
+                save()
+                print(f"[VIgil] {entry.repo}: VIgil issue already open, not opening another")
+                continue
+            if created:
+                pause(PAUSE_BETWEEN_ISSUES)
+            created += 1
             try:
                 url = client.create_issue(entry.repo, ISSUE_TITLE, _body(entry.repo, site_url, project_repo))
                 notifications[entry.repo] = _record(now, url, None)

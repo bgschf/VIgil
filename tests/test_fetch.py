@@ -39,3 +39,32 @@ def test_rate_limited_403_raises():
 
 def test_plain_403_is_unavailable():
     assert client_returning(Resp(403, {"X-RateLimit-Remaining": "40"}, {"message": "Repository access blocked"})).get_repo("a/b") is None
+
+
+def test_find_open_issue_matches_own_issue_by_title():
+    c = GitHubClient("t")
+    calls = []
+
+    def get(url, params=None, timeout=None):
+        calls.append((url, params))
+        if url.endswith("/user"):
+            return Resp(200, body={"login": "vigil-bot"})
+        return Resp(200, body=[
+            {"title": "Other", "html_url": "u1"},
+            {"title": "A VIgil report", "html_url": "u2", "pull_request": {}},
+            {"title": "A VIgil report", "html_url": "u3"},
+        ])
+
+    c.session.get = get
+    assert c.find_open_issue("a/b", "A VIgil report") == "u3"
+    assert c.find_open_issue("a/b", "Missing") is None
+    assert calls[1][1] == {"state": "open", "creator": "vigil-bot", "per_page": 100}
+    assert sum(1 for url, _ in calls if url.endswith("/user")) == 1  # login looked up once
+
+
+def test_find_open_issue_error_raises():
+    c = GitHubClient("t")
+    c.session.get = lambda url, params=None, timeout=None: (
+        Resp(200, body={"login": "x"}) if url.endswith("/user") else Resp(500))
+    with pytest.raises(GitHubError):
+        c.find_open_issue("a/b", "t")

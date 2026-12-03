@@ -72,6 +72,25 @@ class GitHubClient:
             has_issues=bool(data.get("has_issues")),
         )
 
+    def _login(self) -> str:
+        if getattr(self, "_login_cache", None) is None:
+            resp = self.session.get(f"{API}/user", timeout=_TIMEOUT)
+            if not resp.ok:
+                raise GitHubError(f"GitHub API returned {resp.status_code} for the token's user")
+            self._login_cache = resp.json()["login"]
+        return self._login_cache
+
+    def find_open_issue(self, full_name: str, title: str) -> str | None:
+        """URL of an open issue with this title opened by the token's account, or None."""
+        resp = self.session.get(f"{API}/repos/{full_name}/issues", timeout=_TIMEOUT,
+                                params={"state": "open", "creator": self._login(), "per_page": 100})
+        if not resp.ok:
+            raise GitHubError(f"GitHub API returned {resp.status_code}")
+        for item in resp.json():
+            if item.get("title") == title and "pull_request" not in item:
+                return item["html_url"]
+        return None
+
     def create_issue(self, full_name: str, title: str, body: str) -> str:
         resp = self.session.post(f"{API}/repos/{full_name}/issues", json={"title": title, "body": body},
                                  timeout=_TIMEOUT)

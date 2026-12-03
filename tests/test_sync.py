@@ -3,7 +3,8 @@ import json
 import pytest
 import yaml
 
-from scanner.sync import (MAX_REPOS, SyncError, fetch_tracker, pr_body, select_repos, sync_portwatch)
+from scanner.sync import (MAX_REPOS, SyncError, fetch_lab, fetch_tracker, pr_body, select_repos,
+                          sync_portwatch)
 
 
 def tracker(**overrides):
@@ -23,21 +24,60 @@ def tracker(**overrides):
 
 
 def test_selects_efforts_both_tiers_and_tools():
-    selected, skipped = select_repos(tracker())
+    selected, skipped, flagged = select_repos(tracker())
     assert selected == {
         "stellarr-studio/kelvaroq": {"portwatch": "effort/tracked", "name": "Kelvaroq"},
         "ivall/xcl": {"portwatch": "effort/watchlist", "name": "XCL"},
         "lynxnathan/rage-tools-vi": {"portwatch": "tool", "name": "Rage Tools VI"},
     }
-    assert skipped == []
+    assert skipped == [] and flagged == []
 
 
-def test_excludes_flagged_ignored_candidates():
+def test_excludes_flagged_and_reports_them():
     data = tracker(flagged=[{"id": "m", "members": ["ivall/xcl", {"repo": "Lynxnathan/Rage-Tools-VI"}]}])
+    selected, _, flagged = select_repos(data)
+    assert list(selected) == ["stellarr-studio/kelvaroq"]
+    assert flagged == ["ivall/xcl", "lynxnathan/rage-tools-vi"]
+
+
+def test_explicit_listing_wins_over_ignored_and_candidates():
+    # PortWatch shows these on its site (an effort that is also a scout candidate, a Lab build the scout ignored).
+    data = tracker()
     data["efforts"].append({"name": "Ign", "repo": "ign/ored", "tier": "tracked"})
     data["tools"].append({"name": "Cand", "repo": "https://github.com/cand/idate"})
-    selected, _ = select_repos(data)
-    assert list(selected) == ["stellarr-studio/kelvaroq"]
+    selected, _, _ = select_repos(data)
+    assert "ign/ored" in selected and "cand/idate" in selected
+    # candidates and ignored are never a source on their own
+    assert select_repos(tracker(efforts=[{"name": "K", "repo": "k/k", "tier": "tracked"}], tools=[]))[0] == {
+        "k/k": {"portwatch": "effort/tracked", "name": "K"}}
+
+
+def lab(**builds):
+    return {"builds": builds}
+
+
+def test_lab_builds_are_a_source():
+    data = lab(foxy={"name": "Foxy", "repo": "lab/foxy", "status": "testing"},
+               nowhere={"name": "No repo", "repo": None},
+               other={"name": "Elsewhere", "repo": "codefloe.com/someone/thing"},
+               dup={"name": "Dup of effort", "repo": "Stellarr-Studio/Kelvaroq"})
+    selected, skipped, _ = select_repos(tracker(), data)
+    assert selected["lab/foxy"] == {"portwatch": "lab", "name": "Foxy"}
+    assert selected["stellarr-studio/kelvaroq"]["portwatch"] == "effort/tracked"  # efforts come first
+    assert "Stellarr-Studio/Kelvaroq" not in selected
+    assert skipped == ["codefloe.com/someone/thing"]
+
+
+def test_flagged_lab_build_excluded():
+    data = tracker(flagged=[{"id": "clones", "members": ["Lab/Foxy"]}])
+    selected, _, flagged = select_repos(data, lab(foxy={"name": "Foxy", "repo": "lab/foxy"}))
+    assert "lab/foxy" not in selected and flagged == ["lab/foxy"]
+
+
+@pytest.mark.parametrize("bad", [{"builds": ["a/b"]}, {"builds": {"x": "a/b"}}, {"nope": {}}, []])
+def test_lab_schema_drift_fails_closed(bad):
+    with pytest.raises(SyncError):
+        select_repos(tracker(), bad)
 
 
 def test_normalizes_urls_and_skips_invalid():
@@ -47,7 +87,7 @@ def test_normalizes_urls_and_skips_invalid():
         {"name": "Bad", "repo": "bad name", "tier": "tracked"},
         {"name": "Evil", "repo": "x/y`; rm -rf /", "tier": "tracked"},
     ], tools=[])
-    selected, skipped = select_repos(data)
+    selected, skipped, _ = select_repos(data)
     assert list(selected) == ["a/b", "c/d"]
     assert skipped == ["bad name", "x/y`; rm -rf /"]
 
@@ -135,6 +175,32 @@ def test_fetch_tracker_errors(session):
 
 def test_fetch_tracker_ok():
     assert fetch_tracker(session=FakeSession(FakeResp(200, json.dumps(tracker()))))["efforts"]
+
+
+@pytest.mark.parametrize("session", [
+    FakeSession(FakeResp(404, "{}")),
+    FakeSession(FakeResp(200, "not json")),
+    FakeSession(FakeResp(200, json.dumps({"builds": []}))),
+    FakeSession(exc=__import__("requests").ConnectionError("down")),
+])
+def test_fetch_lab_errors(session):
+    with pytest.raises(SyncError):
+        fetch_lab(session=session)
+
+
+def test_fetch_lab_ok():
+    builds = fetch_lab(session=FakeSession(FakeResp(200, json.dumps(lab(a={"repo": "a/b"})))))["builds"]
+    assert builds == {"a": {"repo": "a/b"}}
+
+
+def test_sync_with_lab_and_pr_body_lists_flagged(tmp_path):
+    data = tracker(flagged=[{"id": "clones", "members": ["bad/clone"]}])
+    result = sync_portwatch(tmp_path, data, "2026-12-02",
+                            lab(a={"name": "A", "repo": "lab/a"}, b={"name": "B", "repo": "bad/clone"}))
+    assert ("lab/a", "lab", "A") in result.added
+    body = pr_body(result)
+    assert "| `lab/a` | lab | A |" in body
+    assert "### Not proposed (flagged by PortWatch VI)" in body and "- `bad/clone`" in body
 
 
 def test_pr_body_lists_changes(tmp_path):
