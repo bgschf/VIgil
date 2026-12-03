@@ -2,9 +2,9 @@ name: VIgil scan
 
 on:
   schedule:
-    # Daily at 16:48 UTC = 13:48 in Brasília (UTC-3, no daylight saving). Off the hour: GitHub delays or drops
-    # scheduled runs at :00 under load. Every 2 days: "48 16 */2 * *"
-    - cron: "48 16 * * *"
+    # Daily at 17:03 UTC = 14:03 in Brasília (UTC-3, no daylight saving). Off the hour: GitHub delays or drops
+    # scheduled runs at :00 under load. Every 2 days: "3 17 */2 * *"
+    - cron: "3 17 * * *"
   workflow_dispatch:
 
 permissions:

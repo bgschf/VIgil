@@ -5,7 +5,7 @@ name: VIgil PortWatch sync
 
 on:
   schedule:
-    - cron: "33 16 * * *"   # daily at 13:33 in Brasília, before the 13:48 scan
+    - cron: "48 16 * * *"   # daily at 13:48 in Brasília, before the 14:03 scan
   workflow_dispatch:
 
 permissions:
