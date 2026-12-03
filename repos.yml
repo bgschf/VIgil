@@ -6,4 +6,8 @@ notifications_enabled: true
 
 max_repo_size_mb: 1000
 
-repos: []
+repos:
+  # PortWatch Lab build. Left out by the sync because PortWatch's scout auto-flagged it together with two
+  # same-name repositories (clone network); this is the original tracked by PortWatch Lab. Added by the maintainer.
+  - repo: readmet3xt-lab/foxhound
+    added: 2026-12-02
