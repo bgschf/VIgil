@@ -131,6 +131,10 @@ def test_site_repo_page_shows_legal_context(tmp_path):
     page = (out / "repos/acme-dev/widget.html").read_text(encoding="utf-8")
     assert "Legal context" in page and "17 U.S.C. §106" in page
     assert "Common remediation" in page
+    legal = page.split('<aside class="note note-legal"')[1].split("</aside>")[0]
+    assert "Legal context" in legal and "17 U.S.C. §106" in legal
+    fix = page.split('<aside class="note note-remediation"')[1].split("</aside>")[0]
+    assert "Common remediation" in fix and "If the file is not original" in fix
 
 
 def test_methodology_lists_legal_basis(tmp_path):
@@ -142,7 +146,8 @@ def test_methodology_lists_legal_basis(tmp_path):
     md_path = tmp_path / "m.md"
     write_methodology(load_rules(RULES_DIR), md_path)
     md = md_path.read_text(encoding="utf-8")
-    assert "Legal context:" in md and "Common remediation:" in md
+    assert "> **Legal context:**" in md and "> **Common remediation:**" in md
+    assert '<aside class="note note-legal"' in html and '<aside class="note note-remediation"' in html
 
 
 def test_index_shows_overview_and_note(tmp_path):

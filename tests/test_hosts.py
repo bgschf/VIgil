@@ -143,3 +143,17 @@ def test_hosted_license_file_is_informational(tmp_path, make_ctx):
         ("LIC-INFO", "LICENSE", "License file present; codefloe.com does not report which license it is")]
     (tmp_path / "LICENSE").unlink()
     assert [f.rule_id for f in detect(ctx)] == ["LIC-NONE"]
+
+
+def test_hosted_page_links_methodology_at_right_depth(tmp_path):
+    root = tmp_path / "project"
+    shutil.copytree(Path(__file__).resolve().parent.parent / "rules", root / "rules")
+    from scanner.models import Finding
+    from scanner.rules import load_rules
+    finding = Finding("ASSET-ROM", "assets", "a.nes", None, None, "Console ROM")
+    write_report(build_report(DARNER, "analyzed", [finding], branch="main",
+                              commit={"sha": "abc", "date": "2026-12-01T00:00:00+00:00"},
+                              rule_docs=load_rules(root / "rules").catalog), root / "reports")
+    build_site(root, tmp_path / "_site", "bgschf/VIgil")
+    page = (tmp_path / "_site/repos/codefloe.com/TrustNo1/Darner.html").read_text(encoding="utf-8")
+    assert 'href="../../../methodology.html#asset-rom"' in page

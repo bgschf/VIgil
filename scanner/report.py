@@ -116,7 +116,9 @@ def view_model(report: dict) -> dict:
             })
         if rules:
             sections.append({"key": key, "title": title, "rules": rules})
-    return {"r": report, "categories": CATEGORIES, "sections": sections}
+    # Relative path from the report (or its page) back to the root: one level per part of the repository id.
+    up = "../" * (report["repo"].count("/") + 1)
+    return {"r": report, "categories": CATEGORIES, "sections": sections, "up": up}
 
 
 def render_markdown(report: dict) -> str:

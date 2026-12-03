@@ -12,8 +12,8 @@ A finding describes a signal; it does not mean that anything is unlawful.</p>
 <h3><code>{{ rule.id }}</code> {{ rule.title }}</h3>
 <p>{{ rule.description }}</p>
 <p class="meta">{{ rule.rationale }}</p>
-<p class="legal"><strong>Legal context:</strong> {{ rule.legal_basis }}</p>
-{% if rule.remediation %}<p class="legal"><strong>Common remediation:</strong> {{ rule.remediation }}</p>{% endif %}
+<aside class="note note-legal" aria-label="Legal context"><p class="note-label">Legal context</p><p>{{ rule.legal_basis }}</p></aside>
+{% if rule.remediation %}<aside class="note note-remediation" aria-label="Common remediation"><p class="note-label">Common remediation</p><p>{{ rule.remediation }}</p></aside>{% endif %}
 </section>
 {% endfor %}
 {% endfor %}

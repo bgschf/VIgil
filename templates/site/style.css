@@ -1,9 +1,11 @@
 :root {
   --bg: #fbfbfa; --fg: #1d1d1f; --muted: #5f6368; --line: #dcdcd8; --accent: #2f5d8a; --code-bg: #eeeeea; --bar: #2a78d6;
+  --legal-bg: #f1f0ec; --legal-rule: #8a8a84; --fix-bg: #eef3f8;
   color-scheme: light dark;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #161618; --fg: #e8e8e6; --muted: #a0a0a6; --line: #333338; --accent: #8db4dc; --code-bg: #26262a; --bar: #3987e5; }
+  :root { --bg: #161618; --fg: #e8e8e6; --muted: #a0a0a6; --line: #333338; --accent: #8db4dc; --code-bg: #26262a; --bar: #3987e5;
+    --legal-bg: #1f1f22; --legal-rule: #7c7c84; --fix-bg: #1b2330; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg);
@@ -30,7 +32,15 @@ ul.findings li { margin-bottom: 6px; overflow-wrap: anywhere; }
 .rule { margin-bottom: 16px; }
 .rule-block { margin: 12px 0 20px; }
 .rule-block h4 { margin: 0 0 6px; font-size: 1rem; }
-.legal { margin: 4px 0; font-size: .92rem; }
+/* Legal context and common remediation: set apart from the findings, each with its own tone. */
+.note { max-width: 75ch; margin: 8px 0; padding: 8px 14px 9px; border-left: 3px solid var(--legal-rule);
+  background: var(--legal-bg); border-radius: 0 6px 6px 0; font-size: .92rem; line-height: 1.5; }
+.note p { margin: 0; }
+.note .note-label { font-weight: 600; font-size: .85rem; color: var(--muted); margin-bottom: 2px; }
+.note-legal p:not(.note-label) { font-style: italic; }
+.note-remediation { border-left-color: var(--accent); background: var(--fix-bg); }
+.note-remediation .note-label { color: var(--accent); }
+.rule-block .note + .meta { margin-top: 6px; }
 footer { color: var(--muted); font-size: .88rem; border-top: 1px solid var(--line); margin-top: 48px; padding-top: 12px;
   padding-bottom: 32px; }
 .overview { border: 1px solid var(--line); border-radius: 8px; padding: 4px 16px 8px; margin: 16px 0 28px; }

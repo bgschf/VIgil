@@ -32,9 +32,9 @@
 {% for rule in s.rules %}
 <section class="rule-block">
 <h4>{{ rule.title }} <code>{{ rule.id }}</code> <span class="meta">— {{ "informational" if rule.informational else summary_label(rule.count) }}</span></h4>
-{% if rule.legal_basis %}<p class="legal"><strong>Legal context:</strong> {{ rule.legal_basis }}</p>{% endif %}
-{% if rule.remediation %}<p class="legal"><strong>Common remediation:</strong> {{ rule.remediation }}</p>{% endif %}
-<p class="meta"><a href="../../methodology.html#{{ rule.id | lower }}">About this rule</a></p>
+{% if rule.legal_basis %}<aside class="note note-legal" aria-label="Legal context"><p class="note-label">Legal context</p><p>{{ rule.legal_basis }}</p></aside>{% endif %}
+{% if rule.remediation %}<aside class="note note-remediation" aria-label="Common remediation"><p class="note-label">Common remediation</p><p>{{ rule.remediation }}</p></aside>{% endif %}
+<p class="meta"><a href="{{ prefix }}methodology.html#{{ rule.id | lower }}">About this rule</a></p>
 <ul class="findings">
 {% for f in rule.findings %}
 <li>{% if f.category != "dmca" and f.path is not none %}<code>{{ f.path }}{% if f.line %}:{{ f.line }}{% endif %}</code> — {% endif %}{{ f.description }}</li>

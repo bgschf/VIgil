@@ -119,10 +119,10 @@ def test_md_groups_by_rule_with_legal_context():
         f("LIC-INFO", "license", path="LICENSE", line=None, desc="Detected license: MIT License (MIT)"),
     ]))
     assert "#### Console ROM or disc image (`ASSET-ROM`) — 1 finding" in md
-    assert "Legal context: 17 U.S.C. §106" in md
-    assert "Common remediation: If the file is not original" in md
+    assert "> **Legal context:** 17 U.S.C. §106" in md
+    assert "> **Common remediation:** If the file is not original" in md
     lic_block = md.split("#### Detected project license")[1].split("####")[0].split("### ")[0]
-    assert "Legal context:" in lic_block
+    assert "> **Legal context:**" in lic_block
     assert "Common remediation" not in lic_block
 
 
@@ -147,3 +147,10 @@ def test_informational_block_heading():
     md = render_markdown(with_docs([f("LIC-INFO", "license", path="LICENSE", line=None, desc="Detected license: MIT")]))
     assert "#### Detected project license (`LIC-INFO`) — informational" in md
     assert "| Project license | Nothing found |" in md
+
+
+def test_md_methodology_link_depth_follows_repo_id():
+    from scanner.report import build_report
+    md = render_markdown(build_report("codefloe.com/TrustNo1/Darner", "analyzed", [f("ASSET-ROM", "assets")],
+                                      branch="main", commit={"sha": "abc", "date": "2026-12-01T00:00:00+00:00"}))
+    assert "](../../../docs/methodology.md" in md and "](../../docs/" not in md
