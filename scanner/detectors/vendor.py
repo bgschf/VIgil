@@ -8,7 +8,7 @@ import re
 
 from scanner.detectors.base import ScanContext, make_finding
 from scanner.files import is_text, iter_files, read_lines, sha256
-from scanner.models import Finding
+from scanner.models import Finding, split_repo
 
 _LICENSE_GLOBS = ("license*", "licence*", "copying*", "notice*")
 _HEADER_LINES = 30
@@ -25,7 +25,7 @@ def _norm(text: str) -> str:
 
 
 def detect(ctx: ScanContext) -> list[Finding]:
-    owner = _norm(ctx.repo.split("/", 1)[0])
+    owner = _norm(split_repo(ctx.repo)[1])
     findings: list[Finding] = []
     for f in iter_files(ctx.root):
         name = posixpath.basename(f.rel).lower()

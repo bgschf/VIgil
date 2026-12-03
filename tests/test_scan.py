@@ -263,3 +263,17 @@ def test_commit_messages_reach_keyword_rules(project, fixture_sources, tmp_path,
     descriptions = [x["description"] for x in read_report(root, "acme-dev/widget")["findings"]]
     assert 'Matched keyword "GTA VI" in 1 of the last 1 commit messages (latest fffffff)' in descriptions
     assert seen == [100]
+
+
+def test_hosted_repo_scanned_and_stale_hosted_report_removed(project, fixture_sources, tmp_path):
+    root, dmca = project
+    src = tmp_path / "src"
+    write(src, "LICENSE", "MIT")
+    fixture_sources["codefloe.com/TrustNo1/Darner"] = src
+    write(root, "reports/codeberg.org/old/gone.json", "{}")
+    set_repos(root, "  - {repo: codefloe.com/TrustNo1/Darner, added: 2026-12-02}\n")
+    client = FakeClient({"codefloe.com/TrustNo1/Darner": meta("codefloe.com/TrustNo1/Darner")})
+    status = run_scan(root, client, dmca, now="2026-12-02T06:17:00Z")
+    assert status["results"] == {"codefloe.com/TrustNo1/Darner": "analyzed"}
+    assert read_report(root, "codefloe.com/TrustNo1/Darner")["status"] == "analyzed"
+    assert not (root / "reports" / "codeberg.org").exists()

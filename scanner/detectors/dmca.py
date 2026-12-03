@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from scanner.detectors.base import ScanContext, make_finding
-from scanner.models import Finding
+from scanner.models import Finding, split_repo
 
 DMCA_BLOB = "https://github.com/github/dmca/blob/master/"
 _DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})")
@@ -41,16 +41,19 @@ class DmcaIndex:
 
 
 def _repo_re(full_name: str) -> re.Pattern:
-    return re.compile(r"github\.com/" + re.escape(full_name.lower()) + r"(?:\.git)?" + _NAME_END)
+    """URL of the repository: github.com/owner/name, or host/owner/name for other hosts."""
+    url = full_name.lower() if split_repo(full_name)[0] else f"github.com/{full_name.lower()}"
+    return re.compile(re.escape(url) + r"(?:\.git)?" + _NAME_END)
 
 
 def detect(ctx: ScanContext) -> list[Finding]:
     if ctx.dmca is None:
         return []
-    owner = ctx.repo.split("/", 1)[0].lower()
-    owner_needle = f"github.com/{owner}"
+    host, owner, _ = split_repo(ctx.repo)
+    owner = owner.lower()
+    owner_needle = f"{host or 'github.com'}/{owner}"
     repo_rx = _repo_re(ctx.repo)
-    owner_rx = re.compile(r"github\.com/" + re.escape(owner) + r"(?![A-Za-z0-9_-])")
+    owner_rx = re.compile(re.escape(owner_needle) + r"(?![A-Za-z0-9_-])")
     parent_rx = _repo_re(ctx.parent) if ctx.parent else None
     root = ctx.network_root if ctx.network_root and ctx.network_root.lower() != (ctx.parent or "").lower() else None
     root_rx = _repo_re(root) if root else None

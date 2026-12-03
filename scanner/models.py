@@ -16,6 +16,24 @@ CATEGORIES: list[tuple[str, str]] = [
 CATEGORY_KEYS: list[str] = [key for key, _ in CATEGORIES]
 CATEGORY_TITLES: dict[str, str] = dict(CATEGORIES)
 
+# Forgejo/Gitea hosts whose repositories can be listed as host/owner/name (design 13). Fixed here so that list data
+# can never point the scanner at an arbitrary host.
+HOSTED = ("codefloe.com", "codeberg.org")
+
+
+def split_repo(repo: str) -> tuple[str | None, str, str]:
+    """(host or None for GitHub, owner, name)."""
+    parts = repo.split("/")
+    if len(parts) == 3:
+        return parts[0], parts[1], parts[2]
+    return None, parts[0], parts[1]
+
+
+def repo_url(repo: str) -> str:
+    host, owner, name = split_repo(repo)
+    return f"https://{host or 'github.com'}/{owner}/{name}"
+
+
 NOT_EVALUATED: list[str] = [
     "Copied snippets",
     "Dependency licenses",
@@ -73,12 +91,16 @@ class RepoEntry:
     ignore: tuple[IgnoreRule, ...] = ()
 
     @property
+    def host(self) -> str | None:
+        return split_repo(self.repo)[0]
+
+    @property
     def owner(self) -> str:
-        return self.repo.split("/", 1)[0]
+        return split_repo(self.repo)[1]
 
     @property
     def name(self) -> str:
-        return self.repo.split("/", 1)[1]
+        return split_repo(self.repo)[2]
 
 
 @dataclass(frozen=True)

@@ -8,7 +8,7 @@ from pathlib import Path
 
 import requests
 
-from scanner.models import RepoMeta
+from scanner.models import RepoMeta, repo_url, split_repo
 
 API = "https://api.github.com"
 _TIMEOUT = 30
@@ -48,9 +48,39 @@ class GitHubClient:
         })
         if token:
             self.session.headers["Authorization"] = f"Bearer {token}"
+        # Other hosts never see the GitHub token.
+        self.hosted_session = requests.Session()
+        self.hosted_session.headers.update({"Accept": "application/json", "User-Agent": "VIgil"})
+
+    def _get_hosted_repo(self, host: str, owner: str, name: str) -> RepoMeta | None:
+        resp = self.hosted_session.get(f"https://{host}/api/v1/repos/{owner}/{name}", timeout=_TIMEOUT)
+        if resp.status_code in (403, 404, 451):
+            return None
+        if resp.status_code == 429:
+            raise GitHubError(f"{host} API rate limit reached")
+        resp.raise_for_status()
+        data = resp.json()
+        if data.get("private") or data.get("internal"):
+            return None
+        parent = (data.get("parent") or {}).get("full_name")
+        return RepoMeta(
+            full_name=f"{host}/{data['full_name']}",
+            default_branch=data["default_branch"],
+            description=data.get("description") or "",
+            topics=tuple(data.get("topics") or ()),
+            license_spdx=None,  # Forgejo/Gitea do not detect licenses; LIC-* falls back to the license file
+            license_name=None,
+            parent=f"{host}/{parent}" if parent else None,
+            size_kb=int(data.get("size") or 0),
+            archived=bool(data.get("archived")),
+            has_issues=bool(data.get("has_issues")),
+        )
 
     def get_repo(self, full_name: str) -> RepoMeta | None:
         """Repository metadata, or None when it does not exist or is not public."""
+        host, owner, name = split_repo(full_name)
+        if host:
+            return self._get_hosted_repo(host, owner, name)
         resp = self.session.get(f"{API}/repos/{full_name}", timeout=_TIMEOUT)
         if _rate_limited(resp):
             raise GitHubError("GitHub API rate limit reached")
@@ -113,7 +143,7 @@ def clone(full_name: str, branch: str, dest: Path) -> tuple[str, str]:
         subprocess.run(
             ["git", "clone", "--quiet", "--depth", str(HISTORY_DEPTH), "--filter=blob:none", "--branch", branch,
              "--single-branch",
-             f"https://github.com/{full_name}.git", str(dest)],
+             f"{repo_url(full_name)}.git", str(dest)],
             check=True, capture_output=True, timeout=1800,
             env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
         )

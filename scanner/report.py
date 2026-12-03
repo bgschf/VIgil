@@ -123,10 +123,16 @@ def render_markdown(report: dict) -> str:
     return _env().get_template("report.md.j2").render(**view_model(report))
 
 
+def report_path(reports_dir: Path, repo: str, suffix: str = ".json") -> Path:
+    """reports/<owner>/<name> for GitHub, reports/<host>/<owner>/<name> for other hosts."""
+    *dirs, name = repo.split("/")
+    return Path(reports_dir).joinpath(*dirs, f"{name}{suffix}")
+
+
 def write_report(report: dict, reports_dir: Path) -> None:
-    owner, name = report["repo"].split("/", 1)
-    target = Path(reports_dir) / owner
-    target.mkdir(parents=True, exist_ok=True)
-    (target / f"{name}.json").write_text(
+    target = report_path(reports_dir, report["repo"])
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(
         json.dumps(report, sort_keys=True, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
-    (target / f"{name}.md").write_text(render_markdown(report), encoding="utf-8", newline="\n")
+    report_path(reports_dir, report["repo"], ".md").write_text(render_markdown(report), encoding="utf-8",
+                                                               newline="\n")

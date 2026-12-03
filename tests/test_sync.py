@@ -59,13 +59,13 @@ def lab(**builds):
 def test_lab_builds_are_a_source():
     data = lab(foxy={"name": "Foxy", "repo": "lab/foxy", "status": "testing"},
                nowhere={"name": "No repo", "repo": None},
-               other={"name": "Elsewhere", "repo": "codefloe.com/someone/thing"},
+               other={"name": "Elsewhere", "repo": "gitlab.com/someone/thing"},
                dup={"name": "Dup of effort", "repo": "Stellarr-Studio/Kelvaroq"})
     selected, skipped, _ = select_repos(tracker(), data)
     assert selected["lab/foxy"] == {"portwatch": "lab", "name": "Foxy"}
     assert selected["stellarr-studio/kelvaroq"]["portwatch"] == "effort/tracked"  # efforts come first
     assert "Stellarr-Studio/Kelvaroq" not in selected
-    assert skipped == ["codefloe.com/someone/thing"]
+    assert skipped == ["gitlab.com/someone/thing"]
 
 
 def test_flagged_lab_build_excluded():

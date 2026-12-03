@@ -7,9 +7,11 @@ from pathlib import Path
 
 import yaml
 
-from scanner.models import Config, IgnoreRule, RepoEntry
+from scanner.models import HOSTED, Config, IgnoreRule, RepoEntry
 
-REPO_RE = re.compile(r"^[A-Za-z0-9-]+/[A-Za-z0-9._-]+$")
+# owner/name on GitHub, or host/owner/name on an allowlisted Forgejo/Gitea host.
+REPO_RE = re.compile(r"^(?:(?:" + "|".join(re.escape(h) for h in HOSTED) + r")/[A-Za-z0-9_.-]+|[A-Za-z0-9-]+)"
+                     r"/[A-Za-z0-9._-]+$")
 
 
 class ConfigError(Exception):
@@ -35,7 +37,7 @@ def _entry(raw: dict) -> RepoEntry:
         raise ConfigError(f"invalid repository entry: {raw!r}")
     repo = str(raw.get("repo", ""))
     if not REPO_RE.match(repo):
-        raise ConfigError(f"invalid repository name: {repo!r} (expected owner/name)")
+        raise ConfigError(f"invalid repository name: {repo!r} (expected owner/name or host/owner/name)")
     if raw.get("added") is None:
         raise ConfigError(f"{repo}: 'added' is required")
     return RepoEntry(

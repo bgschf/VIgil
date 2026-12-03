@@ -9,7 +9,7 @@ rules:
     category: license
     informational: true
     title: Detected project license
-    description: The license that GitHub detected for this repository.
+    description: The license that GitHub detected for this repository (on other hosts, that a license file is present).
     rationale: >
       Informational. A clear license tells users under which terms the project's own code is offered.
     legal_basis: >

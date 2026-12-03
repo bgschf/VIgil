@@ -14,7 +14,7 @@ from scanner.detectors import DETECTORS, UNAVAILABLE_DETECTORS
 from scanner.detectors.base import ScanContext
 from scanner.detectors.dmca import DmcaIndex
 from scanner.models import Finding, IgnoreRule, RepoEntry
-from scanner.report import build_report, write_report
+from scanner.report import build_report, report_path, write_report
 from scanner.rules import Rules, load_rules
 
 MAX_FINDINGS_PER_RULE = 50
@@ -104,13 +104,14 @@ def _write_json(path: Path, data: dict) -> None:
 def _remove_unlisted_reports(reports_dir: Path, listed: set[str]) -> None:
     if not reports_dir.exists():
         return
-    for report in reports_dir.glob("*/*.json"):
-        if f"{report.parent.name}/{report.stem}".lower() not in listed:
+    for report in reports_dir.rglob("*.json"):
+        repo = report.relative_to(reports_dir).as_posix()[:-len(".json")]
+        if repo.lower() not in listed:
             report.unlink()
             report.with_suffix(".md").unlink(missing_ok=True)
-    for owner_dir in reports_dir.iterdir():
-        if owner_dir.is_dir() and not any(owner_dir.iterdir()):
-            owner_dir.rmdir()
+    for folder in sorted((d for d in reports_dir.rglob("*") if d.is_dir()), key=lambda d: len(d.parts), reverse=True):
+        if not any(folder.iterdir()):
+            folder.rmdir()
 
 
 def run_scan(root: Path, client, dmca_dir: Path | None, now: str) -> dict:
@@ -128,7 +129,7 @@ def run_scan(root: Path, client, dmca_dir: Path | None, now: str) -> dict:
     (reports_dir / ".gitkeep").touch()
     results, errors = {}, {}
     for entry in config.repos:
-        previous = _read_json(reports_dir / entry.owner / f"{entry.name}.json")
+        previous = _read_json(report_path(reports_dir, entry.repo))
         has_published = (previous or {}).get("status") in ("analyzed", "unavailable")
         try:  # one repository must never stop the run
             report = scan_repo(entry, client, rules, dmca, workdir, config.max_repo_size_mb, previous, now[:10])

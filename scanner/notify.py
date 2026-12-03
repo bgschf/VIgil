@@ -14,7 +14,7 @@ from jinja2 import Environment, FileSystemLoader
 
 from scanner.config import load_config
 from scanner.fetch import GitHubError
-from scanner.report import TEMPLATES_DIR
+from scanner.report import TEMPLATES_DIR, report_path
 
 ISSUE_TITLE = "A VIgil report for this repository is available"
 # Seconds between created issues: GitHub asks clients to space out content-creating requests.
@@ -59,10 +59,14 @@ def notify_owners(root: Path, client, site_url: str, project_repo: str, now: str
     for entry in config.repos:
         if not entry.notify or entry.repo.lower() in {k.lower() for k in notifications}:
             continue
-        report_path = root / "reports" / entry.owner / f"{entry.name}.json"
-        if not report_path.exists():
+        path = report_path(root / "reports", entry.repo)
+        if not path.exists():
             continue
-        if json.loads(report_path.read_text(encoding="utf-8")).get("status") != "analyzed":
+        if json.loads(path.read_text(encoding="utf-8")).get("status") != "analyzed":
+            continue
+        if entry.host:  # issues are opened through the GitHub API only
+            notifications[entry.repo] = _record(None, None, "owner notification is only available for GitHub repositories")
+            save()
             continue
         try:
             meta = client.get_repo(entry.repo)

@@ -9,7 +9,7 @@ from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from scanner.models import CATEGORIES, NOT_EVALUATED
+from scanner.models import CATEGORIES, NOT_EVALUATED, repo_url
 from scanner.report import DISCLAIMER, TEMPLATES_DIR, summary_label, view_model
 from scanner.rules import Rules, load_rules
 from scanner.stats import compute_stats
@@ -20,7 +20,7 @@ def _env(autoescape: bool) -> Environment:
                       keep_trailing_newline=True,
                       autoescape=select_autoescape(["j2"]) if autoescape else False)
     env.globals.update(DISCLAIMER=DISCLAIMER, summary_label=summary_label, categories=CATEGORIES,
-                       not_evaluated=NOT_EVALUATED, status_label=_status_label)
+                       not_evaluated=NOT_EVALUATED, status_label=_status_label, repo_url=repo_url)
     return env
 
 
@@ -52,7 +52,7 @@ def build_site(root: Path, out_dir: Path, project_repo: str) -> None:
     status = json.loads(status_path.read_text(encoding="utf-8")) if status_path.exists() else {}
     notifications = status.get("notifications") or {}
     reports = sorted(
-        (json.loads(p.read_text(encoding="utf-8")) for p in (root / "reports").glob("*/*.json")),
+        (json.loads(p.read_text(encoding="utf-8")) for p in (root / "reports").rglob("*.json")),
         key=lambda r: r["repo"].lower(),
     ) if (root / "reports").exists() else []
 
@@ -71,7 +71,7 @@ def build_site(root: Path, out_dir: Path, project_repo: str) -> None:
         target = out_dir / "repos" / f"{report['repo']}.html"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(env.get_template("site/repo.html.j2").render(
-            prefix="../../", notification=notifications.get(report["repo"]), **view_model(report), **common),
+            prefix="../" * (report["repo"].count("/") + 1), notification=notifications.get(report["repo"]), **view_model(report), **common),
             encoding="utf-8")
     (out_dir / "methodology.html").write_text(env.get_template("site/methodology.html.j2").render(
         prefix="", groups=_groups(load_rules(root / "rules")), **common), encoding="utf-8")

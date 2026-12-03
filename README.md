@@ -43,6 +43,8 @@ request.**
   project, tool or Lab build is included even if it also appears in one of those queues.
 - Never included: repositories PortWatch VI flags as malware or clones, even when they are also listed elsewhere
   (the sync pull request names them).
+- Repositories on GitHub, and on the Forgejo hosts `codefloe.com` and `codeberg.org` (listed as
+  `host/owner/name`). Reports for those are under `reports/<host>/`.
 - `portwatch.yml` is generated; do not edit it by hand. To tune a PortWatch repository (keywords, exceptions,
   notifications), add an entry for it in `repos.yml`, which takes precedence.
 
@@ -56,7 +58,8 @@ Reports are only rewritten when findings or the analyzed commit change, so the g
 
 When the first report for a repository is published, VIgil opens one issue in that repository with a link to the
 report, the methodology and the dispute form. The issue contains no findings. It is not repeated on later scans,
-and VIgil never opens a second one while an earlier VIgil issue is still open there.
+and VIgil never opens a second one while an earlier VIgil issue is still open there. Repositories outside GitHub
+do not receive this notice.
 
 ## Requesting inclusion, corrections or removal
 

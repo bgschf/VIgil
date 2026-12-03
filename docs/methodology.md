@@ -13,7 +13,7 @@ _This file is generated from `rules/catalog.yml`._
 <a id="lic-info"></a>
 ### `LIC-INFO` Detected project license
 
-The license that GitHub detected for this repository.
+The license that GitHub detected for this repository (on other hosts, that a license file is present).
 
 Informational. A clear license tells users under which terms the project's own code is offered.
 
