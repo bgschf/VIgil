@@ -11,10 +11,10 @@ Analyzed commit: `9ca2d05` (2026-11-25) · Branch: `main` · Detected license: O
 |---|---|
 | Project license | 1 finding |
 | DMCA notice history | Nothing found |
-| Commonly protected file types | 16 findings |
+| Commonly protected file types | 45 findings |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 5 findings |
-| Keyword matches | 143 findings |
+| Keyword matches | 144 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -25,9 +25,9 @@ Analyzed commit: `9ca2d05` (2026-11-25) · Branch: `main` · Detected license: O
 
 #### License file not recognized (`LIC-UNRECOGNIZED`) — 1 finding
 
-Legal context: 17 U.S.C. §106 — beyond limitations such as fair use (§107), the permissions others have depend largely on the license terms, so unclear terms leave users unsure of what is allowed.
+> **Legal context:** 17 U.S.C. §106 — beyond limitations such as fair use (§107), the permissions others have depend largely on the license terms, so unclear terms leave users unsure of what is allowed.
 
-Common remediation: If the custom wording is not intentional, consider adopting a recognized license text unchanged.
+> **Common remediation:** If the custom wording is not intentional, consider adopting a recognized license text unchanged.
 
 [About this rule](../../docs/methodology.md#lic-unrecognized)
 
@@ -37,9 +37,9 @@ Common remediation: If the custom wording is not intentional, consider adopting 
 
 #### Audio or video file (`ASSET-MEDIA`) — 16 findings
 
-Legal context: 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
+> **Legal context:** 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
 
-Common remediation: If the file is not original or openly licensed, remove it from the repository and from its git history; otherwise document its source and license next to it.
+> **Common remediation:** If the file is not original or openly licensed, remove it from the repository and from its git history; otherwise document its source and license next to it.
 
 [About this rule](../../docs/methodology.md#asset-media)
 
@@ -60,13 +60,51 @@ Common remediation: If the file is not original or openly licensed, remove it fr
 - `NetRumble-Windows/assets/audio/Rocket/Rocket_Fire0.wav` — Audio or video file (matched by extension)
 - `NetRumble-Windows/assets/audio/Rocket/Rocket_Fire1.wav` — Audio or video file (matched by extension)
 
+#### Screenshot or gameplay image (`ASSET-SCREENSHOT`) — 29 findings
+
+> **Legal context:** 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
+
+> **Common remediation:** If the image shows a third-party game, keeping it in the repository is commonly weighed against linking to or describing the result instead.
+
+[About this rule](../../docs/methodology.md#asset-screenshot)
+
+- `NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid0.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid1.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid2.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_End.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_Horizontal.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_Vertical.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Default.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Smoke.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Spark.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_DoubleLaser.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_Rocket.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_TripleLaser.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Laser.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Mine.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Rocket.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Base.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Overlay.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Silhouette.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Base.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Overlay.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Silhouette.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Base.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Overlay.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Silhouette.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Base.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Overlay.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Silhouette.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/ShipShield/ShipShield_Base.png` — Screenshot or gameplay image (matched by path)
+- `NetRumble-Windows/assets/textures/Gameplay/Ships/ShipShield/ShipShield_Move.png` — Screenshot or gameplay image (matched by path)
+
 ### Embedded third-party code
 
 #### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 2 findings
 
-Legal context: 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
+> **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
-Common remediation: If the file came from another project, keep its original notice intact and include that project's license text.
+> **Common remediation:** If the file came from another project, keep its original notice intact and include that project's license text.
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
@@ -75,9 +113,9 @@ Common remediation: If the file came from another project, keep its original not
 
 #### License file in a subdirectory (`VENDOR-LICENSE`) — 3 findings
 
-Legal context: 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
+> **Legal context:** 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
 
-Common remediation: If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
+> **Common remediation:** If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
 
 [About this rule](../../docs/methodology.md#vendor-license)
 
@@ -89,9 +127,9 @@ Common remediation: If the bundled code's license requires attribution, keep thi
 
 #### Keyword match (global list) (`KW-GLOBAL`) — 14 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-global)
 
@@ -110,11 +148,21 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 - `victory/victory-fxceless-visual-comparison/crates/victory-loader/src/tls.rs`:141 — Matched keyword "leaked"
 - `victory/victory-fxceless-visual-comparison/docs/asset-policy.md`:5 — Matched keyword "proprietary"
 
+#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 1 finding
+
+> **Legal context:** 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
+
+> **Common remediation:** If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.
+
+[About this rule](../../docs/methodology.md#kw-owncopy)
+
+- `victory/victory-fxceless-visual-comparison/victory.example.toml`:7 — Matched keyword "your own dump"
+
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 129 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 

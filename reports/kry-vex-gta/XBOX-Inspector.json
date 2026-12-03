@@ -47,6 +47,14 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"GTA VI\" in 1 of the last 1 commit messages (latest 0a3d067)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"GTA VI\" in repository description",
       "file_sha256": null,
       "line": null,
@@ -135,7 +143,7 @@
     },
     "KW-PORTWATCH": {
       "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (game and publisher names)"
     },
@@ -158,7 +166,7 @@
     "assets": 2,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 9,
+    "keywords": 10,
     "license": 0,
     "vendor": 2
   },

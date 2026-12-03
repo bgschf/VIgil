@@ -11,10 +11,10 @@ Analyzed commit: `0c7868b` (2026-11-29) · Branch: `main` · Detected license: G
 |---|---|
 | Project license | Nothing found |
 | DMCA notice history | Nothing found |
-| Commonly protected file types | 2 findings |
+| Commonly protected file types | 3 findings |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 8 findings |
-| Keyword matches | 113 findings |
+| Keyword matches | 120 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -25,7 +25,7 @@ Analyzed commit: `0c7868b` (2026-11-29) · Branch: `main` · Detected license: G
 
 #### Detected project license (`LIC-INFO`) — informational
 
-Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
+> **Legal context:** 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
 
 [About this rule](../../docs/methodology.md#lic-info)
 
@@ -35,22 +35,32 @@ Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a li
 
 #### Font file (`ASSET-FONT`) — 2 findings
 
-Legal context: 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
+> **Legal context:** 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
 
-Common remediation: If the font is not openly licensed, replace it with an openly licensed font or remove it; otherwise keep its license file next to it.
+> **Common remediation:** If the font is not openly licensed, replace it with an openly licensed font or remove it; otherwise keep its license file next to it.
 
 [About this rule](../../docs/methodology.md#asset-font)
 
 - `assets/fonts/PercyPRO-Regular.ttf` — Font file (matched by extension) — an open font license file is present in the same folder
 - `assets/fonts/PercyPRO-SemiBold.ttf` — Font file (matched by extension) — an open font license file is present in the same folder
 
+#### Screenshot or gameplay image (`ASSET-SCREENSHOT`) — 1 finding
+
+> **Legal context:** 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
+
+> **Common remediation:** If the image shows a third-party game, keeping it in the repository is commonly weighed against linking to or describing the result instead.
+
+[About this rule](../../docs/methodology.md#asset-screenshot)
+
+- `docs/proof/minecraft_ingame_percy.png` — Screenshot or gameplay image (matched by path)
+
 ### Embedded third-party code
 
 #### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 6 findings
 
-Legal context: 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
+> **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
-Common remediation: If the file came from another project, keep its original notice intact and include that project's license text.
+> **Common remediation:** If the file came from another project, keep its original notice intact and include that project's license text.
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
@@ -63,9 +73,9 @@ Common remediation: If the file came from another project, keep its original not
 
 #### License file in a subdirectory (`VENDOR-LICENSE`) — 2 findings
 
-Legal context: 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
+> **Legal context:** 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
 
-Common remediation: If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
+> **Common remediation:** If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
 
 [About this rule](../../docs/methodology.md#vendor-license)
 
@@ -76,9 +86,9 @@ Common remediation: If the bundled code's license requires attribution, keep thi
 
 #### Keyword match (global list) (`KW-GLOBAL`) — 23 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-global)
 
@@ -106,14 +116,30 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 - `runtime/victory/crates/victory-loader/src/tls.rs`:141 — Matched keyword "leaked"
 - `runtime/victory/docs/asset-policy.md`:5 — Matched keyword "proprietary"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 90 findings
+#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 5 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.
+
+[About this rule](../../docs/methodology.md#kw-owncopy)
+
+- `PercyPort/percyport.example.toml`:7 — Matched keyword "your own dump"
+- `docs/PROLOGUE.md`:3 — Matched keyword "your own dump"
+- `docs/PROLOGUE.md`:9 — Matched keyword "your own dump"
+- `runtime/victory/victory.example.toml`:7 — Matched keyword "your own dump"
+- `scripts/play-prologue.ps1`:1 — Matched keyword "your own dump"
+
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 92 findings
+
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
+
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
+- Matched keyword "GTA VI" in 3 of the last 83 commit messages (latest cedbdf1)
+- Matched keyword "GTA6" in 2 of the last 83 commit messages (latest dbabf79)
 - Matched keyword "GTA6" in repository topics
 - Matched keyword "GTAVI" in repository topics
 - `PercyPort/README.md`:3 — Matched keyword "Grand Theft Auto"
@@ -162,9 +188,7 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 - `PercyPort/crates/percyport-hle/src/modules/dstorage.rs`:174 — Matched keyword "Grand Theft Auto"
 - `PercyPort/crates/percyport-hle/src/modules/dstorage.rs`:219 — Matched keyword "Grand Theft Auto"
 - `PercyPort/crates/percyport-hle/src/modules/dstorage.rs`:292 — Matched keyword "Grand Theft Auto"
-- `PercyPort/crates/percyport-hle/src/modules/dstorage.rs`:670 — Matched keyword "Grand Theft Auto"
-- `PercyPort/crates/percyport-hle/src/modules/dstorage.rs`:683 — Matched keyword "Grand Theft Auto"
-- … and 40 more occurrences
+- … and 42 more occurrences
 
 ---
 Generated by [VIgil](../../README.md) — Verification & Integrity Guard for Intellectual Licensing. The history of this report is the git history of this file.

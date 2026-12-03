@@ -14,7 +14,7 @@ Analyzed commit: `647789e` (2026-11-27) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | 8 findings |
 | Embedded third-party code | Nothing found |
-| Keyword matches | 323 findings |
+| Keyword matches | 325 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -25,7 +25,7 @@ Analyzed commit: `647789e` (2026-11-27) · Branch: `main` · Detected license: G
 
 #### Detected project license (`LIC-INFO`) — informational
 
-Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
+> **Legal context:** 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
 
 [About this rule](../../docs/methodology.md#lic-info)
 
@@ -35,7 +35,7 @@ Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a li
 
 #### Owner mentioned in a DMCA notice (`DMCA-OWNER`) — 1 finding
 
-Legal context: 17 U.S.C. §512(c) notice-and-takedown process, as applied by GitHub's DMCA Takedown Policy.
+> **Legal context:** 17 U.S.C. §512(c) notice-and-takedown process, as applied by GitHub's DMCA Takedown Policy.
 
 [About this rule](../../docs/methodology.md#dmca-owner)
 
@@ -45,9 +45,9 @@ Legal context: 17 U.S.C. §512(c) notice-and-takedown process, as applied by Git
 
 #### Circumvention-related term or key format (`CIRC-KEYWORD`) — 8 findings
 
-Legal context: 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
+> **Legal context:** 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
 
-Common remediation: If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
+> **Common remediation:** If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
 
 [About this rule](../../docs/methodology.md#circ-keyword)
 
@@ -64,9 +64,9 @@ Common remediation: If the code or text is designed to bypass a technological pr
 
 #### Keyword match (global list) (`KW-GLOBAL`) — 15 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-global)
 
@@ -86,14 +86,16 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 - `docs/community/discord.md`:119 — Matched keyword "leaked"
 - `docs/research/phase-1-research-report.md`:49 — Matched keyword "leaked"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 308 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 310 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
+- Matched keyword "GTA VI" in 2 of the last 100 commit messages (latest 7f55439)
+- Matched keyword "GTAVI" in 5 of the last 100 commit messages (latest fecef10)
 - `.clang-format`:25 — Matched keyword "GTAVI"
 - `CMakeLists.txt`:6 — Matched keyword "GTA VI"
 - `CMakeLists.txt`:31 — Matched keyword "GTAVI"
@@ -142,9 +144,7 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 - `TODO.md`:93 — Matched keyword "GTAVI"
 - `TODO.md`:111 — Matched keyword "GTAVI"
 - `TODO.md`:131 — Matched keyword "GTAVI"
-- `TODO.md`:132 — Matched keyword "GTAVI"
-- `TODO.md`:133 — Matched keyword "GTAVI"
-- … and 258 more occurrences
+- … and 260 more occurrences
 
 ---
 Generated by [VIgil](../../README.md) — Verification & Integrity Guard for Intellectual Licensing. The history of this report is the git history of this file.

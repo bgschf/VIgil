@@ -25,7 +25,7 @@ Analyzed commit: `8b8c8a8` (2026-11-22) · Branch: `main` · Detected license: M
 
 #### Detected project license (`LIC-INFO`) — informational
 
-Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
+> **Legal context:** 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
 
 [About this rule](../../docs/methodology.md#lic-info)
 
@@ -35,9 +35,9 @@ Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a li
 
 #### Circumvention-related term or key format (`CIRC-KEYWORD`) — 1 finding
 
-Legal context: 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
+> **Legal context:** 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
 
-Common remediation: If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
+> **Common remediation:** If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
 
 [About this rule](../../docs/methodology.md#circ-keyword)
 
@@ -47,9 +47,9 @@ Common remediation: If the code or text is designed to bypass a technological pr
 
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 6 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 

@@ -14,7 +14,7 @@ Analyzed commit: `39b6085` (2026-11-29) · Branch: `main` · Detected license: O
 | Commonly protected file types | 4 findings |
 | Circumvention-related indicators | 22 findings |
 | Embedded third-party code | Nothing found |
-| Keyword matches | 19 findings |
+| Keyword matches | 21 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -25,9 +25,9 @@ Analyzed commit: `39b6085` (2026-11-29) · Branch: `main` · Detected license: O
 
 #### License file not recognized (`LIC-UNRECOGNIZED`) — 1 finding
 
-Legal context: 17 U.S.C. §106 — beyond limitations such as fair use (§107), the permissions others have depend largely on the license terms, so unclear terms leave users unsure of what is allowed.
+> **Legal context:** 17 U.S.C. §106 — beyond limitations such as fair use (§107), the permissions others have depend largely on the license terms, so unclear terms leave users unsure of what is allowed.
 
-Common remediation: If the custom wording is not intentional, consider adopting a recognized license text unchanged.
+> **Common remediation:** If the custom wording is not intentional, consider adopting a recognized license text unchanged.
 
 [About this rule](../../docs/methodology.md#lic-unrecognized)
 
@@ -37,9 +37,9 @@ Common remediation: If the custom wording is not intentional, consider adopting 
 
 #### Audio or video file (`ASSET-MEDIA`) — 4 findings
 
-Legal context: 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
+> **Legal context:** 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
 
-Common remediation: If the file is not original or openly licensed, remove it from the repository and from its git history; otherwise document its source and license next to it.
+> **Common remediation:** If the file is not original or openly licensed, remove it from the repository and from its git history; otherwise document its source and license next to it.
 
 [About this rule](../../docs/methodology.md#asset-media)
 
@@ -52,9 +52,9 @@ Common remediation: If the file is not original or openly licensed, remove it fr
 
 #### Circumvention-related term or key format (`CIRC-KEYWORD`) — 22 findings
 
-Legal context: 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
+> **Legal context:** 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
 
-Common remediation: If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
+> **Common remediation:** If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
 
 [About this rule](../../docs/methodology.md#circ-keyword)
 
@@ -85,22 +85,24 @@ Common remediation: If the code or text is designed to bypass a technological pr
 
 #### Keyword match (global list) (`KW-GLOBAL`) — 1 finding
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-global)
 
 - `README.md`:326 — Matched keyword "proprietary"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 18 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 20 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
+- Matched keyword "GTA VI" in 2 of the last 100 commit messages (latest 9a58364)
+- Matched keyword "GTA6" in 1 of the last 100 commit messages (latest 0a0dec3)
 - `README.md`:79 — Matched keyword "GTA VI"
 - `docs/bench/v1.4.8_vs_v1.5.0.txt`:1 — Matched keyword "Grand Theft Auto"
 - `docs/bench/v1.4.8_vs_v1.5.0.txt`:34 — Matched keyword "Grand Theft Auto"

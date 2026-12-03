@@ -1,0 +1,154 @@
+{
+  "analyzed_commit": {
+    "date": "2026-12-02T02:33:17+03:00",
+    "sha": "9f22c1ab143fc49abb7dbb12741015423403ca4c"
+  },
+  "branch": "main",
+  "findings": [
+    {
+      "category": "license",
+      "description": "Detected license: GNU General Public License v3.0 (GPL-3.0)",
+      "file_sha256": null,
+      "line": null,
+      "path": "LICENSE",
+      "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 65,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 670,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 671,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\" in repository description",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\" in repository topics",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "launcher/src/components/Credits.tsx",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "launcher/src/components/Credits.tsx",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "launcher/src/components/Credits.tsx",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 170,
+      "path": "launcher/src/screens/Library.tsx",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 417,
+      "path": "launcher/src/screens/Settings.tsx",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 417,
+      "path": "launcher/src/screens/Settings.tsx",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
+      "file_sha256": null,
+      "line": 417,
+      "path": "launcher/src/screens/Settings.tsx",
+      "rule_id": "KW-PORTWATCH"
+    }
+  ],
+  "license": "GNU General Public License v3.0 (GPL-3.0)",
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "tshadofr/Leila",
+  "rules": {
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
+    "KW-PORTWATCH": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (game and publisher names)"
+    },
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 0,
+    "circumvention": 0,
+    "dmca": 0,
+    "keywords": 12,
+    "license": 0,
+    "vendor": 0
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": null
+}

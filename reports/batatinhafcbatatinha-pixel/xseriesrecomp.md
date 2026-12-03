@@ -1,6 +1,6 @@
 # batatinhafcbatatinha-pixel/xseriesrecomp
 
-Analyzed commit: `7e00e8f` (2026-12-01) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `4a3cf26` (2026-12-03) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `7e00e8f` (2026-12-01) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 6 findings |
-| Keyword matches | 15 findings |
+| Keyword matches | 25 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -25,7 +25,7 @@ Analyzed commit: `7e00e8f` (2026-12-01) · Branch: `main` · Detected license: G
 
 #### Detected project license (`LIC-INFO`) — informational
 
-Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
+> **Legal context:** 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
 
 [About this rule](../../docs/methodology.md#lic-info)
 
@@ -35,9 +35,9 @@ Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a li
 
 #### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 2 findings
 
-Legal context: 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
+> **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
-Common remediation: If the file came from another project, keep its original notice intact and include that project's license text.
+> **Common remediation:** If the file came from another project, keep its original notice intact and include that project's license text.
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
@@ -46,9 +46,9 @@ Common remediation: If the file came from another project, keep its original not
 
 #### License file in a subdirectory (`VENDOR-LICENSE`) — 4 findings
 
-Legal context: 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
+> **Legal context:** 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
 
-Common remediation: If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
+> **Common remediation:** If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
 
 [About this rule](../../docs/methodology.md#vendor-license)
 
@@ -61,9 +61,9 @@ Common remediation: If the bundled code's license requires attribution, keep thi
 
 #### Keyword match (global list) (`KW-GLOBAL`) — 15 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-global)
 
@@ -82,6 +82,25 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 - `third_party/tombox-pe/LICENSE-GPL`:65 — Matched keyword "proprietary"
 - `third_party/tombox-pe/LICENSE-GPL`:670 — Matched keyword "proprietary"
 - `third_party/tombox-pe/LICENSE-GPL`:671 — Matched keyword "proprietary"
+
+#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 10 findings
+
+> **Legal context:** 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
+
+> **Common remediation:** If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.
+
+[About this rule](../../docs/methodology.md#kw-owncopy)
+
+- Matched keyword "your own dump" in 1 of the last 38 commit messages (latest 3262e62)
+- `README.md`:6 — Matched keyword "your own dump"
+- `runtime/README.md`:47 — Matched keyword "your own dump"
+- `runtime/README.md`:129 — Matched keyword "legally obtained copy"
+- `runtime/README.md`:305 — Matched keyword "your own dump"
+- `runtime/apps/victory/src/play.rs`:840 — Matched keyword "your own dump"
+- `runtime/docs/README-foxhound.md`:8 — Matched keyword "legally obtained copy"
+- `runtime/docs/README-foxhound.md`:45 — Matched keyword "your own dump"
+- `runtime/docs/linux-proton.md`:35 — Matched keyword "your own dump"
+- `runtime/victory.example.toml`:7 — Matched keyword "your own dump"
 
 ---
 Generated by [VIgil](../../README.md) — Verification & Integrity Guard for Intellectual Licensing. The history of this report is the git history of this file.

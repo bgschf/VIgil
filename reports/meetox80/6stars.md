@@ -25,9 +25,9 @@ Analyzed commit: `480d9a4` (2026-11-22) · Branch: `main` · Detected license: n
 
 #### No license found (`LIC-NONE`) — 1 finding
 
-Legal context: 17 U.S.C. §106 — without a license, the default is that the copyright owner reserves all exclusive rights.
+> **Legal context:** 17 U.S.C. §106 — without a license, the default is that the copyright owner reserves all exclusive rights.
 
-Common remediation: If the project is meant to be reused or forked, add a recognized license file at the repository root.
+> **Common remediation:** If the project is meant to be reused or forked, add a recognized license file at the repository root.
 
 [About this rule](../../docs/methodology.md#lic-none)
 
@@ -37,9 +37,9 @@ Common remediation: If the project is meant to be reused or forked, add a recogn
 
 #### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 1 finding
 
-Legal context: 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
+> **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
-Common remediation: If the file came from another project, keep its original notice intact and include that project's license text.
+> **Common remediation:** If the file came from another project, keep its original notice intact and include that project's license text.
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
@@ -47,9 +47,9 @@ Common remediation: If the file came from another project, keep its original not
 
 #### License file in a subdirectory (`VENDOR-LICENSE`) — 2 findings
 
-Legal context: 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
+> **Legal context:** 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
 
-Common remediation: If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
+> **Common remediation:** If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
 
 [About this rule](../../docs/methodology.md#vendor-license)
 
@@ -60,9 +60,9 @@ Common remediation: If the bundled code's license requires attribution, keep thi
 
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 6 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 

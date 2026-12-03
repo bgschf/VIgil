@@ -25,7 +25,7 @@ Analyzed commit: `1e59305` (2026-11-29) · Branch: `main` · Detected license: G
 
 #### Detected project license (`LIC-INFO`) — informational
 
-Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
+> **Legal context:** 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
 
 [About this rule](../../docs/methodology.md#lic-info)
 
@@ -35,9 +35,9 @@ Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a li
 
 #### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 3 findings
 
-Legal context: 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
+> **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
-Common remediation: If the file came from another project, keep its original notice intact and include that project's license text.
+> **Common remediation:** If the file came from another project, keep its original notice intact and include that project's license text.
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
@@ -49,9 +49,9 @@ Common remediation: If the file came from another project, keep its original not
 
 #### Keyword match (global list) (`KW-GLOBAL`) — 9 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-global)
 

@@ -11,7 +11,7 @@ Analyzed commit: `cab9bb6` (2026-11-23) · Branch: `main` · Detected license: n
 |---|---|
 | Project license | 1 finding |
 | DMCA notice history | Nothing found |
-| Commonly protected file types | Nothing found |
+| Commonly protected file types | 6 findings |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | Nothing found |
 | Keyword matches | 10 findings |
@@ -25,21 +25,38 @@ Analyzed commit: `cab9bb6` (2026-11-23) · Branch: `main` · Detected license: n
 
 #### No license found (`LIC-NONE`) — 1 finding
 
-Legal context: 17 U.S.C. §106 — without a license, the default is that the copyright owner reserves all exclusive rights.
+> **Legal context:** 17 U.S.C. §106 — without a license, the default is that the copyright owner reserves all exclusive rights.
 
-Common remediation: If the project is meant to be reused or forked, add a recognized license file at the repository root.
+> **Common remediation:** If the project is meant to be reused or forked, add a recognized license file at the repository root.
 
 [About this rule](../../docs/methodology.md#lic-none)
 
 - No license file was found at the repository root and GitHub reports no license.
 
+### Commonly protected file types
+
+#### Screenshot or gameplay image (`ASSET-SCREENSHOT`) — 6 findings
+
+> **Legal context:** 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
+
+> **Common remediation:** If the image shows a third-party game, keeping it in the repository is commonly weighed against linking to or describing the result instead.
+
+[About this rule](../../docs/methodology.md#asset-screenshot)
+
+- `docs/screenshots/character-parts.png` — Screenshot or gameplay image (matched by path)
+- `docs/screenshots/model-assembly.png` — Screenshot or gameplay image (matched by path)
+- `docs/screenshots/model-preview.png` — Screenshot or gameplay image (matched by path)
+- `docs/screenshots/staged-texture.png` — Screenshot or gameplay image (matched by path)
+- `docs/screenshots/texture-dictionary.png` — Screenshot or gameplay image (matched by path)
+- `docs/screenshots/texture-search.png` — Screenshot or gameplay image (matched by path)
+
 ### Keyword matches
 
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 10 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 

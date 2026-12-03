@@ -14,7 +14,7 @@ Analyzed commit: `3a7d8d1` (2026-11-22) · Branch: `main` · Detected license: C
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 1 finding |
-| Keyword matches | 27 findings |
+| Keyword matches | 28 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -25,7 +25,7 @@ Analyzed commit: `3a7d8d1` (2026-11-22) · Branch: `main` · Detected license: C
 
 #### Detected project license (`LIC-INFO`) — informational
 
-Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
+> **Legal context:** 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
 
 [About this rule](../../docs/methodology.md#lic-info)
 
@@ -35,9 +35,9 @@ Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a li
 
 #### License file in a subdirectory (`VENDOR-LICENSE`) — 1 finding
 
-Legal context: 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
+> **Legal context:** 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
 
-Common remediation: If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
+> **Common remediation:** If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
 
 [About this rule](../../docs/methodology.md#vendor-license)
 
@@ -45,11 +45,21 @@ Common remediation: If the bundled code's license requires attribution, keep thi
 
 ### Keyword matches
 
+#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 1 finding
+
+> **Legal context:** 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
+
+> **Common remediation:** If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.
+
+[About this rule](../../docs/methodology.md#kw-owncopy)
+
+- `README.md`:8 — Matched keyword "bring your own copy"
+
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 27 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 

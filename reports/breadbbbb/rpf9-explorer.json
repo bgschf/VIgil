@@ -14,6 +14,54 @@
       "rule_id": "LIC-NONE"
     },
     {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "75588b037579ffa121cea06bbf87980bffb9475acb5e9f88297aa7e9f3dfefa0",
+      "line": null,
+      "path": "docs/screenshots/character-parts.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "cdf1d643558983c665c963843c482b25ebf11250c2509d7dbc37839034cf6bcc",
+      "line": null,
+      "path": "docs/screenshots/model-assembly.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "ca54d38525c3fb71174ce73ba89479995cc117328d22ffc0a419a6c6ecdd09c0",
+      "line": null,
+      "path": "docs/screenshots/model-preview.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "a66b6ac5744f31b7e74db22e5d0da8174598c0a97d8e0ca379ce7458cf7c6a2a",
+      "line": null,
+      "path": "docs/screenshots/staged-texture.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "1ec11a4ec25a7a25fca53045400041089c8f1a0c9a5af69021052a8a1ed55436",
+      "line": null,
+      "path": "docs/screenshots/texture-dictionary.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "b54bbac6b5f42ae9dad0244825a71588425ecc4608df01f7805f1c3d9fe55030",
+      "line": null,
+      "path": "docs/screenshots/texture-search.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
       "category": "keywords",
       "description": "Matched keyword \"GTA6\" in repository topics",
       "file_sha256": null,
@@ -103,9 +151,15 @@
   "reason": null,
   "repo": "breadbbbb/rpf9-explorer",
   "rules": {
+    "ASSET-SCREENSHOT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.",
+      "remediation": "If the image shows a third-party game, keeping it in the repository is commonly weighed against linking to or describing the result instead.",
+      "title": "Screenshot or gameplay image"
+    },
     "KW-PORTWATCH": {
       "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (game and publisher names)"
     },
@@ -119,7 +173,7 @@
   "schema_version": 2,
   "status": "analyzed",
   "summary": {
-    "assets": 0,
+    "assets": 6,
     "circumvention": 0,
     "dmca": 0,
     "keywords": 10,

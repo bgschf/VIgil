@@ -14,7 +14,7 @@ Analyzed commit: `32683d8` (2026-11-24) · Branch: `main` · Detected license: n
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | Nothing found |
-| Keyword matches | 8 findings |
+| Keyword matches | 9 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -25,9 +25,9 @@ Analyzed commit: `32683d8` (2026-11-24) · Branch: `main` · Detected license: n
 
 #### No license found (`LIC-NONE`) — 1 finding
 
-Legal context: 17 U.S.C. §106 — without a license, the default is that the copyright owner reserves all exclusive rights.
+> **Legal context:** 17 U.S.C. §106 — without a license, the default is that the copyright owner reserves all exclusive rights.
 
-Common remediation: If the project is meant to be reused or forked, add a recognized license file at the repository root.
+> **Common remediation:** If the project is meant to be reused or forked, add a recognized license file at the repository root.
 
 [About this rule](../../docs/methodology.md#lic-none)
 
@@ -37,22 +37,23 @@ Common remediation: If the project is meant to be reused or forked, add a recogn
 
 #### Keyword match (global list) (`KW-GLOBAL`) — 1 finding
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-global)
 
 - `README.md`:75 — Matched keyword "leaked"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 7 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 8 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
+- Matched keyword "GTA VI" in 1 of the last 22 commit messages (latest 95c1bd8)
 - Matched keyword "GTA VI" in repository description
 - `README.md`:1 — Matched keyword "GTA6"
 - `README.md`:3 — Matched keyword "GTA VI"

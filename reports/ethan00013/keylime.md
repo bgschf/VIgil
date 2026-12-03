@@ -14,7 +14,7 @@ Analyzed commit: `40215ae` (2026-11-29) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | 2 findings |
 | Embedded third-party code | 465 findings |
-| Keyword matches | 27 findings |
+| Keyword matches | 29 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -25,7 +25,7 @@ Analyzed commit: `40215ae` (2026-11-29) · Branch: `main` · Detected license: G
 
 #### Detected project license (`LIC-INFO`) — informational
 
-Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
+> **Legal context:** 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
 
 [About this rule](../../docs/methodology.md#lic-info)
 
@@ -35,9 +35,9 @@ Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a li
 
 #### Circumvention-related term or key format (`CIRC-KEYWORD`) — 2 findings
 
-Legal context: 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
+> **Legal context:** 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
 
-Common remediation: If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
+> **Common remediation:** If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
 
 [About this rule](../../docs/methodology.md#circ-keyword)
 
@@ -48,9 +48,9 @@ Common remediation: If the code or text is designed to bypass a technological pr
 
 #### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 462 findings
 
-Legal context: 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
+> **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
-Common remediation: If the file came from another project, keep its original notice intact and include that project's license text.
+> **Common remediation:** If the file came from another project, keep its original notice intact and include that project's license text.
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
@@ -108,9 +108,9 @@ Common remediation: If the file came from another project, keep its original not
 
 #### License file in a subdirectory (`VENDOR-LICENSE`) — 3 findings
 
-Legal context: 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
+> **Legal context:** 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
 
-Common remediation: If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
+> **Common remediation:** If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
 
 [About this rule](../../docs/methodology.md#vendor-license)
 
@@ -122,9 +122,9 @@ Common remediation: If the bundled code's license requires attribution, keep thi
 
 #### Keyword match (global list) (`KW-GLOBAL`) — 4 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-global)
 
@@ -133,14 +133,16 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 - `LICENSE`:671 — Matched keyword "proprietary"
 - `third_party/opus/README`:138 — Matched keyword "proprietary"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 23 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 25 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
+- Matched keyword "GTA VI" in 3 of the last 72 commit messages (latest f426c79)
+- Matched keyword "Rockstar" in 1 of the last 72 commit messages (latest 3ac052a)
 - `README.md`:9 — Matched keyword "GTA VI"
 - `README.md`:281 — Matched keyword "GTA VI"
 - `README.md`:288 — Matched keyword "GTA VI"

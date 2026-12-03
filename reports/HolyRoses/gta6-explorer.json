@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-02T10:23:54-05:00",
-    "sha": "f42c5a7ace49b9664cea40a966fea64c1e5ea500"
+    "date": "2026-12-03T12:34:38-05:00",
+    "sha": "a2b368246f4ae32a4ced5b634c87356a5d89ce2b"
   },
   "branch": "main",
   "findings": [
@@ -249,7 +249,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 433,
+      "line": 450,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -257,7 +257,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 434,
+      "line": 451,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -265,7 +265,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 435,
+      "line": 452,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -313,7 +313,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 6925,
+      "line": 6927,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -321,7 +321,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 7149,
+      "line": 7151,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -329,7 +329,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 7175,
+      "line": 7177,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -337,7 +337,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 7183,
+      "line": 7185,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -345,7 +345,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 7186,
+      "line": 7188,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -353,7 +353,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 7266,
+      "line": 7268,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -537,7 +537,7 @@
   "rules": {
     "KW-PORTWATCH": {
       "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (game and publisher names)"
     },

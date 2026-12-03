@@ -1,130 +1,43 @@
 {
-  "analyzed_commit": {
-    "date": "2026-12-01T20:11:31+01:00",
-    "sha": "dfc39e1aac7dfd9bbacfecf363ac610af5815380"
-  },
-  "branch": "main",
+  "analyzed_commit": null,
+  "branch": null,
   "findings": [
     {
-      "category": "license",
-      "description": "Detected license: GNU General Public License v3.0 (GPL-3.0)",
+      "category": "dmca",
+      "description": "Mentioned in GitHub DMCA notice dated 2026-12-03: https://github.com/github/dmca/blob/master/2026/12/2026-12-03-take-two.md",
       "file_sha256": null,
       "line": null,
-      "path": "LICENSE",
-      "rule_id": "LIC-INFO"
-    },
-    {
-      "category": "vendor",
-      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
-      "file_sha256": "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6",
-      "line": null,
-      "path": "research/LICENSE",
-      "rule_id": "VENDOR-LICENSE"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 65,
-      "path": "LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 670,
-      "path": "LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 671,
-      "path": "LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 330,
-      "path": "README.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 334,
-      "path": "README.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 53,
-      "path": "research/LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 335,
-      "path": "research/LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 336,
-      "path": "research/LICENSE",
-      "rule_id": "KW-GLOBAL"
+      "path": "2026/12/2026-12-03-take-two.md",
+      "rule_id": "DMCA-REPO"
     }
   ],
-  "license": "GNU General Public License v3.0 (GPL-3.0)",
+  "license": null,
   "not_evaluated": [
     "Copied snippets",
     "Dependency licenses",
     "Subjective analysis (fair use, etc.)"
   ],
-  "reason": null,
+  "reason": "repository not found or not public",
   "repo": "stellarr-studio/kelvaroq",
   "rules": {
-    "KW-GLOBAL": {
+    "DMCA-REPO": {
       "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
-      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
-      "title": "Keyword match (global list)"
-    },
-    "LIC-INFO": {
-      "informational": true,
-      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
-      "remediation": null,
-      "title": "Detected project license"
-    },
-    "VENDOR-LICENSE": {
-      "informational": false,
-      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
-      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
-      "title": "License file in a subdirectory"
+      "legal_basis": "17 U.S.C. §512(c) sets out the notice-and-takedown process service providers such as GitHub follow; §512(g) provides for counter-notices. GitHub applies it through its DMCA Takedown Policy.",
+      "remediation": "If the notice applies to current content, GitHub's process allows removing the identified material or, if the notice is believed mistaken, filing a counter-notice under §512(g).",
+      "title": "Repository mentioned in a DMCA notice"
     }
   },
   "schema_version": 2,
-  "status": "analyzed",
+  "status": "unavailable",
   "summary": {
     "assets": 0,
     "circumvention": 0,
-    "dmca": 0,
-    "keywords": 8,
+    "dmca": 1,
+    "keywords": 0,
     "license": 0,
-    "vendor": 1
+    "vendor": 0
   },
   "suppressed": [],
   "truncated": {},
-  "unavailable_since": null
+  "unavailable_since": "2026-12-03"
 }

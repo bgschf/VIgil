@@ -95,6 +95,14 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"GTA6\" in 9 of the last 100 commit messages (latest 14ca063)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
       "line": 51,
@@ -484,14 +492,6 @@
       "line": 89,
       "path": "docs/path-rewrite.md",
       "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 140,
-      "path": "docs/path-rewrite.md",
-      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "GNU General Public License v3.0 (GPL-3.0)",
@@ -517,7 +517,7 @@
     },
     "KW-PORTWATCH": {
       "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (game and publisher names)"
     },
@@ -546,13 +546,13 @@
     "assets": 0,
     "circumvention": 2,
     "dmca": 0,
-    "keywords": 142,
+    "keywords": 143,
     "license": 0,
     "vendor": 3
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 87
+    "KW-PORTWATCH": 88
   },
   "unavailable_since": null
 }

@@ -1,0 +1,342 @@
+{
+  "analyzed_commit": {
+    "date": "2026-12-02T21:03:34Z",
+    "sha": "eeb066dd04b85bb51dc13c72c6cc7d1a5f17c86b"
+  },
+  "branch": "main",
+  "findings": [
+    {
+      "category": "license",
+      "description": "Detected license: GNU General Public License v3.0 (GPL-3.0)",
+      "file_sha256": null,
+      "line": null,
+      "path": "LICENSE",
+      "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "assets",
+      "description": "Font file (matched by extension) — an open font license file is present in the same folder",
+      "file_sha256": "bc6e854971cea46b463be6f9eef4d9cd52f51cfc1fc0dd90c9d3e6483dc0ec61",
+      "line": null,
+      "path": "crates/vesper-gpu/assets/fonts/Montserrat-Bold.ttf",
+      "rule_id": "ASSET-FONT"
+    },
+    {
+      "category": "assets",
+      "description": "Font file (matched by extension) — an open font license file is present in the same folder",
+      "file_sha256": "dae47428bb041f9716604e0e07b5b0c8585b3bdd8183362f75c69fe7bb3cfaf4",
+      "line": null,
+      "path": "crates/vesper-gpu/assets/fonts/Montserrat-Medium.ttf",
+      "rule_id": "ASSET-FONT"
+    },
+    {
+      "category": "assets",
+      "description": "Font file (matched by extension) — an open font license file is present in the same folder",
+      "file_sha256": "3e8abe50c44c82e2242e97d1ec8c0d385c4890cdc50447bcdb8605c81a38cfb2",
+      "line": null,
+      "path": "crates/vesper-gpu/assets/fonts/Montserrat-Regular.ttf",
+      "rule_id": "ASSET-FONT"
+    },
+    {
+      "category": "assets",
+      "description": "Font file (matched by extension) — an open font license file is present in the same folder",
+      "file_sha256": "b4e1563393d73fdff491a869441245aef31add2ec03d9c97a6dae4de07c52fd0",
+      "line": null,
+      "path": "crates/vesper-gpu/assets/fonts/Montserrat-SemiBold.ttf",
+      "rule_id": "ASSET-FONT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 19,
+      "path": "crates/vesper-formats/src/texture.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 1,
+      "path": "crates/vesper-gpu/assets/fonts/OFL.txt",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 4,
+      "path": "crates/vesper-shader/src/gfx10/opcodes.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 14,
+      "path": ".cursor/rules/vesper.mdc",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 60,
+      "path": ".github/ISSUE_TEMPLATE/bug_launcher.yml",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 13,
+      "path": ".github/ISSUE_TEMPLATE/bug_runtime.yml",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 26,
+      "path": ".github/ISSUE_TEMPLATE/bug_runtime.yml",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 13,
+      "path": ".github/ISSUE_TEMPLATE/telemetry_report.yml",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 24,
+      "path": ".github/ISSUE_TEMPLATE/telemetry_report.yml",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 31,
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": ".github/copilot-instructions.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 2,
+      "path": ".gitignore",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked executable\"",
+      "file_sha256": null,
+      "line": 36,
+      "path": "AGENTS.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 36,
+      "path": "AGENTS.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "CLAUDE.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 42,
+      "path": "CONTRIBUTING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 65,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 670,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 671,
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 26,
+      "path": "README.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 825,
+      "path": "crates/vesper-gpu/src/ambient.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 178,
+      "path": "crates/vesper-gpu/src/port_descriptors.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 561,
+      "path": "crates/vesper-gpu/src/port_descriptors.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8834,
+      "path": "crates/vesper-gpu/src/shadow.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8842,
+      "path": "crates/vesper-gpu/src/shadow.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 37,
+      "path": "crates/vesper-loader/src/thunks.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 134,
+      "path": "crates/vesper-loader/src/thunks.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 141,
+      "path": "crates/vesper-loader/src/tls.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "docs/asset-policy.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "vesper.example.toml",
+      "rule_id": "KW-OWNCOPY"
+    }
+  ],
+  "license": "GNU General Public License v3.0 (GPL-3.0)",
+  "not_evaluated": [
+    "Copied snippets",
+    "Dependency licenses",
+    "Subjective analysis (fair use, etc.)"
+  ],
+  "reason": null,
+  "repo": "monte-alt/vesper",
+  "rules": {
+    "ASSET-FONT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.",
+      "remediation": "If the font is not openly licensed, replace it with an openly licensed font or remove it; otherwise keep its license file next to it.",
+      "title": "Font file"
+    },
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
+    "KW-OWNCOPY": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.",
+      "remediation": "If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.",
+      "title": "Keyword match (supply-your-own-copy instructions)"
+    },
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
+    },
+    "VENDOR-COPYRIGHT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
+      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
+      "title": "Copyright notice naming another holder"
+    }
+  },
+  "schema_version": 2,
+  "status": "analyzed",
+  "summary": {
+    "assets": 4,
+    "circumvention": 0,
+    "dmca": 0,
+    "keywords": 27,
+    "license": 0,
+    "vendor": 3
+  },
+  "suppressed": [],
+  "truncated": {},
+  "unavailable_since": null
+}

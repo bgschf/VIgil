@@ -14,7 +14,7 @@ Analyzed commit: `4381033` (2026-11-28) · Branch: `main` · Detected license: M
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | Nothing found |
-| Keyword matches | 5 findings |
+| Keyword matches | 12 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -25,7 +25,7 @@ Analyzed commit: `4381033` (2026-11-28) · Branch: `main` · Detected license: M
 
 #### Detected project license (`LIC-INFO`) — informational
 
-Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
+> **Legal context:** 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
 
 [About this rule](../../docs/methodology.md#lic-info)
 
@@ -33,14 +33,30 @@ Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a li
 
 ### Keyword matches
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 5 findings
+#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 5 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.
+
+[About this rule](../../docs/methodology.md#kw-owncopy)
+
+- `CONTRIBUTING.md`:20 — Matched keyword "legally obtained copy"
+- `NOTICE`:14 — Matched keyword "legally obtained copy"
+- `README.md`:346 — Matched keyword "legally obtained copy"
+- `README.md`:387 — Matched keyword "legally purchased copy"
+- `docs/rpf9_format.md`:125 — Matched keyword "legally obtained copy"
+
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 7 findings
+
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
+
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
+- Matched keyword "GTA6" in 1 of the last 100 commit messages (latest 0d796a0)
+- Matched keyword "RAGE engine" in 1 of the last 100 commit messages (latest 544b858)
 - `examples/import_hashes.sh`:5 — Matched keyword "GTA6"
 - `examples/import_hashes.sh`:15 — Matched keyword "GTA6"
 - `examples/import_hashes.sh`:25 — Matched keyword "GTA6"

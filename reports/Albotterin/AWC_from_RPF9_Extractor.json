@@ -22,6 +22,166 @@
       "rule_id": "ASSET-FONT"
     },
     {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "d4bc3b5cac917798fc8b62df53056af4fe98eb9d2fb3558f35b535ff51eead6c",
+      "line": null,
+      "path": "extractor/docs/screenshots/01-main.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "65d07a0c1cf33075f83f1d04f036618513f56e05f1d5d9070a0f62d1040d8d52",
+      "line": null,
+      "path": "extractor/docs/screenshots/02-player.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "94f5af64c1f681d066003520c712a2c8892b91e4602d8db2cc33340ebe162170",
+      "line": null,
+      "path": "extractor/docs/screenshots/03-extracting.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "024b5905939fb296bcf18ec946e3ebb4d8101346e016de0a86d91aa41edd56f6",
+      "line": null,
+      "path": "extractor/docs/screenshots/04-german.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "1b310361cfc7337035507afc56de9787033fd3fa44773cdf3d7a8260c1092b68",
+      "line": null,
+      "path": "extractor/docs/screenshots/05-groups.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "197f5986525020cfbe9c83e1f0e7b89e02f867c5b71a7779b0409c483f920558",
+      "line": null,
+      "path": "extractor/docs/screenshots/08-main-stations.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "c9d90a187ccd934314fb096227dc45b54ba753342b8712dee20525cba3fea40a",
+      "line": null,
+      "path": "extractor/docs/screenshots/09-stations.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "56dcea744259dd0d50836c206faae2394ef23dddb5745a86e1377f079956fe74",
+      "line": null,
+      "path": "extractor/docs/screenshots/10-stations-de.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "53eae97b03edfe48d1f4a2a88a8cffb9eaafa461a499095dc51c01835c5e5349",
+      "line": null,
+      "path": "extractor/docs/screenshots/11-score-folder-de.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "02814b0645b90796e746308122b0442f837b02f1052cd6d3242666a664a32d00",
+      "line": null,
+      "path": "extractor/docs/screenshots/11-score-folder.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "bbc8b3f853f0234fc9d19af9ff1bad504e16d48073882f17e8a4ae676e88518d",
+      "line": null,
+      "path": "radio/docs/screenshots/06-radio.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "d6308725aad7f50e87cbcaa54b5982cc97bb390c2afc3c347143510b8efe16ff",
+      "line": null,
+      "path": "radio/docs/screenshots/07-radio-setup.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "81d7a6779d7aaa6930eb9943dce8db663cf0127bb2ebb7efd7aa1fb7249a76e2",
+      "line": null,
+      "path": "radio/docs/screenshots/08-app-podcasts.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "a9372d7b33890410b2ebe1092fd6d18ab29519007f1956cfa6354eab0d71e421",
+      "line": null,
+      "path": "radio/docs/screenshots/09-app-radio-de.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "7bb0ff4ad7fb9689a6c923b459ef5e7b267a6f8eeef6ef2774bf8eabdc7ba7b7",
+      "line": null,
+      "path": "radio/docs/screenshots/09-app-radio.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "91a4bd88603f260c8384fba6ff0d9b041c1dd20ed44e4e2f53bf25985a851bc0",
+      "line": null,
+      "path": "radio/docs/screenshots/10-app-player-de.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "12d669edb2a5afbb9caf3df6dbc503fbf2fd2c085939f671850ede164deafe14",
+      "line": null,
+      "path": "radio/docs/screenshots/10-app-player.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "c690bd4c9dba378f1cd2038a7b457448ee8f0ff028814363dc69418e15144586",
+      "line": null,
+      "path": "radio/docs/screenshots/11-app-ondemand-de.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "b8fcf738632147c78abd6dc01880cecd48e5655f8b96bc656af550c3ed08ff66",
+      "line": null,
+      "path": "radio/docs/screenshots/11-app-ondemand.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "2f7816489ce59495d99e5b94fbdfa7e065d8e349ebdce3314ab5d02a9bdc16b3",
+      "line": null,
+      "path": "radio/docs/screenshots/awc_radio_stations_table.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
@@ -52,6 +212,14 @@
       "line": 368,
       "path": "radio/android/test/org/awctool/radio/EngineTest.java",
       "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\" in 1 of the last 53 commit messages (latest 55a580e)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
@@ -444,14 +612,6 @@
       "line": 144,
       "path": "radio/docs/RADIO-PROGRESS.de.md",
       "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Vice City\"",
-      "file_sha256": null,
-      "line": 38,
-      "path": "radio/docs/RADIO-PROGRESS.md",
-      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "MIT License (MIT)",
@@ -469,6 +629,12 @@
       "remediation": "If the font is not openly licensed, replace it with an openly licensed font or remove it; otherwise keep its license file next to it.",
       "title": "Font file"
     },
+    "ASSET-SCREENSHOT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.",
+      "remediation": "If the image shows a third-party game, keeping it in the repository is commonly weighed against linking to or describing the result instead.",
+      "title": "Screenshot or gameplay image"
+    },
     "KW-GLOBAL": {
       "informational": false,
       "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
@@ -477,7 +643,7 @@
     },
     "KW-PORTWATCH": {
       "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (game and publisher names)"
     },
@@ -497,16 +663,16 @@
   "schema_version": 2,
   "status": "analyzed",
   "summary": {
-    "assets": 1,
+    "assets": 21,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 62,
+    "keywords": 63,
     "license": 0,
     "vendor": 1
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 9
+    "KW-PORTWATCH": 10
   },
   "unavailable_since": null
 }

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-02T13:09:08-05:00",
-    "sha": "1f6eee89876c6cff52dd035518d402654fe3a334"
+    "date": "2026-12-03T13:22:57-05:00",
+    "sha": "3dbd89a192695fb829ea264882bb8923eaf30e6a"
   },
   "branch": "master",
   "findings": [
@@ -17,7 +17,7 @@
       "category": "circumvention",
       "description": "Matched pattern \"crack\"",
       "file_sha256": null,
-      "line": 1594,
+      "line": 1641,
       "path": "crates/sixng-core/src/export.rs",
       "rule_id": "CIRC-KEYWORD"
     },
@@ -25,7 +25,7 @@
       "category": "circumvention",
       "description": "Matched pattern \"crack\"",
       "file_sha256": null,
-      "line": 1604,
+      "line": 1651,
       "path": "crates/sixng-core/src/export.rs",
       "rule_id": "CIRC-KEYWORD"
     },
@@ -161,7 +161,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 1469,
+      "line": 1694,
       "path": "crates/sixng-core/src/bodyshape.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -169,7 +169,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 1471,
+      "line": 1696,
       "path": "crates/sixng-core/src/bodyshape.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -449,7 +449,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 1193,
+      "line": 1206,
       "path": "crates/sixng-cli/src/main.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -457,7 +457,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 1582,
+      "line": 1595,
       "path": "crates/sixng-cli/src/main.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -465,7 +465,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 2036,
+      "line": 2061,
       "path": "crates/sixng-cli/src/main.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -665,7 +665,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 5092,
+      "line": 5638,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -673,7 +673,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 7002,
+      "line": 7595,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -681,7 +681,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 7410,
+      "line": 8003,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -689,7 +689,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 7431,
+      "line": 8024,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -697,7 +697,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 14008,
+      "line": 14825,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -749,7 +749,7 @@
     },
     "KW-PORTWATCH": {
       "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (game and publisher names)"
     },

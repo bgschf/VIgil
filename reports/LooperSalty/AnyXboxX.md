@@ -13,9 +13,9 @@ Unavailable since: 2026-12-02
 
 #### Repository mentioned in a DMCA notice (`DMCA-REPO`) — 1 finding
 
-Legal context: 17 U.S.C. §512(c) sets out the notice-and-takedown process service providers such as GitHub follow; §512(g) provides for counter-notices. GitHub applies it through its DMCA Takedown Policy.
+> **Legal context:** 17 U.S.C. §512(c) sets out the notice-and-takedown process service providers such as GitHub follow; §512(g) provides for counter-notices. GitHub applies it through its DMCA Takedown Policy.
 
-Common remediation: If the notice applies to current content, GitHub's process allows removing the identified material or, if the notice is believed mistaken, filing a counter-notice under §512(g).
+> **Common remediation:** If the notice applies to current content, GitHub's process allows removing the identified material or, if the notice is believed mistaken, filing a counter-notice under §512(g).
 
 [About this rule](../../docs/methodology.md#dmca-repo)
 

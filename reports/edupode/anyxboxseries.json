@@ -142,6 +142,238 @@
       "rule_id": "ASSET-MEDIA"
     },
     {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "2c24939afc610588958da5f3703634f109fa4230efe34f43cf6d7906ff33256b",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid0.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "c0ea3ca46492f75ed017bbcf17280731b05c9d009ad1574830069d6105f940d5",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid1.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "73199e7c46ba151226895ef5a664aba75680e165e227d8fd623874cb296e788a",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid2.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "2ba8f9fd5300d6434f165d772c0369cd426bc944a74e2e29fbaee79bf9892dd7",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_End.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "d5b0b7e44c6a5a81a3ace1f6f1c1b24eb95cd883f27e3bcd3b4bd0046e77e9ae",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_Horizontal.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "5d8fa100a1cfb5f34463cd64aadba7e8ca603b2bc1dcf2f786e4685861765164",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_Vertical.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "16dfc23dbf37160e445f4290e3a5e25cdc5c484493eb38e6625694e264e6bd79",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Default.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "89864c47490f8e4fec2bcd392867c738a7dae9a968ff9713d3c0d05b5da169a9",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Smoke.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "fd1633be0197f5a21d2759aa48e67719f7d20fdc06704d139a37895c824ff57e",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Spark.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "daf90eaf30742b5079203d1e531226247bfcf94e6da82cf448208b36385a765b",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_DoubleLaser.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "dbd241af33ae2addc72c3deca3d702fa0d3caa6af0463e6b691c670d43049ec7",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_Rocket.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "1c8588c0335b8650a6bbb4cccb44b2fdaa0dda1b03d7981c183384e465e28995",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_TripleLaser.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "6cc1bdfbe1b926c8ab37118196d1f42ccd16e4c662781ba2d99458b272d0a62c",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Laser.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "a5ad40ed3cb06f5a80e545767b176f844c61b127a76c4c62b3357d2439cdc92e",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Mine.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "5bcb7cfd6f63208d41fbe16527169d526cfbc55bf81499a7e5336fb7e85ed3d2",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Rocket.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "e90c1c3a46123704e48cafcc3a2e9a1508aefaa7c55b9024a1dd14ced6f440b1",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Base.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "1fa324f2990dacc70ed7b9a713e835213baf6a25f28c27bc28a936d2f8e01b7f",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Overlay.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "b26ae4a5cfabe9f0a001cb1d187bf041685062d39746a3b158190ff05d932199",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Silhouette.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "790319258e1191656e9565046a640d020fe34e2d76b643d4fd213da7fd6f4cab",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Base.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "b4321246fb7a93efbb489233b6a5bfb2f9322327cdbcffc68c064ac3d0e2304c",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Overlay.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "d4850403434260c5eddd90b089f3451e682443a2805a257eeb7b3e4eb78226d3",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Silhouette.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "17d1fc1a725047eaa171c7596a95d16875ef3cf5378ebbf2f1b61543f9179e81",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Base.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "91338a01dfc7abbf72c8c202018d429578bf1a5063f1bef6ac563762a748c071",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Overlay.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "27614251f9d224eeeff2774247f2aec399944f0e45162a5ba7f29b22e9756c59",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Silhouette.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "264c12a4132ddb5b29523ad20b2007b5bd4accea4652eb6b9341c7a3908c69a9",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Base.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "5d390a62c782c3119fc615cfe78ed2c5ae29e430c5b5682625437133da606569",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Overlay.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "23369c1af10716b2a2ecaf992cddae8cf1091885942feacf8c4b2062fba4e21b",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Silhouette.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "ed9df472db197b5b47deb5f36603050851fd0e74711d9ebee8b66608f71abf23",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/ShipShield/ShipShield_Base.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "c163f5efd1f6f68a18d5b04b3e7932b941769aa0f0eff6efa53880470698605b",
+      "line": null,
+      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/ShipShield/ShipShield_Move.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
@@ -292,6 +524,14 @@
       "line": 5,
       "path": "victory/victory-fxceless-visual-comparison/docs/asset-policy.md",
       "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "victory/victory-fxceless-visual-comparison/victory.example.toml",
+      "rule_id": "KW-OWNCOPY"
     },
     {
       "category": "keywords",
@@ -709,15 +949,27 @@
       "remediation": "If the file is not original or openly licensed, remove it from the repository and from its git history; otherwise document its source and license next to it.",
       "title": "Audio or video file"
     },
+    "ASSET-SCREENSHOT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.",
+      "remediation": "If the image shows a third-party game, keeping it in the repository is commonly weighed against linking to or describing the result instead.",
+      "title": "Screenshot or gameplay image"
+    },
     "KW-GLOBAL": {
       "informational": false,
       "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (global list)"
     },
+    "KW-OWNCOPY": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.",
+      "remediation": "If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.",
+      "title": "Keyword match (supply-your-own-copy instructions)"
+    },
     "KW-PORTWATCH": {
       "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (game and publisher names)"
     },
@@ -743,10 +995,10 @@
   "schema_version": 2,
   "status": "analyzed",
   "summary": {
-    "assets": 16,
+    "assets": 45,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 143,
+    "keywords": 144,
     "license": 1,
     "vendor": 5
   },

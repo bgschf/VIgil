@@ -30,6 +30,14 @@
       "rule_id": "ASSET-FONT"
     },
     {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "048a1f70470bf6571a1a503aef53afcccb9b139bd80eb1633704091b3329bc1d",
+      "line": null,
+      "path": "docs/proof/minecraft_ingame_percy.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
@@ -276,6 +284,62 @@
       "line": 5,
       "path": "runtime/victory/docs/asset-policy.md",
       "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "PercyPort/percyport.example.toml",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/PROLOGUE.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "docs/PROLOGUE.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "runtime/victory/victory.example.toml",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 1,
+      "path": "scripts/play-prologue.ps1",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\" in 3 of the last 83 commit messages (latest cedbdf1)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\" in 2 of the last 83 commit messages (latest dbabf79)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
@@ -660,22 +724,6 @@
       "line": 292,
       "path": "PercyPort/crates/percyport-hle/src/modules/dstorage.rs",
       "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
-      "file_sha256": null,
-      "line": 670,
-      "path": "PercyPort/crates/percyport-hle/src/modules/dstorage.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
-      "file_sha256": null,
-      "line": 683,
-      "path": "PercyPort/crates/percyport-hle/src/modules/dstorage.rs",
-      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "GNU General Public License v2.0 (GPL-2.0)",
@@ -693,15 +741,27 @@
       "remediation": "If the font is not openly licensed, replace it with an openly licensed font or remove it; otherwise keep its license file next to it.",
       "title": "Font file"
     },
+    "ASSET-SCREENSHOT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.",
+      "remediation": "If the image shows a third-party game, keeping it in the repository is commonly weighed against linking to or describing the result instead.",
+      "title": "Screenshot or gameplay image"
+    },
     "KW-GLOBAL": {
       "informational": false,
       "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (global list)"
     },
+    "KW-OWNCOPY": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.",
+      "remediation": "If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.",
+      "title": "Keyword match (supply-your-own-copy instructions)"
+    },
     "KW-PORTWATCH": {
       "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (game and publisher names)"
     },
@@ -727,16 +787,16 @@
   "schema_version": 2,
   "status": "analyzed",
   "summary": {
-    "assets": 2,
+    "assets": 3,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 113,
+    "keywords": 120,
     "license": 0,
     "vendor": 8
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 40
+    "KW-PORTWATCH": 42
   },
   "unavailable_since": null
 }

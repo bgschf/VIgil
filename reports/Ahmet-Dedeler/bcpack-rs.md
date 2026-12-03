@@ -25,9 +25,9 @@ Analyzed commit: `c23cf5c` (2026-11-29) · Branch: `master` · Detected license:
 
 #### License file not recognized (`LIC-UNRECOGNIZED`) — 1 finding
 
-Legal context: 17 U.S.C. §106 — beyond limitations such as fair use (§107), the permissions others have depend largely on the license terms, so unclear terms leave users unsure of what is allowed.
+> **Legal context:** 17 U.S.C. §106 — beyond limitations such as fair use (§107), the permissions others have depend largely on the license terms, so unclear terms leave users unsure of what is allowed.
 
-Common remediation: If the custom wording is not intentional, consider adopting a recognized license text unchanged.
+> **Common remediation:** If the custom wording is not intentional, consider adopting a recognized license text unchanged.
 
 [About this rule](../../docs/methodology.md#lic-unrecognized)
 
@@ -37,9 +37,9 @@ Common remediation: If the custom wording is not intentional, consider adopting 
 
 #### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 5 findings
 
-Legal context: 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
+> **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
-Common remediation: If the file came from another project, keep its original notice intact and include that project's license text.
+> **Common remediation:** If the file came from another project, keep its original notice intact and include that project's license text.
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
@@ -53,9 +53,9 @@ Common remediation: If the file came from another project, keep its original not
 
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 3 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 

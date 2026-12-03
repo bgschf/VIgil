@@ -1,6 +1,6 @@
 # holdmysocks/SixNG
 
-Analyzed commit: `1f6eee8` (2026-12-02) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `3dbd89a` (2026-12-03) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -25,7 +25,7 @@ Analyzed commit: `1f6eee8` (2026-12-02) · Branch: `master` · Detected license:
 
 #### Detected project license (`LIC-INFO`) — informational
 
-Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
+> **Legal context:** 17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.
 
 [About this rule](../../docs/methodology.md#lic-info)
 
@@ -35,14 +35,14 @@ Legal context: 17 U.S.C. §106 gives the copyright holder exclusive rights; a li
 
 #### Circumvention-related term or key format (`CIRC-KEYWORD`) — 14 findings
 
-Legal context: 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
+> **Legal context:** 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
 
-Common remediation: If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
+> **Common remediation:** If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.
 
 [About this rule](../../docs/methodology.md#circ-keyword)
 
-- `crates/sixng-core/src/export.rs`:1594 — Matched pattern "crack"
-- `crates/sixng-core/src/export.rs`:1604 — Matched pattern "crack"
+- `crates/sixng-core/src/export.rs`:1641 — Matched pattern "crack"
+- `crates/sixng-core/src/export.rs`:1651 — Matched pattern "crack"
 - `crates/sixng-core/src/material.rs`:49 — Matched pattern "crack"
 - `crates/sixng-core/src/material.rs`:393 — Matched pattern "crack"
 - `crates/sixng-core/src/material.rs`:394 — Matched pattern "crack"
@@ -60,9 +60,9 @@ Common remediation: If the code or text is designed to bypass a technological pr
 
 #### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 1 finding
 
-Legal context: 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
+> **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
-Common remediation: If the file came from another project, keep its original notice intact and include that project's license text.
+> **Common remediation:** If the file came from another project, keep its original notice intact and include that project's license text.
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
@@ -72,17 +72,17 @@ Common remediation: If the file came from another project, keep its original not
 
 #### Keyword match (global list) (`KW-GLOBAL`) — 29 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-global)
 
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
-- `crates/sixng-core/src/bodyshape.rs`:1469 — Matched keyword "leaked"
-- `crates/sixng-core/src/bodyshape.rs`:1471 — Matched keyword "leaked"
+- `crates/sixng-core/src/bodyshape.rs`:1694 — Matched keyword "leaked"
+- `crates/sixng-core/src/bodyshape.rs`:1696 — Matched keyword "leaked"
 - `crates/sixng-core/src/fabric.rs`:312 — Matched keyword "leaked"
 - `crates/sixng-core/src/fabric.rs`:313 — Matched keyword "leaked"
 - `crates/sixng-core/src/fabric.rs`:314 — Matched keyword "leaked"
@@ -110,9 +110,9 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 45 findings
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+> **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
-Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+> **Common remediation:** If the referenced material belongs to someone else, confirm that it is distributed with permission.
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
@@ -126,9 +126,9 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 - `THIRD_PARTY_NOTICES.md`:184 — Matched keyword "GTA6"
 - `assets/logo/sixng_banner.svg`:28 — Matched keyword "GTA VI"
 - `crates/sixng-cli/src/main.rs`:19 — Matched keyword "GTA VI"
-- `crates/sixng-cli/src/main.rs`:1193 — Matched keyword "GTA VI"
-- `crates/sixng-cli/src/main.rs`:1582 — Matched keyword "GTA6"
-- `crates/sixng-cli/src/main.rs`:2036 — Matched keyword "GTA VI"
+- `crates/sixng-cli/src/main.rs`:1206 — Matched keyword "GTA VI"
+- `crates/sixng-cli/src/main.rs`:1595 — Matched keyword "GTA6"
+- `crates/sixng-cli/src/main.rs`:2061 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/carparks.rs`:4 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/elevators.rs`:4 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/enum_values.txt`:6 — Matched keyword "GTA6"
@@ -153,11 +153,11 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 - `crates/sixng-core/src/vehplates.rs`:104 — Matched keyword "GTA VI"
 - `crates/sixng-gui/src/map3d.rs`:208 — Matched keyword "Rockstar"
 - `crates/sixng-gui/src/map3d.rs`:211 — Matched keyword "Rockstar"
-- `crates/sixng-gui/src/model_view.rs`:5092 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:7002 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:7410 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:7431 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:14008 — Matched keyword "Rockstar"
+- `crates/sixng-gui/src/model_view.rs`:5638 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:7595 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:8003 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:8024 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:14825 — Matched keyword "Rockstar"
 - `crates/sixng-gui/src/pages.rs`:242 — Matched keyword "GTA VI"
 - `crates/sixng-gui/src/render3d.rs`:3758 — Matched keyword "GTA VI"
 - `scripts/blender_rigify.py`:168 — Matched keyword "GTA VI"
