@@ -67,6 +67,7 @@ class GitHubClient:
             license_spdx=lic.get("spdx_id"),
             license_name=lic.get("name"),
             parent=(data.get("parent") or {}).get("full_name"),
+            source=(data.get("source") or {}).get("full_name"),
             size_kb=int(data.get("size") or 0),
             archived=bool(data.get("archived")),
             has_issues=bool(data.get("has_issues")),
@@ -103,11 +104,15 @@ class GitHubClient:
         return resp.json()["html_url"]
 
 
+HISTORY_DEPTH = 100  # commits fetched for commit-message keyword checks (blobs only for the checkout)
+
+
 def clone(full_name: str, branch: str, dest: Path) -> tuple[str, str]:
-    """Shallow-clone the branch into dest; return (commit sha, commit date ISO 8601)."""
+    """Shallow, blob-less clone of the branch into dest; return (commit sha, commit date ISO 8601)."""
     try:
         subprocess.run(
-            ["git", "clone", "--quiet", "--depth", "1", "--branch", branch, "--single-branch",
+            ["git", "clone", "--quiet", "--depth", str(HISTORY_DEPTH), "--filter=blob:none", "--branch", branch,
+             "--single-branch",
              f"https://github.com/{full_name}.git", str(dest)],
             check=True, capture_output=True, timeout=1800,
             env={**os.environ, "GIT_TERMINAL_PROMPT": "0"},
@@ -118,3 +123,20 @@ def clone(full_name: str, branch: str, dest: Path) -> tuple[str, str]:
         raise CloneError("clone failed") from exc
     return out[0], out[1]
 
+
+FIELD_SEP, RECORD_SEP = "\x1f", "\x1e"  # git log --format %x1f / %x1e
+
+
+def commit_messages(dest: Path, limit: int = HISTORY_DEPTH) -> tuple[tuple[str, str], ...]:
+    """(sha, message) of the latest commits in a clone, newest first; empty if they cannot be read."""
+    try:
+        out = subprocess.run(["git", "-C", str(dest), "log", f"-{limit}", "--format=%H%x1f%B%x1e"],
+                             check=True, capture_output=True, timeout=120).stdout.decode("utf-8", "replace")
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired, OSError):
+        return ()
+    commits = []
+    for record in out.split(RECORD_SEP):
+        sha, sep, message = record.strip("\n").partition(FIELD_SEP)
+        if sep:
+            commits.append((sha, message.strip()))
+    return tuple(commits)

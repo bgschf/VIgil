@@ -22,6 +22,8 @@ class ScanContext:
     extra_keywords: tuple[str, ...]
     rules: Rules
     dmca: "DmcaIndex | None"
+    network_root: str | None = None  # root of the fork network, when a fork
+    commits: tuple[tuple[str, str], ...] = ()  # (sha, message) of the latest commits, newest first
 
 
 def make_finding(ctx: ScanContext, rule_id: str, path: str | None, line: int | None,

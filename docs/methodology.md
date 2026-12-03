@@ -66,9 +66,9 @@ Legal context: 17 U.S.C. §512(c) notice-and-takedown process, as applied by Git
 <a id="dmca-parent"></a>
 ### `DMCA-PARENT` Parent repository mentioned in a DMCA notice
 
-The repository this one was forked from appears in a published notice.
+The repository this one was forked from, or the root of its fork network, appears in a published notice.
 
-GitHub may process notices against an entire fork network, so notices naming the parent can be relevant to forks.
+GitHub may process notices against an entire fork network (the notices of 2026-12-01 covered networks of thousands of forks), so notices naming the parent or the network root can be relevant to forks.
 
 Legal context: 17 U.S.C. §512(c) and §512(g); GitHub's DMCA Takedown Policy allows a notice to cover a whole fork network when the notice says so.
 
@@ -119,6 +119,17 @@ Music and video are frequent subjects of copyright notices. Many media files are
 Legal context: 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
 
 Common remediation: If the file is not original or openly licensed, remove it from the repository and from its git history; otherwise document its source and license next to it.
+
+<a id="asset-screenshot"></a>
+### `ASSET-SCREENSHOT` Screenshot or gameplay image
+
+An image file whose path names it as a screenshot or a gameplay / in-game capture.
+
+Only the path is checked, never the image; many screenshots show a project's own interface. The DMCA notices published on 2026-12-01 against projects in this context cited in-game screenshots in the repositories.
+
+Legal context: 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
+
+Common remediation: If the image shows a third-party game, keeping it in the repository is commonly weighed against linking to or describing the result instead.
 
 <a id="asset-gamedata"></a>
 ### `ASSET-GAMEDATA` Game data archive or console package
@@ -208,11 +219,22 @@ Common remediation: If the referenced material belongs to someone else, confirm 
 
 A game title, location, publisher or engine name from the PortWatch VI context was found.
 
-Names of the game, its publisher and its engine are expected in projects about it; they are listed so readers can see where third-party names and material are referenced.
+Names of the game, its publisher and its engine are expected in projects about it; they are listed so readers can see where third-party names are referenced. The DMCA notices published on 2026-12-01 against projects in this context quoted repository descriptions, README text and commit messages naming the game as evidence of what the code is for. A name alone is not a copy of anything.
 
-Legal context: No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
+Legal context: 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
 Common remediation: If the referenced material belongs to someone else, confirm that it is distributed with permission.
+
+<a id="kw-owncopy"></a>
+### `KW-OWNCOPY` Keyword match (supply-your-own-copy instructions)
+
+An instruction to supply the game or its files from your own copy was found.
+
+Emulators and compatibility projects commonly tell users to provide their own game files. In the DMCA notices published on 2026-12-01 against projects in this context, such instructions were quoted by the sender; they do not by themselves change what a repository contains.
+
+Legal context: 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
+
+Common remediation: If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.
 
 <a id="kw-repo"></a>
 ### `KW-REPO` Keyword match (repository list)

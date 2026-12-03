@@ -77,7 +77,8 @@ def scan_repo(entry: RepoEntry, client, rules: Rules, dmca: DmcaIndex | None, wo
         except fetch.CloneError:
             return build_report(entry.repo, "error", [], reason="clone failed")
         ctx = ScanContext(root=dest, meta=meta, repo=entry.repo, parent=meta.parent,
-                          extra_keywords=entry.keywords, rules=rules, dmca=dmca)
+                          extra_keywords=entry.keywords, rules=rules, dmca=dmca, network_root=meta.source,
+                          commits=fetch.commit_messages(dest, fetch.HISTORY_DEPTH))
         findings, suppressed = apply_ignores(_run(DETECTORS, ctx), entry.ignore)
         findings, truncated = cap_findings(findings)
     finally:

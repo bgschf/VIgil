@@ -1,5 +1,5 @@
 # Keyword groups, matched case-insensitively as whole words in file paths, text file contents, the
-# repository description and topics. Each group reports under its own rule, so a noisy group cannot
+# repository description, topics and the messages of the latest 100 commits. Each group reports under its own rule, so a noisy group cannot
 # crowd out another one in the per-rule finding cap. Reports show the keyword, never the surrounding
 # text. Repository-specific keywords go in repos.yml (rule KW-REPO).
 
@@ -30,3 +30,16 @@ groups:
       - Take Two Interactive
       - RAGE engine
       - Rockstar Advanced Game Engine
+
+  - rule: KW-OWNCOPY
+    keywords:
+      - bring your own game
+      - bring your own copy
+      - bring your own files
+      - bring your own dump
+      - dump your own
+      - your own dump
+      - legally obtained copy
+      - legally owned copy
+      - legally purchased copy
+      - your own legal copy

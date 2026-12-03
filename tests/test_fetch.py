@@ -68,3 +68,39 @@ def test_find_open_issue_error_raises():
         Resp(200, body={"login": "x"}) if url.endswith("/user") else Resp(500))
     with pytest.raises(GitHubError):
         c.find_open_issue("a/b", "t")
+
+
+def test_get_repo_reads_fork_network_root():
+    body = {"full_name": "a/b", "default_branch": "main", "parent": {"full_name": "m/b"},
+            "source": {"full_name": "root/b"}}
+    meta = client_returning(Resp(200, body=body)).get_repo("a/b")
+    assert (meta.parent, meta.source) == ("m/b", "root/b")
+
+
+def test_clone_fetches_history_without_old_blobs(monkeypatch, tmp_path):
+    import subprocess
+    from scanner import fetch
+    calls = []
+
+    class Done:
+        stdout = "abc\n2026-12-01T00:00:00+00:00\n"
+
+    monkeypatch.setattr(subprocess, "run", lambda args, **kw: calls.append(args) or Done())
+    fetch.clone("a/b", "main", tmp_path / "d")
+    assert calls[0][:2] == ["git", "clone"]
+    assert "--filter=blob:none" in calls[0] and calls[0][calls[0].index("--depth") + 1] == "100"
+
+
+def test_commit_messages_from_real_repository(tmp_path):
+    import subprocess
+    from scanner.fetch import commit_messages
+    repo = tmp_path / "r"
+    repo.mkdir()
+    git = ["git", "-C", str(repo), "-c", "user.name=t", "-c", "user.email=t@example.com"]
+    subprocess.run(["git", "init", "-q", str(repo)], check=True)
+    for message in ("first\n\nbody line", "second"):
+        subprocess.run(git + ["commit", "-q", "--allow-empty", "-m", message], check=True)
+    found = commit_messages(repo)
+    assert [m for _, m in found] == ["second", "first\n\nbody line"]
+    assert all(len(sha) == 40 for sha, _ in found)
+    assert commit_messages(tmp_path / "not-a-repo") == ()

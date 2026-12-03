@@ -29,6 +29,7 @@ class AssetRule:
     extensions: tuple[str, ...]
     names: tuple[str, ...]
     magic: tuple[tuple[int, bytes], ...]
+    path_regex: re.Pattern | None = None  # matched against the lowercase relative path
 
 
 @dataclass(frozen=True)
@@ -83,6 +84,7 @@ def load_rules(rules_dir: Path) -> Rules:
             extensions=tuple(e.lower() for e in raw.get("extensions") or ()),
             names=tuple(n.lower() for n in raw.get("names") or ()),
             magic=tuple((int(m["offset"]), bytes.fromhex(m["hex"])) for m in raw.get("magic") or ()),
+            path_regex=re.compile(raw["path_regex"]) if raw.get("path_regex") else None,
         ))
 
     circ = _yaml(rules_dir / "circumvention.yml")

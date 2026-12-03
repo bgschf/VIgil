@@ -106,3 +106,12 @@ def test_lic_info_is_informational():
     catalog = load_rules(RULES_DIR).catalog
     assert catalog["LIC-INFO"].informational is True
     assert [r for r, doc in catalog.items() if doc.informational] == ["LIC-INFO"]
+
+
+def test_v32_rules_present_and_counted():
+    rules = load_rules(RULES_DIR)
+    for rule_id in ("KW-OWNCOPY", "ASSET-SCREENSHOT"):
+        assert rule_id in rules.catalog and not rules.catalog[rule_id].informational
+    assert not rules.catalog["KW-PORTWATCH"].informational
+    assert "2026-12-01" in rules.catalog["KW-PORTWATCH"].rationale
+    assert "KW-OWNCOPY" in [rule for rule, _ in rules.keyword_groups]

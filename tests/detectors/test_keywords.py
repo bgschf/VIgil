@@ -68,3 +68,25 @@ def test_repo_keyword_overrides_group(tmp_path, make_ctx):
     write(tmp_path, "a.txt", "rockstar\n")
     ctx = make_ctx(tmp_path, extra_keywords=("Rockstar",))
     assert [f.rule_id for f in detect(ctx)] == ["KW-REPO"]
+
+
+def test_commit_messages_one_finding_per_keyword(tmp_path, make_ctx):
+    commits = (("a" * 40, "Run GTA VI from first boot\n\nmore"), ("b" * 40, "fix build"),
+               ("c" * 40, "gta vi menu works"))
+    found = rows(detect(make_ctx(tmp_path, commits=commits)))
+    assert found == [("KW-PORTWATCH", None, None,
+                      'Matched keyword "GTA VI" in 2 of the last 3 commit messages (latest aaaaaaa)')]
+
+
+def test_commit_messages_repo_keyword(tmp_path, make_ctx):
+    ctx = make_ctx(tmp_path, commits=(("d" * 40, "Some Franchise support"),), extra_keywords=("Some Franchise",))
+    assert rows(detect(ctx)) == [("KW-REPO", None, None,
+                                  'Matched keyword "Some Franchise" in 1 of the last 1 commit messages (latest ddddddd)')]
+
+
+def test_own_copy_instruction(tmp_path, make_ctx):
+    write(tmp_path, "README.md", "Quick start: bring your own game files.\nDump your own copy first.\n")
+    assert rows(detect(make_ctx(tmp_path))) == [
+        ("KW-OWNCOPY", "README.md", 1, 'Matched keyword "bring your own game"'),
+        ("KW-OWNCOPY", "README.md", 2, 'Matched keyword "dump your own"'),
+    ]

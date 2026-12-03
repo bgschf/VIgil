@@ -52,6 +52,8 @@ def detect(ctx: ScanContext) -> list[Finding]:
     repo_rx = _repo_re(ctx.repo)
     owner_rx = re.compile(r"github\.com/" + re.escape(owner) + r"(?![A-Za-z0-9_-])")
     parent_rx = _repo_re(ctx.parent) if ctx.parent else None
+    root = ctx.network_root if ctx.network_root and ctx.network_root.lower() != (ctx.parent or "").lower() else None
+    root_rx = _repo_re(root) if root else None
 
     findings: list[Finding] = []
     for notice in ctx.dmca.notices:
@@ -64,4 +66,8 @@ def detect(ctx: ScanContext) -> list[Finding]:
                 findings.append(make_finding(ctx, "DMCA-OWNER", notice.rel, None, None, description))
         if parent_rx and parent_rx.search(notice.text):
             findings.append(make_finding(ctx, "DMCA-PARENT", notice.rel, None, None, description))
+        elif root_rx and root_rx.search(notice.text):
+            findings.append(make_finding(ctx, "DMCA-PARENT", notice.rel, None, None,
+                                         f"Fork network root {root} mentioned in GitHub DMCA notice dated "
+                                         f"{notice.date or 'unknown date'}: {DMCA_BLOB}{notice.rel}"))
     return findings

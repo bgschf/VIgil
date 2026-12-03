@@ -22,6 +22,8 @@ def _match(rule: AssetRule, f: RepoFile, head: bytes) -> str | None:
         return "name"
     if any(head[off:off + len(sig)] == sig for off, sig in rule.magic):
         return "file signature"
+    if rule.path_regex is not None and rule.path_regex.search(f.rel.lower()):
+        return "path"
     return None
 
 

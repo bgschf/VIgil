@@ -100,3 +100,4 @@ class RepoMeta:
     size_kb: int
     archived: bool
     has_issues: bool
+    source: str | None = None  # root of the fork network, when a fork

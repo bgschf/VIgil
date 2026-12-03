@@ -65,10 +65,10 @@ rules:
   DMCA-PARENT:
     category: dmca
     title: Parent repository mentioned in a DMCA notice
-    description: The repository this one was forked from appears in a published notice.
+    description: The repository this one was forked from, or the root of its fork network, appears in a published notice.
     rationale: >
-      GitHub may process notices against an entire fork network, so notices naming the parent can be
-      relevant to forks.
+      GitHub may process notices against an entire fork network (the notices of 2026-12-01 covered networks of
+      thousands of forks), so notices naming the parent or the network root can be relevant to forks.
     legal_basis: >
       17 U.S.C. §512(c) and §512(g); GitHub's DMCA Takedown Policy allows a notice to cover a whole fork network
       when the notice says so.
@@ -119,6 +119,19 @@ rules:
       licensed.
     legal_basis: *asset_basis
     remediation: *asset_fix
+
+  ASSET-SCREENSHOT:
+    category: assets
+    title: Screenshot or gameplay image
+    description: An image file whose path names it as a screenshot or a gameplay / in-game capture.
+    rationale: >
+      Only the path is checked, never the image; many screenshots show a project's own interface. The DMCA
+      notices published on 2026-12-01 against projects in this context cited in-game screenshots in the
+      repositories.
+    legal_basis: *asset_basis
+    remediation: >
+      If the image shows a third-party game, keeping it in the repository is commonly weighed against linking to
+      or describing the result instead.
 
   ASSET-GAMEDATA:
     category: assets
@@ -215,9 +228,28 @@ rules:
     description: A game title, location, publisher or engine name from the PortWatch VI context was found.
     rationale: >
       Names of the game, its publisher and its engine are expected in projects about it; they are listed so
-      readers can see where third-party names and material are referenced.
-    legal_basis: *kw_basis
+      readers can see where third-party names are referenced. The DMCA notices published on 2026-12-01 against
+      projects in this context quoted repository descriptions, README text and commit messages naming the game
+      as evidence of what the code is for. A name alone is not a copy of anything.
+    legal_basis: >
+      17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the
+      notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
     remediation: *kw_fix
+
+  KW-OWNCOPY:
+    category: keywords
+    title: Keyword match (supply-your-own-copy instructions)
+    description: An instruction to supply the game or its files from your own copy was found.
+    rationale: >
+      Emulators and compatibility projects commonly tell users to provide their own game files. In the DMCA
+      notices published on 2026-12-01 against projects in this context, such instructions were quoted by the
+      sender; they do not by themselves change what a repository contains.
+    legal_basis: >
+      17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as
+      applied by GitHub's DMCA Takedown Policy.
+    remediation: >
+      If the project only works with one specific copyrighted game build, documenting where its files come from
+      is commonly reviewed together with the rest of the README.
 
   KW-REPO:
     category: keywords

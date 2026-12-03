@@ -74,3 +74,17 @@ def test_works_without_clone_or_meta(tmp_path, rules, dmca_dir):
 
 def test_no_index_returns_empty(tmp_path, make_ctx):
     assert detect(make_ctx(tmp_path)) == []
+
+
+def test_network_root_mention(tmp_path, make_ctx, dmca_dir):
+    ctx = make_ctx(None, {"parent": "middle/widget"}, parent="middle/widget", network_root="upstream/widget",
+                   dmca=DmcaIndex.load(dmca_dir))
+    found = [(f.rule_id, f.path, f.description) for f in detect(ctx)]
+    assert ("DMCA-PARENT", "2022/03/2022-03-04-upstream.md",
+            "Fork network root upstream/widget mentioned in GitHub DMCA notice dated 2022-03-04: "
+            f"{DMCA_BLOB}2022/03/2022-03-04-upstream.md") in found
+
+
+def test_network_root_same_as_parent_reported_once(tmp_path, make_ctx, dmca_dir):
+    ctx = make_ctx(None, parent="upstream/widget", network_root="upstream/widget", dmca=DmcaIndex.load(dmca_dir))
+    assert [f.rule_id for f in detect(ctx)].count("DMCA-PARENT") == 1

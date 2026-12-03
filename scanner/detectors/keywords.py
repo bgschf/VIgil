@@ -36,6 +36,13 @@ def detect(ctx: ScanContext) -> list[Finding]:
             if any(rx.search(t) for t in ctx.meta.topics):
                 findings.append(make_finding(ctx, rule, None, None, None,
                                              f'Matched keyword "{kw}" in repository topics'))
+    for rule, kw, rx in keywords:  # one finding per keyword; message text is never published
+        hits = [sha for sha, message in ctx.commits if rx.search(message)]
+        if hits:
+            findings.append(make_finding(
+                ctx, rule, None, None, None,
+                f'Matched keyword "{kw}" in {len(hits)} of the last {len(ctx.commits)} commit messages '
+                f"(latest {hits[0][:7]})"))
     for f in iter_files(ctx.root):
         check(f.rel, f.rel, None)
         if is_text(f):

@@ -1,3 +1,5 @@
+import pytest
+
 import hashlib
 
 from scanner.detectors.assets import detect
@@ -54,3 +56,16 @@ def test_sha256_set(tmp_path, make_ctx):
     write(tmp_path, "song.mp3", b"abc")
     f = by_path(detect(make_ctx(tmp_path)))["song.mp3"]
     assert f.file_sha256 == hashlib.sha256(b"abc").hexdigest()
+
+
+@pytest.mark.parametrize("path", ["docs/screenshots/01.png", "img/Screenshot_2026.JPG", "media/in-game.webp",
+                                  "gameplay/menu.jpeg", "ScreenShot 1.png", "assets/ingame_capture.bmp"])
+def test_screenshot_by_path(tmp_path, make_ctx, path):
+    write(tmp_path, path, "img")
+    assert [(f.rule_id, f.path) for f in detect(make_ctx(tmp_path))] == [("ASSET-SCREENSHOT", path)]
+
+
+@pytest.mark.parametrize("path", ["docs/logo.png", "screenshots/notes.txt", "gameplayer/icon.png"])
+def test_other_images_not_screenshots(tmp_path, make_ctx, path):
+    write(tmp_path, path, "img")
+    assert detect(make_ctx(tmp_path)) == []

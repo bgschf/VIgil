@@ -244,3 +244,22 @@ def test_run_scan_uses_portwatch_list(project, fixture_sources, tmp_path):
     (root / "portwatch.yml").write_text("repos:\n  - {repo: pw/one, added: x}\n", encoding="utf-8")
     status = run_scan(root, FakeClient({"pw/one": meta("pw/one")}), dmca, now="2026-12-02T00:00:00Z")
     assert status["results"] == {"pw/one": "analyzed"}
+
+
+def test_commit_messages_reach_keyword_rules(project, fixture_sources, tmp_path, monkeypatch):
+    root, dmca = project
+    src = tmp_path / "src"
+    write(src, "LICENSE", "MIT")
+    fixture_sources["acme-dev/widget"] = src
+    seen = []
+
+    def messages(dest, limit=100):
+        seen.append(limit)
+        return (("f" * 40, "Run GTA VI from first boot"),)
+
+    monkeypatch.setattr(fetch, "commit_messages", messages)
+    set_repos(root, "  - {repo: acme-dev/widget, added: 2026-12-02}\n")
+    run_scan(root, FakeClient({"acme-dev/widget": meta("acme-dev/widget")}), dmca, now="2026-12-02T06:17:00Z")
+    descriptions = [x["description"] for x in read_report(root, "acme-dev/widget")["findings"]]
+    assert 'Matched keyword "GTA VI" in 1 of the last 1 commit messages (latest fffffff)' in descriptions
+    assert seen == [100]
