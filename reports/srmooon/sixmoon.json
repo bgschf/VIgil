@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-02T00:14:30-05:00",
-    "sha": "dccd3b4ac92bacbd53b0336866e3bf612a8222b4"
+    "date": "2026-12-04T01:45:40-05:00",
+    "sha": "6debe56ef370556b6c8b9b2c3b96a0e25f306eab"
   },
   "branch": "main",
   "findings": [
@@ -151,7 +151,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"your own dump\" in 1 of the last 54 commit messages (latest ec353e2)",
+      "description": "Matched keyword \"your own dump\" in 1 of the last 61 commit messages (latest ec353e2)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -185,7 +185,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 15,
+      "line": 60,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -193,7 +193,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 1506,
+      "line": 1481,
       "path": "apps/sixmoon/src/play.rs",
       "rule_id": "KW-OWNCOPY"
     },
@@ -241,7 +241,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 247,
+      "line": 265,
       "path": "scripts/launcher.ps1",
       "rule_id": "KW-OWNCOPY"
     },

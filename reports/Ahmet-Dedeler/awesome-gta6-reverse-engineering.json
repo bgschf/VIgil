@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-03T02:40:07+03:00",
-    "sha": "6ca5f658347c77364b96a5b201a74bc711744cab"
+    "date": "2026-12-04T04:16:25+03:00",
+    "sha": "f576e6d4800b89b8e6ae1f6be11e29c982092a85"
   },
   "branch": "main",
   "findings": [
@@ -15,7 +15,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"leaked\" in 1 of the last 59 commit messages (latest fa51a4a)",
+      "description": "Matched keyword \"leaked\" in 1 of the last 62 commit messages (latest fa51a4a)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -65,22 +65,6 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked executable\"",
       "file_sha256": null,
-      "line": 109,
-      "path": "README.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 109,
-      "path": "README.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked executable\"",
-      "file_sha256": null,
       "line": 125,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
@@ -105,7 +89,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 319,
+      "line": 320,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -119,7 +103,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\" in 1 of the last 59 commit messages (latest 75ef3ab)",
+      "description": "Matched keyword \"GTA VI\" in 1 of the last 62 commit messages (latest 75ef3ab)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -135,7 +119,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA6\" in 14 of the last 59 commit messages (latest 6ca5f65)",
+      "description": "Matched keyword \"GTA6\" in 14 of the last 62 commit messages (latest 6ca5f65)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -151,7 +135,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTAVI\" in 2 of the last 59 commit messages (latest c7280ea)",
+      "description": "Matched keyword \"GTAVI\" in 2 of the last 62 commit messages (latest c7280ea)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -167,7 +151,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Rockstar\" in 2 of the last 59 commit messages (latest c88d67d)",
+      "description": "Matched keyword \"Rockstar\" in 2 of the last 62 commit messages (latest c88d67d)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -175,7 +159,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Take-Two\" in 2 of the last 59 commit messages (latest a785d6d)",
+      "description": "Matched keyword \"Take-Two\" in 3 of the last 62 commit messages (latest 7252b91)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -359,6 +343,14 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
+      "file_sha256": null,
+      "line": 107,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 108,
@@ -375,7 +367,23 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
+      "file_sha256": null,
+      "line": 109,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 110,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
       "file_sha256": null,
       "line": 110,
       "path": "README.md",
@@ -399,7 +407,23 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
+      "file_sha256": null,
+      "line": 115,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 118,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Take-Two\"",
       "file_sha256": null,
       "line": 118,
       "path": "README.md",
@@ -468,46 +492,6 @@
       "line": 132,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Take-Two\"",
-      "file_sha256": null,
-      "line": 140,
-      "path": "README.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 186,
-      "path": "README.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Take-Two\"",
-      "file_sha256": null,
-      "line": 186,
-      "path": "README.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 194,
-      "path": "README.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 202,
-      "path": "README.md",
-      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "Other (NOASSERTION)",
@@ -544,13 +528,13 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 106,
+    "keywords": 110,
     "license": 1,
     "vendor": 0
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 44
+    "KW-PORTWATCH": 50
   },
   "unavailable_since": null
 }

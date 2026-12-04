@@ -1,6 +1,6 @@
 # ReTerryDavis/ReVIctory
 
-Analyzed commit: `ea1c570` (2026-12-03) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `249f2aa` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `ea1c570` (2026-12-03) · Branch: `main` · Detected license: G
 | Commonly protected file types | 14 findings |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 3 findings |
-| Keyword matches | 94 findings |
+| Keyword matches | 35 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -81,7 +81,7 @@ Analyzed commit: `ea1c570` (2026-12-03) · Branch: `main` · Detected license: G
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 13 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 15 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -93,6 +93,9 @@ Analyzed commit: `ea1c570` (2026-12-03) · Branch: `main` · Detected license: G
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
+- `README.md`:11 — Matched keyword "proprietary"
+- `README.md`:521 — Matched keyword "proprietary"
+- `README.md`:526 — Matched keyword "proprietary"
 - `crates/victory-gpu/src/port_descriptors.rs`:169 — Matched keyword "leaked"
 - `crates/victory-gpu/src/port_descriptors.rs`:566 — Matched keyword "leaked"
 - `crates/victory-loader/src/thunks.rs`:37 — Matched keyword "leaked"
@@ -101,9 +104,8 @@ Analyzed commit: `ea1c570` (2026-12-03) · Branch: `main` · Detected license: G
 - `crates/victory-recomp/src/tables.rs`:136 — Matched keyword "leaked"
 - `crates/victory-recomp/src/tables.rs`:146 — Matched keyword "leaked"
 - `crates/victory-recomp/src/tables.rs`:147 — Matched keyword "leaked"
-- `docs/asset-policy.md`:5 — Matched keyword "proprietary"
 
-#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 2 findings
+#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 1 finding
 
 > **Legal context:** 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
 
@@ -111,10 +113,9 @@ Analyzed commit: `ea1c570` (2026-12-03) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
-- `README.md`:102 — Matched keyword "your own dump"
 - `victory.example.toml`:7 — Matched keyword "your own dump"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 79 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 19 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -124,55 +125,23 @@ Analyzed commit: `ea1c570` (2026-12-03) · Branch: `main` · Detected license: G
 
 - Matched keyword "GTA 6" in 1 of the last 100 commit messages (latest 631b2ed)
 - Matched keyword "GTA VI" in 1 of the last 100 commit messages (latest 9a70c8c)
+- Matched keyword "GTA6" in 2 of the last 100 commit messages (latest 04d9ff3)
 - Matched keyword "Vice City" in 2 of the last 100 commit messages (latest 631b2ed)
-- `README.md`:145 — Matched keyword "GTA6"
-- `apps/victory/src/launcher/pagefile.rs`:3 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/pagefile.rs`:378 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/pagefile.rs`:412 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:2 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:3 — Matched keyword "Vice City"
-- `apps/victory/src/launcher/window.rs`:4 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:56 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:56 — Matched keyword "Vice City"
-- `apps/victory/src/launcher/window.rs`:60 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:172 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:174 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:294 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:659 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:720 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:828 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:884 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:884 — Matched keyword "Vice City"
-- `apps/victory/src/launcher/window.rs`:953 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:964 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:1109 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:1220 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:1269 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:1483 — Matched keyword "Vice City"
-- `apps/victory/src/launcher/window.rs`:2329 — Matched keyword "GTA6"
-- `apps/victory/src/run.rs`:236 — Matched keyword "Grand Theft Auto"
-- `apps/victory/src/run.rs`:612 — Matched keyword "Grand Theft Auto"
 - `crates/victory-gpu/src/compose.rs`:3 — Matched keyword "Grand Theft Auto"
-- `crates/victory-gpu/src/overlay/ui.rs`:47 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:47 — Matched keyword "Vice City"
-- `crates/victory-gpu/src/overlay/ui.rs`:430 — Matched keyword "Vice City"
-- `crates/victory-gpu/src/overlay/ui.rs`:515 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:530 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:571 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:579 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:592 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:593 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:670 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:709 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:710 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:737 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:744 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:803 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:854 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:1319 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:1395 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:1446 — Matched keyword "GTA VI"
-- … and 29 more occurrences
+- `crates/victory-gpu/src/overlay/picker.rs`:3 — Matched keyword "GTA VI"
+- `crates/victory-gpu/src/overlay/picker.rs`:5 — Matched keyword "GTA VI"
+- `crates/victory-gpu/src/overlay/ui.rs`:843 — Matched keyword "Vice City"
+- `crates/victory-gpu/src/watch.rs`:2665 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/apu.rs`:13 — Matched keyword "GTA6"
+- `crates/victory-hle/src/modules/files.rs`:88 — Matched keyword "GTA6"
+- `crates/victory-hle/src/modules/lifecycle.rs`:392 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:284 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:290 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:1475 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:1489 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem/soft.rs`:31 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/profiles.rs`:24 — Matched keyword "GTA VI"
+- `crates/victory-loader/src/frame_rate.rs`:2 — Matched keyword "Grand Theft Auto"
 
 ---
 Generated by [VIgil](../../README.md) — Verification & Integrity Guard for Intellectual Licensing. The history of this report is the git history of this file.

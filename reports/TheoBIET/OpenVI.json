@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-11-29T23:02:49+01:00",
-    "sha": "c31a85494d50185bb7514b4def9239091deb9003"
+    "date": "2026-12-04T01:51:57+01:00",
+    "sha": "ad95b84a71627e0391eb361c4fb85705ffe7503b"
   },
   "branch": "main",
   "findings": [
@@ -47,14 +47,6 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\" in repository description",
-      "file_sha256": null,
-      "line": null,
-      "path": null,
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
       "description": "Matched keyword \"GTA6\" in repository topics",
       "file_sha256": null,
       "line": null,
@@ -89,7 +81,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 328,
+      "line": 14,
       "path": "CHANGELOG.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -97,8 +89,8 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 3,
-      "path": "DESIGN.md",
+      "line": 341,
+      "path": "CHANGELOG.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -111,7 +103,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
+      "description": "Matched keyword \"RAGE engine\"",
       "file_sha256": null,
       "line": 23,
       "path": "PRODUCT.md",
@@ -119,23 +111,31 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Rockstar\"",
+      "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 62,
+      "line": 24,
       "path": "PRODUCT.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
+      "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 4,
+      "line": 63,
+      "path": "PRODUCT.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"RAGE engine\"",
+      "file_sha256": null,
+      "line": 24,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
+      "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
       "line": 24,
       "path": "README.md",
@@ -145,7 +145,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 88,
+      "line": 33,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -153,7 +153,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 145,
+      "line": 156,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -161,7 +161,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 148,
+      "line": 159,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -169,7 +169,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 149,
+      "line": 160,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -177,7 +177,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 156,
+      "line": 167,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -185,7 +185,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Take-Two\"",
       "file_sha256": null,
-      "line": 156,
+      "line": 167,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -193,7 +193,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 157,
+      "line": 168,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -255,41 +255,9 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
+      "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 43,
-      "path": "apps/desktop/src-tauri/tauri.conf.json",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 250,
-      "path": "apps/desktop/src/App.tsx",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 10,
-      "path": "apps/desktop/src/components/EmptyState.tsx",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 9,
-      "path": "apps/site/index.html",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 15,
+      "line": 448,
       "path": "apps/site/index.html",
       "rule_id": "KW-PORTWATCH"
     },
@@ -297,15 +265,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 445,
-      "path": "apps/site/index.html",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 447,
+      "line": 450,
       "path": "apps/site/index.html",
       "rule_id": "KW-PORTWATCH"
     },
@@ -313,7 +273,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 477,
+      "line": 480,
       "path": "apps/site/index.html",
       "rule_id": "KW-PORTWATCH"
     },
@@ -321,7 +281,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Take-Two\"",
       "file_sha256": null,
-      "line": 477,
+      "line": 480,
       "path": "apps/site/index.html",
       "rule_id": "KW-PORTWATCH"
     },
@@ -329,8 +289,24 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 478,
+      "line": 481,
       "path": "apps/site/index.html",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "crates/openvi-engine/Cargo.toml",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 1,
+      "path": "crates/openvi-engine/src/lib.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -355,14 +331,6 @@
       "file_sha256": null,
       "line": 23,
       "path": "docs/LEGAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 5,
-      "path": "package.json",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -400,7 +368,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 44,
+    "keywords": 40,
     "license": 0,
     "vendor": 0
   },

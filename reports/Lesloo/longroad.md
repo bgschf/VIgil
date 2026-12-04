@@ -1,6 +1,6 @@
 # Lesloo/longroad
 
-Analyzed commit: `70df3ac` (2026-12-03) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `b292848` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `70df3ac` (2026-12-03) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 2 findings |
-| Keyword matches | 56 findings |
+| Keyword matches | 57 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -77,7 +77,7 @@ Analyzed commit: `70df3ac` (2026-12-03) · Branch: `main` · Detected license: G
 - `docs/linux-proton.md`:35 — Matched keyword "your own dump"
 - `longroad.example.toml`:7 — Matched keyword "your own dump"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 43 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 44 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -85,7 +85,7 @@ Analyzed commit: `70df3ac` (2026-12-03) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTA VI" in 1 of the last 15 commit messages (latest 650c126)
+- Matched keyword "GTA VI" in 1 of the last 25 commit messages (latest 650c126)
 - Matched keyword "GTA VI" in repository description
 - `PLAY_FRAMEGEN.cmd`:2 — Matched keyword "GTA VI"
 - `PLAY_FRAMEGEN.cmd`:7 — Matched keyword "GTA6"
@@ -102,11 +102,11 @@ Analyzed commit: `70df3ac` (2026-12-03) · Branch: `main` · Detected license: G
 - `crates/longroad-gpu/src/hwrt.rs`:501 — Matched keyword "Rockstar"
 - `crates/longroad-gpu/src/hwrt.rs`:941 — Matched keyword "Rockstar"
 - `crates/longroad-gpu/src/hwrt.rs`:1664 — Matched keyword "Rockstar"
-- `crates/longroad-gpu/src/hwrt.rs`:2117 — Matched keyword "Rockstar"
-- `crates/longroad-gpu/src/hwrt.rs`:2140 — Matched keyword "Rockstar"
-- `crates/longroad-gpu/src/hwrt.rs`:2156 — Matched keyword "Rockstar"
-- `crates/longroad-gpu/src/hwrt.rs`:2222 — Matched keyword "Rockstar"
-- `crates/longroad-gpu/src/hwrt.rs`:2246 — Matched keyword "Rockstar"
+- `crates/longroad-gpu/src/hwrt.rs`:2131 — Matched keyword "Rockstar"
+- `crates/longroad-gpu/src/hwrt.rs`:2154 — Matched keyword "Rockstar"
+- `crates/longroad-gpu/src/hwrt.rs`:2170 — Matched keyword "Rockstar"
+- `crates/longroad-gpu/src/hwrt.rs`:2236 — Matched keyword "Rockstar"
+- `crates/longroad-gpu/src/hwrt.rs`:2260 — Matched keyword "Rockstar"
 - `crates/longroad-gpu/src/pipeline/make.rs`:79 — Matched keyword "GTA VI"
 - `crates/longroad-hle/src/modules/lifecycle.rs`:441 — Matched keyword "Grand Theft Auto"
 - `crates/longroad-shader/src/emit/rayquery.rs`:7925 — Matched keyword "GTA 6"
@@ -123,6 +123,7 @@ Analyzed commit: `70df3ac` (2026-12-03) · Branch: `main` · Detected license: G
 - `crates/longroad-shader/src/emit/wave64_tests.rs`:1997 — Matched keyword "GTA 6"
 - `crates/longroad-shader/src/emit/wave64_tests.rs`:2000 — Matched keyword "GTA 6"
 - `crates/longroad-shader/src/emit/wave64_tests.rs`:2075 — Matched keyword "GTA 6"
+- `crates/longroad-shader/src/oracle64.rs`:2017 — Matched keyword "GTA6"
 - `crates/longroad-shader/src/structure.rs`:2476 — Matched keyword "GTA 6"
 - `scripts/launcher.ps1`:154 — Matched keyword "GTA VI"
 - `scripts/play-gta6-framegen.ps1` — Matched keyword "GTA6"

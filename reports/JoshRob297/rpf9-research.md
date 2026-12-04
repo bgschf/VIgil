@@ -1,6 +1,6 @@
 # JoshRob297/rpf9-research
 
-Analyzed commit: `144d345` (2026-11-23) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `7b48533` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -41,7 +41,7 @@ Analyzed commit: `144d345` (2026-11-23) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-global)
 
-- Matched keyword "leaked" in 1 of the last 36 commit messages (latest 1bcdd4d)
+- Matched keyword "leaked" in 1 of the last 42 commit messages (latest 1bcdd4d)
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"

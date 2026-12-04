@@ -1,6 +1,6 @@
 # spwebfamily-crypto/IVlime-1.0
 
-Analyzed commit: `edbaf70` (2026-12-02) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `578997d` (2026-12-03) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -84,7 +84,7 @@ Analyzed commit: `edbaf70` (2026-12-02) · Branch: `main` · Detected license: G
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
 - `Play-VIctory.cmd`:9 — Matched keyword "your own dump"
-- `README.md`:159 — Matched keyword "legally obtained copy"
+- `README.md`:163 — Matched keyword "legally obtained copy"
 - `launcher/README.txt`:5 — Matched keyword "bring your own copy"
 - `victory.example.toml`:7 — Matched keyword "your own dump"
 

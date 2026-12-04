@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-03T11:25:17+01:00",
-    "sha": "70df3ac13f1bdca06b0b9ccdd297ca32a33f18fc"
+    "date": "2026-12-04T00:48:05+01:00",
+    "sha": "b2928482dc736ea0405263b606e14a9f107d7630"
   },
   "branch": "main",
   "findings": [
@@ -135,7 +135,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\" in 1 of the last 15 commit messages (latest 650c126)",
+      "description": "Matched keyword \"GTA VI\" in 1 of the last 25 commit messages (latest 650c126)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -273,7 +273,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 2117,
+      "line": 2131,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -281,7 +281,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 2140,
+      "line": 2154,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -289,7 +289,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 2156,
+      "line": 2170,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -297,7 +297,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 2222,
+      "line": 2236,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -305,7 +305,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 2246,
+      "line": 2260,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -439,6 +439,14 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 2017,
+      "path": "crates/longroad-shader/src/oracle64.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"GTA 6\"",
       "file_sha256": null,
       "line": 2476,
@@ -524,7 +532,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 56,
+    "keywords": 57,
     "license": 0,
     "vendor": 2
   },

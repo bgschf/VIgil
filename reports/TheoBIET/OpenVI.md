@@ -1,6 +1,6 @@
 # TheoBIET/OpenVI
 
-Analyzed commit: `c31a854` (2026-11-29) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `ad95b84` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `c31a854` (2026-11-29) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | Nothing found |
-| Keyword matches | 44 findings |
+| Keyword matches | 40 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -46,7 +46,7 @@ Analyzed commit: `c31a854` (2026-11-29) · Branch: `main` · Detected license: G
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 40 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 36 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -54,25 +54,25 @@ Analyzed commit: `c31a854` (2026-11-29) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTA VI" in repository description
 - Matched keyword "GTA6" in repository topics
 - Matched keyword "Rockstar" in repository description
 - `.impeccable/design.json`:173 — Matched keyword "Rockstar"
 - `AGENTS.md`:3 — Matched keyword "GTA VI"
-- `CHANGELOG.md`:328 — Matched keyword "GTA VI"
-- `DESIGN.md`:3 — Matched keyword "GTA VI"
+- `CHANGELOG.md`:14 — Matched keyword "GTA VI"
+- `CHANGELOG.md`:341 — Matched keyword "GTA VI"
 - `DESIGN.md`:242 — Matched keyword "Rockstar"
-- `PRODUCT.md`:23 — Matched keyword "GTA VI"
-- `PRODUCT.md`:62 — Matched keyword "Rockstar"
-- `README.md`:4 — Matched keyword "GTA VI"
-- `README.md`:24 — Matched keyword "GTA VI"
-- `README.md`:88 — Matched keyword "GTA VI"
-- `README.md`:145 — Matched keyword "GTA VI"
-- `README.md`:148 — Matched keyword "GTA6"
-- `README.md`:149 — Matched keyword "GTA6"
-- `README.md`:156 — Matched keyword "Rockstar"
-- `README.md`:156 — Matched keyword "Take-Two"
-- `README.md`:157 — Matched keyword "Grand Theft Auto"
+- `PRODUCT.md`:23 — Matched keyword "RAGE engine"
+- `PRODUCT.md`:24 — Matched keyword "GTA VI"
+- `PRODUCT.md`:63 — Matched keyword "Rockstar"
+- `README.md`:24 — Matched keyword "RAGE engine"
+- `README.md`:24 — Matched keyword "Rockstar"
+- `README.md`:33 — Matched keyword "GTA VI"
+- `README.md`:156 — Matched keyword "GTA VI"
+- `README.md`:159 — Matched keyword "GTA6"
+- `README.md`:160 — Matched keyword "GTA6"
+- `README.md`:167 — Matched keyword "Rockstar"
+- `README.md`:167 — Matched keyword "Take-Two"
+- `README.md`:168 — Matched keyword "Grand Theft Auto"
 - `THIRD_PARTY_NOTICES.md`:7 — Matched keyword "GTA VI"
 - `apps/desktop/src-tauri/src/fs.rs`:165 — Matched keyword "GTA VI"
 - `apps/desktop/src-tauri/src/fs.rs`:173 — Matched keyword "GTA VI"
@@ -80,20 +80,16 @@ Analyzed commit: `c31a854` (2026-11-29) · Branch: `main` · Detected license: G
 - `apps/desktop/src-tauri/src/index.rs`:394 — Matched keyword "GTA VI"
 - `apps/desktop/src-tauri/src/index.rs`:395 — Matched keyword "GTA VI"
 - `apps/desktop/src-tauri/src/index.rs`:397 — Matched keyword "GTA VI"
-- `apps/desktop/src-tauri/tauri.conf.json`:43 — Matched keyword "GTA VI"
-- `apps/desktop/src/App.tsx`:250 — Matched keyword "GTA VI"
-- `apps/desktop/src/components/EmptyState.tsx`:10 — Matched keyword "GTA VI"
-- `apps/site/index.html`:9 — Matched keyword "GTA VI"
-- `apps/site/index.html`:15 — Matched keyword "GTA VI"
-- `apps/site/index.html`:445 — Matched keyword "GTA6"
-- `apps/site/index.html`:447 — Matched keyword "GTA6"
-- `apps/site/index.html`:477 — Matched keyword "Rockstar"
-- `apps/site/index.html`:477 — Matched keyword "Take-Two"
-- `apps/site/index.html`:478 — Matched keyword "Grand Theft Auto"
+- `apps/site/index.html`:448 — Matched keyword "GTA6"
+- `apps/site/index.html`:450 — Matched keyword "GTA6"
+- `apps/site/index.html`:480 — Matched keyword "Rockstar"
+- `apps/site/index.html`:480 — Matched keyword "Take-Two"
+- `apps/site/index.html`:481 — Matched keyword "Grand Theft Auto"
+- `crates/openvi-engine/Cargo.toml`:4 — Matched keyword "GTA VI"
+- `crates/openvi-engine/src/lib.rs`:1 — Matched keyword "GTA VI"
 - `docs/HANDOFF.md`:10 — Matched keyword "GTA VI"
 - `docs/LEGAL.md`:23 — Matched keyword "Rockstar"
 - `docs/LEGAL.md`:23 — Matched keyword "Take-Two"
-- `package.json`:5 — Matched keyword "GTA VI"
 
 ---
 Generated by [VIgil](../../README.md) — Verification & Integrity Guard for Intellectual Licensing. The history of this report is the git history of this file.
