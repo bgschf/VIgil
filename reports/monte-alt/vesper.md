@@ -1,6 +1,6 @@
 # monte-alt/vesper
 
-Analyzed commit: `eeb066d` (2026-12-02) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `0886774` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -90,8 +90,8 @@ Analyzed commit: `eeb066d` (2026-12-02) · Branch: `main` · Detected license: G
 - `crates/vesper-gpu/src/ambient.rs`:825 — Matched keyword "leaked"
 - `crates/vesper-gpu/src/port_descriptors.rs`:178 — Matched keyword "leaked"
 - `crates/vesper-gpu/src/port_descriptors.rs`:561 — Matched keyword "leaked"
-- `crates/vesper-gpu/src/shadow.rs`:8834 — Matched keyword "leaked"
-- `crates/vesper-gpu/src/shadow.rs`:8842 — Matched keyword "leaked"
+- `crates/vesper-gpu/src/shadow.rs`:9345 — Matched keyword "leaked"
+- `crates/vesper-gpu/src/shadow.rs`:9353 — Matched keyword "leaked"
 - `crates/vesper-loader/src/thunks.rs`:37 — Matched keyword "leaked"
 - `crates/vesper-loader/src/thunks.rs`:134 — Matched keyword "leaked"
 - `crates/vesper-loader/src/tls.rs`:141 — Matched keyword "leaked"

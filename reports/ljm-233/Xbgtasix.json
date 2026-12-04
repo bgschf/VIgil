@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-03T01:26:28+08:00",
-    "sha": "67b334f163460532d4577f17bd21f28672b69796"
+    "date": "2026-12-05T01:09:09+08:00",
+    "sha": "1cbf0229749682e2196a6e680937889dc8351db1"
   },
   "branch": "main",
   "findings": [
@@ -55,6 +55,14 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"XDK\" in 1 of the last 100 commit messages (latest ecef80e)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
       "line": 65,
@@ -83,6 +91,22 @@
       "file_sha256": null,
       "line": 70,
       "path": "docs/ui-references.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 47,
+      "path": "relay/deepseek-v4.1-flash_to_gpt-6.2-sol-20261205-0036.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 454,
+      "path": "src/d3d12_xs/abi/part02_command_list.inc",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -409,6 +433,30 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
+      "line": 90,
+      "path": "docs/handoff-2026-12-04.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 197,
+      "path": "docs/handoff-2026-12-04.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 201,
+      "path": "docs/handoff-2026-12-04.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
       "line": 60,
       "path": "docs/how-it-runs.md",
       "rule_id": "KW-PORTWATCH"
@@ -468,30 +516,6 @@
       "line": 462,
       "path": "docs/leonida-crossref.md",
       "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 488,
-      "path": "docs/leonida-crossref.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 42,
-      "path": "docs/package-completeness.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 89,
-      "path": "docs/path-rewrite.md",
-      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "GNU General Public License v3.0 (GPL-3.0)",
@@ -546,13 +570,13 @@
     "assets": 0,
     "circumvention": 2,
     "dmca": 0,
-    "keywords": 143,
+    "keywords": 155,
     "license": 0,
     "vendor": 3
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 88
+    "KW-PORTWATCH": 97
   },
   "unavailable_since": null
 }

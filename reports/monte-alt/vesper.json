@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-02T21:03:34Z",
-    "sha": "eeb066dd04b85bb51dc13c72c6cc7d1a5f17c86b"
+    "date": "2026-12-04T19:55:53Z",
+    "sha": "088677430652670d4633a808886cd0862c8ee0f1"
   },
   "branch": "main",
   "findings": [
@@ -233,7 +233,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 8834,
+      "line": 9345,
       "path": "crates/vesper-gpu/src/shadow.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -241,7 +241,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 8842,
+      "line": 9353,
       "path": "crates/vesper-gpu/src/shadow.rs",
       "rule_id": "KW-GLOBAL"
     },

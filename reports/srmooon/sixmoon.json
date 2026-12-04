@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-04T01:45:40-05:00",
-    "sha": "6debe56ef370556b6c8b9b2c3b96a0e25f306eab"
+    "date": "2026-12-04T17:59:58-05:00",
+    "sha": "845f2d3f0a6544e4a753558aa81dcf89990fe43b"
   },
   "branch": "main",
   "findings": [
@@ -151,7 +151,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"your own dump\" in 1 of the last 61 commit messages (latest ec353e2)",
+      "description": "Matched keyword \"your own dump\" in 1 of the last 62 commit messages (latest ec353e2)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -185,7 +185,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 60,
+      "line": 65,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },

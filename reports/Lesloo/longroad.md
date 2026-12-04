@@ -1,6 +1,6 @@
 # Lesloo/longroad
 
-Analyzed commit: `b292848` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `7110837` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -85,7 +85,7 @@ Analyzed commit: `b292848` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTA VI" in 1 of the last 25 commit messages (latest 650c126)
+- Matched keyword "GTA VI" in 1 of the last 27 commit messages (latest 650c126)
 - Matched keyword "GTA VI" in repository description
 - `PLAY_FRAMEGEN.cmd`:2 — Matched keyword "GTA VI"
 - `PLAY_FRAMEGEN.cmd`:7 — Matched keyword "GTA6"

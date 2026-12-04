@@ -1,6 +1,6 @@
 # batatinhafcbatatinha-pixel/xseriesrecomp
 
-Analyzed commit: `4a3cf26` (2026-12-03) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `c231559` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -91,7 +91,7 @@ Analyzed commit: `4a3cf26` (2026-12-03) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
-- Matched keyword "your own dump" in 1 of the last 38 commit messages (latest 3262e62)
+- Matched keyword "your own dump" in 1 of the last 39 commit messages (latest 3262e62)
 - `README.md`:6 — Matched keyword "your own dump"
 - `runtime/README.md`:47 — Matched keyword "your own dump"
 - `runtime/README.md`:129 — Matched keyword "legally obtained copy"

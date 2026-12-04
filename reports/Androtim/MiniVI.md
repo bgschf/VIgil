@@ -1,6 +1,6 @@
 # Androtim/MiniVI
 
-Analyzed commit: `20be154` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `714cf5f` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `20be154` (2026-12-04) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 2 findings |
-| Keyword matches | 16 findings |
+| Keyword matches | 13 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -65,18 +65,6 @@ Analyzed commit: `20be154` (2026-12-04) · Branch: `main` · Detected license: G
 - `crates/victory-loader/src/thunks.rs`:134 — Matched keyword "leaked"
 - `crates/victory-loader/src/tls.rs`:141 — Matched keyword "leaked"
 - `docs/asset-policy.md`:5 — Matched keyword "proprietary"
-
-#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 3 findings
-
-> **Legal context:** 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
-
-> **Common remediation:** If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.
-
-[About this rule](../../docs/methodology.md#kw-owncopy)
-
-- `docs/README-foxhound.md`:8 — Matched keyword "legally obtained copy"
-- `docs/README-foxhound.md`:45 — Matched keyword "your own dump"
-- `victory.example.toml`:7 — Matched keyword "your own dump"
 
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 2 findings
 

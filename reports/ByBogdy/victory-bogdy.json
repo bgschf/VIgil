@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-03T22:23:10+01:00",
-    "sha": "6da59d2db8ff7de6231bfda7dd43c5fe45fcc69c"
+    "date": "2026-12-04T21:56:50+01:00",
+    "sha": "e72d5da3a76f56ac45d91b8c41c7b1091367ff87"
   },
   "branch": "main",
   "findings": [
@@ -249,7 +249,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA 6\"",
       "file_sha256": null,
-      "line": 106,
+      "line": 104,
       "path": "README.es.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -281,7 +281,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA 6\"",
       "file_sha256": null,
-      "line": 106,
+      "line": 105,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },

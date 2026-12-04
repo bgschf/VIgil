@@ -1,6 +1,6 @@
 # VGLALALA/ReVictory-RDNA3
 
-Analyzed commit: `010b217` (2026-12-02) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `cd43b59` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -11,10 +11,10 @@ Analyzed commit: `010b217` (2026-12-02) · Branch: `main` · Detected license: G
 |---|---|
 | Project license | Nothing found |
 | DMCA notice history | Nothing found |
-| Commonly protected file types | 3 findings |
+| Commonly protected file types | 14 findings |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 3 findings |
-| Keyword matches | 63 findings |
+| Keyword matches | 32 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -33,7 +33,7 @@ Analyzed commit: `010b217` (2026-12-02) · Branch: `main` · Detected license: G
 
 ### Commonly protected file types
 
-#### Executable or compiled binary (`ASSET-BINARY`) — 3 findings
+#### Executable or compiled binary (`ASSET-BINARY`) — 14 findings
 
 > **Legal context:** 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
 
@@ -44,6 +44,17 @@ Analyzed commit: `010b217` (2026-12-02) · Branch: `main` · Detected license: G
 - `bin/fidelityfx-2.4.0/amd_fidelityfx_framegeneration_dx12.dll` — Executable or compiled binary (matched by extension)
 - `bin/fidelityfx-2.4.0/amd_fidelityfx_loader_dx12.dll` — Executable or compiled binary (matched by extension)
 - `bin/fidelityfx-2.4.0/amd_fidelityfx_upscaler_dx12.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/nvngx_dlss.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/nvngx_dlssd.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/nvngx_dlssg.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/sl.common.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/sl.dlss.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/sl.dlss_d.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/sl.dlss_g.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/sl.interposer.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/sl.nis.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/sl.pcl.dll` — Executable or compiled binary (matched by extension)
+- `bin/streamline/sl.reflex.dll` — Executable or compiled binary (matched by extension)
 
 ### Embedded third-party code
 
@@ -70,7 +81,7 @@ Analyzed commit: `010b217` (2026-12-02) · Branch: `main` · Detected license: G
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 10 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 12 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -83,11 +94,13 @@ Analyzed commit: `010b217` (2026-12-02) · Branch: `main` · Detected license: G
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
 - `crates/victory-gpu/src/port_descriptors.rs`:169 — Matched keyword "leaked"
-- `crates/victory-gpu/src/port_descriptors.rs`:547 — Matched keyword "leaked"
+- `crates/victory-gpu/src/port_descriptors.rs`:566 — Matched keyword "leaked"
 - `crates/victory-loader/src/thunks.rs`:37 — Matched keyword "leaked"
 - `crates/victory-loader/src/thunks.rs`:134 — Matched keyword "leaked"
 - `crates/victory-loader/src/tls.rs`:197 — Matched keyword "leaked"
-- `docs/asset-policy.md`:5 — Matched keyword "proprietary"
+- `crates/victory-recomp/src/tables.rs`:136 — Matched keyword "leaked"
+- `crates/victory-recomp/src/tables.rs`:146 — Matched keyword "leaked"
+- `crates/victory-recomp/src/tables.rs`:147 — Matched keyword "leaked"
 
 #### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 2 findings
 
@@ -100,7 +113,7 @@ Analyzed commit: `010b217` (2026-12-02) · Branch: `main` · Detected license: G
 - `docs/README-upstream.md`:78 — Matched keyword "your own dump"
 - `victory.example.toml`:7 — Matched keyword "your own dump"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 51 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 18 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -108,57 +121,24 @@ Analyzed commit: `010b217` (2026-12-02) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTA VI" in 1 of the last 100 commit messages (latest 9a70c8c)
-- Matched keyword "Vice City" in 1 of the last 100 commit messages (latest 9a70c8c)
-- `apps/victory/src/launcher/window.rs`:2 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:3 — Matched keyword "Vice City"
-- `apps/victory/src/launcher/window.rs`:4 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:52 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:52 — Matched keyword "Vice City"
-- `apps/victory/src/launcher/window.rs`:56 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:160 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:162 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:278 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:567 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:628 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:701 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:741 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:741 — Matched keyword "Vice City"
-- `apps/victory/src/launcher/window.rs`:785 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:796 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:910 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:1007 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:1055 — Matched keyword "GTA VI"
-- `apps/victory/src/launcher/window.rs`:1217 — Matched keyword "Vice City"
-- `apps/victory/src/launcher/window.rs`:1884 — Matched keyword "GTA6"
-- `apps/victory/src/run.rs`:209 — Matched keyword "Grand Theft Auto"
-- `apps/victory/src/run.rs`:538 — Matched keyword "Grand Theft Auto"
+- Matched keyword "GTA 6" in 1 of the last 100 commit messages (latest 631b2ed)
+- Matched keyword "GTA6" in 2 of the last 100 commit messages (latest 04d9ff3)
+- Matched keyword "Vice City" in 1 of the last 100 commit messages (latest 631b2ed)
 - `crates/victory-gpu/src/compose.rs`:3 — Matched keyword "Grand Theft Auto"
-- `crates/victory-gpu/src/overlay/ui.rs`:425 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:467 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:564 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:603 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:638 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:697 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:747 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:1200 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:1276 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:1311 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:2106 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:2158 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:2235 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:2273 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:2363 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/watch.rs`:2487 — Matched keyword "Grand Theft Auto"
+- `crates/victory-gpu/src/overlay/picker.rs`:3 — Matched keyword "GTA VI"
+- `crates/victory-gpu/src/overlay/picker.rs`:5 — Matched keyword "GTA VI"
+- `crates/victory-gpu/src/overlay/ui.rs`:843 — Matched keyword "Vice City"
+- `crates/victory-gpu/src/watch.rs`:2665 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/apu.rs`:13 — Matched keyword "GTA6"
 - `crates/victory-hle/src/modules/files.rs`:88 — Matched keyword "GTA6"
 - `crates/victory-hle/src/modules/lifecycle.rs`:392 — Matched keyword "Grand Theft Auto"
-- `crates/victory-hle/src/modules/xmem.rs`:193 — Matched keyword "Grand Theft Auto"
-- `crates/victory-hle/src/modules/xmem.rs`:199 — Matched keyword "Grand Theft Auto"
-- `crates/victory-hle/src/modules/xmem.rs`:1243 — Matched keyword "Grand Theft Auto"
-- `crates/victory-hle/src/modules/xmem.rs`:1257 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:284 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:290 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:1475 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:1489 — Matched keyword "Grand Theft Auto"
 - `crates/victory-hle/src/modules/xmem/soft.rs`:31 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/profiles.rs`:24 — Matched keyword "GTA VI"
 - `crates/victory-loader/src/frame_rate.rs`:2 — Matched keyword "Grand Theft Auto"
-- … and 1 more occurrences
 
 ---
 Generated by [VIgil](../../README.md) — Verification & Integrity Guard for Intellectual Licensing. The history of this report is the git history of this file.

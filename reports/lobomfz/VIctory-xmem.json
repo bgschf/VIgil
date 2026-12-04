@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-03T22:31:24-06:00",
-    "sha": "0fd7614bf0b5507e4d0dfb98b73cf8036b3ff641"
+    "date": "2026-12-04T14:32:00-06:00",
+    "sha": "b581f7e0a8086158953a64068ba29305d5450d68"
   },
   "branch": "main",
   "findings": [
@@ -145,7 +145,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 280,
+      "line": 281,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -153,7 +153,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 607,
+      "line": 612,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },

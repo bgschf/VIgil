@@ -1,6 +1,6 @@
 # fxceless/blackbebec
 
-Analyzed commit: `b715714` (2026-12-01) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `7a3a9b4` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -82,8 +82,8 @@ Analyzed commit: `b715714` (2026-12-01) · Branch: `main` · Detected license: G
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
 - `Play-Blackbebe.cmd`:8 — Matched keyword "your own dump"
-- `README.md`:26 — Matched keyword "your own dump"
-- `apps/blackbebe/src/play.rs`:369 — Matched keyword "your own dump"
+- `README.md`:35 — Matched keyword "your own dump"
+- `apps/blackbebe/src/play.rs`:368 — Matched keyword "your own dump"
 - `blackbebe.example.toml`:7 — Matched keyword "your own dump"
 
 ---

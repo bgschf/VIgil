@@ -1,154 +1,27 @@
 {
-  "analyzed_commit": {
-    "date": "2026-12-03T19:52:47+05:30",
-    "sha": "5e44415b46633791dbea30253105317d9b6e29e3"
-  },
-  "branch": "main",
-  "findings": [
-    {
-      "category": "license",
-      "description": "Detected license: GNU General Public License v3.0 (GPL-3.0)",
-      "file_sha256": null,
-      "line": null,
-      "path": "LICENSE",
-      "rule_id": "LIC-INFO"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 14,
-      "path": "THIRD_PARTY_NOTICES.md",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 19,
-      "path": "crates/victory-formats/src/texture.rs",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 4,
-      "path": "crates/victory-shader/src/gfx10/opcodes.rs",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 2,
-      "path": ".gitignore",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 65,
-      "path": "LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 670,
-      "path": "LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 671,
-      "path": "LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 203,
-      "path": "crates/victory-gpu/src/host/fps.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 37,
-      "path": "crates/victory-loader/src/thunks.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 134,
-      "path": "crates/victory-loader/src/thunks.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 141,
-      "path": "crates/victory-loader/src/tls.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 5,
-      "path": "docs/asset-policy.md",
-      "rule_id": "KW-GLOBAL"
-    }
-  ],
-  "license": "GNU General Public License v3.0 (GPL-3.0)",
+  "analyzed_commit": null,
+  "branch": null,
+  "findings": [],
+  "license": null,
   "not_evaluated": [
     "Copied snippets",
     "Dependency licenses",
     "Subjective analysis (fair use, etc.)"
   ],
-  "reason": null,
+  "reason": "repository not found or not public",
   "repo": "readmet3xt-lab/foxhound",
-  "rules": {
-    "KW-GLOBAL": {
-      "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
-      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
-      "title": "Keyword match (global list)"
-    },
-    "LIC-INFO": {
-      "informational": true,
-      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
-      "remediation": null,
-      "title": "Detected project license"
-    },
-    "VENDOR-COPYRIGHT": {
-      "informational": false,
-      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
-      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
-      "title": "Copyright notice naming another holder"
-    }
-  },
+  "rules": {},
   "schema_version": 2,
-  "status": "analyzed",
+  "status": "unavailable",
   "summary": {
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 9,
+    "keywords": 0,
     "license": 0,
-    "vendor": 3
+    "vendor": 0
   },
   "suppressed": [],
   "truncated": {},
-  "unavailable_since": null
+  "unavailable_since": "2026-12-04"
 }

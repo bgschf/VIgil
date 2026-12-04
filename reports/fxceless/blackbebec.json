@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-01T14:44:36-05:00",
-    "sha": "b7157143078b9a81b122ed473819ed205ac662ca"
+    "date": "2026-12-04T18:07:58-05:00",
+    "sha": "7a3a9b4553f9864c2daaba782d064f4bddbe7945"
   },
   "branch": "main",
   "findings": [
@@ -113,7 +113,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 26,
+      "line": 35,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -121,7 +121,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 369,
+      "line": 368,
       "path": "apps/blackbebe/src/play.rs",
       "rule_id": "KW-OWNCOPY"
     },
