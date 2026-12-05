@@ -21,6 +21,9 @@ repos:
   - repo: Androtim/MiniVI
     added: 2026-12-03
     portwatch: lab
+  - repo: anizz123/Launcher-AnizZ
+    added: 2026-12-05
+    portwatch: lab
   - repo: anrq0/SeriesX-Emulator
     added: 2026-12-02
     portwatch: effort/watchlist
@@ -36,6 +39,9 @@ repos:
   - repo: ByBogdy/victory-bogdy
     added: 2026-12-03
     portwatch: lab
+  - repo: bymsec/victory-rx580
+    added: 2026-12-05
+    portwatch: lab
   - repo: californiaAlmonds/OpenScarlett
     added: 2026-12-02
     portwatch: effort/watchlist
@@ -48,6 +54,9 @@ repos:
   - repo: DexNom/VIctory
     added: 2026-12-02
     portwatch: effort/tracked
+  - repo: djesseazy/VIctory-INTEL
+    added: 2026-12-05
+    portwatch: lab
   - repo: edupode/anyxboxseries
     added: 2026-12-02
     portwatch: effort/watchlist
@@ -69,6 +78,15 @@ repos:
   - repo: fxceless/victory-fork
     added: 2026-12-02
     portwatch: effort/tracked
+  - repo: gamingwithhomie/larp
+    added: 2026-12-05
+    portwatch: lab
+  - repo: GeoKuz/victory-amd-xen
+    added: 2026-12-05
+    portwatch: lab
+  - repo: HmzMoha/VIctory-Nvidia-Fire
+    added: 2026-12-05
+    portwatch: lab
   - repo: holdmysocks/SixNG
     added: 2026-12-02
     portwatch: tool
@@ -78,6 +96,9 @@ repos:
   - repo: Hylanderry/DedSec
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: iceboerg00/larp-amd
+    added: 2026-12-05
+    portwatch: lab
   - repo: ItsNotRexed/Leonida
     added: 2026-12-02
     portwatch: effort/tracked
@@ -93,11 +114,17 @@ repos:
   - repo: JPTuba9/xlaunch-vi
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: JustNowaa/JustCity
+    added: 2026-12-05
+    portwatch: lab
   - repo: Kajcsi/G6Recomp
     added: 2026-12-02
     portwatch: effort/watchlist
   - repo: kc01-8/LINUX-NVIDIA-VI
     added: 2026-12-03
+    portwatch: lab
+  - repo: Kiloutre/kilo-nvidia
+    added: 2026-12-05
     portwatch: lab
   - repo: klong4/kuma
     added: 2026-12-03
@@ -111,6 +138,9 @@ repos:
   - repo: Librett0/vice-lens
     added: 2026-12-02
     portwatch: tool
+  - repo: linkoovosh/LinkoArts-build
+    added: 2026-12-05
+    portwatch: lab
   - repo: ljm-233/Xbgtasix
     added: 2026-12-02
     portwatch: effort/watchlist
@@ -132,6 +162,9 @@ repos:
   - repo: meetox80/6stars
     added: 2026-12-02
     portwatch: tool
+  - repo: MiguelSilva34/fatality
+    added: 2026-12-05
+    portwatch: lab
   - repo: monte-alt/vesper
     added: 2026-12-03
     portwatch: lab
@@ -156,6 +189,9 @@ repos:
   - repo: p-portela/SCARAB
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: patife99/Orla
+    added: 2026-12-05
+    portwatch: lab
   - repo: ProhorovIlja/NativeX-Runtime
     added: 2026-12-02
     portwatch: effort/watchlist
