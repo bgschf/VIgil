@@ -1,6 +1,6 @@
 # tshadofr/Leila
 
-Analyzed commit: `f013302` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `82424d1` (2026-12-05) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `f013302` (2026-12-04) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 6 findings |
-| Keyword matches | 27 findings |
+| Keyword matches | 26 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -41,10 +41,10 @@ Analyzed commit: `f013302` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
-- `engine/THIRD-PARTY-NOTICES.txt`:9 — Copyright notice naming a holder other than the repository owner
-- `engine/crates/leila-gpu/src/sharpen/NIS_Main.hlsl`:3 — Copyright notice naming a holder other than the repository owner
-- `engine/crates/leila-gpu/src/sharpen/NIS_Scaler.hlsli`:3 — Copyright notice naming a holder other than the repository owner
-- `engine/crates/leila-gpu/src/sharpen/cas.hlsl`:7 — Copyright notice naming a holder other than the repository owner
+- `engine/base-d/THIRD-PARTY-NOTICES.txt`:9 — Copyright notice naming a holder other than the repository owner
+- `engine/base-d/crates/leila-gpu/src/sharpen/NIS_Main.hlsl`:3 — Copyright notice naming a holder other than the repository owner
+- `engine/base-d/crates/leila-gpu/src/sharpen/NIS_Scaler.hlsli`:3 — Copyright notice naming a holder other than the repository owner
+- `engine/base-d/crates/leila-gpu/src/sharpen/cas.hlsl`:7 — Copyright notice naming a holder other than the repository owner
 
 #### License file in a subdirectory (`VENDOR-LICENSE`) — 2 findings
 
@@ -54,12 +54,12 @@ Analyzed commit: `f013302` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#vendor-license)
 
-- `engine/LICENSE` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
-- `engine/crates/leila-gpu/src/sharpen/LICENSE` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
+- `engine/base-d/LICENSE` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
+- `engine/base-d/crates/leila-gpu/src/sharpen/LICENSE` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 17 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 18 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -70,20 +70,21 @@ Analyzed commit: `f013302` (2026-12-04) · Branch: `main` · Detected license: G
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
-- `engine/LICENSE`:65 — Matched keyword "proprietary"
-- `engine/LICENSE`:670 — Matched keyword "proprietary"
-- `engine/LICENSE`:671 — Matched keyword "proprietary"
-- `engine/apps/leila/src/run.rs`:1662 — Matched keyword "leaked"
-- `engine/crates/leila-gpu/src/host.rs`:18253 — Matched keyword "leaked"
-- `engine/crates/leila-gpu/src/host/sweeper.rs`:314 — Matched keyword "leaked"
-- `engine/crates/leila-gpu/src/host/sweeper.rs`:320 — Matched keyword "leaked"
-- `engine/crates/leila-gpu/src/host/sweeper.rs`:338 — Matched keyword "leaked"
-- `engine/crates/leila-gpu/src/host/sweeper.rs`:375 — Matched keyword "leaked"
-- `engine/crates/leila-gpu/src/host/sweeper.rs`:385 — Matched keyword "leaked"
-- `engine/crates/leila-gpu/src/shadow.rs`:3687 — Matched keyword "leaked"
-- `engine/crates/leila-gpu/src/shadow.rs`:3688 — Matched keyword "leaked"
-- `engine/crates/leila-gpu/src/shadow.rs`:3690 — Matched keyword "leaked"
-- `engine/crates/leila-gpu/src/shadow.rs`:3691 — Matched keyword "leaked"
+- `engine/base-d/LICENSE`:65 — Matched keyword "proprietary"
+- `engine/base-d/LICENSE`:670 — Matched keyword "proprietary"
+- `engine/base-d/LICENSE`:671 — Matched keyword "proprietary"
+- `engine/base-d/apps/leila/src/run.rs`:1629 — Matched keyword "leaked"
+- `engine/base-d/crates/leila-gpu/src/host.rs`:18257 — Matched keyword "leaked"
+- `engine/base-d/crates/leila-gpu/src/host/sweeper.rs`:314 — Matched keyword "leaked"
+- `engine/base-d/crates/leila-gpu/src/host/sweeper.rs`:320 — Matched keyword "leaked"
+- `engine/base-d/crates/leila-gpu/src/host/sweeper.rs`:338 — Matched keyword "leaked"
+- `engine/base-d/crates/leila-gpu/src/host/sweeper.rs`:375 — Matched keyword "leaked"
+- `engine/base-d/crates/leila-gpu/src/host/sweeper.rs`:385 — Matched keyword "leaked"
+- `engine/base-d/crates/leila-gpu/src/shadow.rs`:3687 — Matched keyword "leaked"
+- `engine/base-d/crates/leila-gpu/src/shadow.rs`:3688 — Matched keyword "leaked"
+- `engine/base-d/crates/leila-gpu/src/shadow.rs`:3690 — Matched keyword "leaked"
+- `engine/base-d/crates/leila-gpu/src/shadow.rs`:3691 — Matched keyword "leaked"
+- `engine/patches/0002.patch`:315 — Matched keyword "XDK"
 
 #### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 1 finding
 
@@ -93,9 +94,9 @@ Analyzed commit: `f013302` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
-- `engine/apps/leila/src/play.rs`:1510 — Matched keyword "your own dump"
+- `engine/base-d/apps/leila/src/play.rs`:1555 — Matched keyword "your own dump"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 9 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 7 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -103,8 +104,6 @@ Analyzed commit: `f013302` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTA 6" in repository description
-- Matched keyword "GTA6" in repository topics
 - `launcher/src/components/Credits.tsx`:23 — Matched keyword "Grand Theft Auto"
 - `launcher/src/components/Credits.tsx`:23 — Matched keyword "Rockstar"
 - `launcher/src/components/Credits.tsx`:23 — Matched keyword "Take-Two"

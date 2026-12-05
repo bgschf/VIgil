@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-02T17:22:45+01:00",
-    "sha": "3e7f5dbd115bfd23b226d938c2806768970f70d4"
+    "date": "2026-12-05T21:42:19+01:00",
+    "sha": "517764250a021448655fa34b825d2f69a86e0268"
   },
   "branch": "main",
   "findings": [
@@ -113,7 +113,7 @@
       "category": "keywords",
       "description": "Matched keyword \"legally obtained copy\"",
       "file_sha256": null,
-      "line": 33,
+      "line": 50,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-04T07:45:05+01:00",
-    "sha": "71108378168738fd64cb2ba2ce442214c520d932"
+    "date": "2026-12-05T12:33:31+01:00",
+    "sha": "f1b255c090e9671365033f7b421c43868ba6a446"
   },
   "branch": "main",
   "findings": [
@@ -135,7 +135,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\" in 1 of the last 27 commit messages (latest 650c126)",
+      "description": "Matched keyword \"GTA VI\" in 1 of the last 48 commit messages (latest 650c126)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -144,6 +144,14 @@
     {
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\" in repository description",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTAVI\" in 1 of the last 48 commit messages (latest 7761ae5)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -241,7 +249,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 382,
+      "line": 464,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -249,7 +257,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 501,
+      "line": 688,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -257,7 +265,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 941,
+      "line": 1192,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -265,7 +273,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 1664,
+      "line": 1915,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -273,7 +281,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 2131,
+      "line": 2382,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -281,7 +289,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 2154,
+      "line": 2405,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -289,7 +297,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 2170,
+      "line": 2421,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -297,7 +305,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 2236,
+      "line": 2487,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -305,7 +313,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 2260,
+      "line": 2511,
       "path": "crates/longroad-gpu/src/hwrt.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -315,6 +323,14 @@
       "file_sha256": null,
       "line": 79,
       "path": "crates/longroad-gpu/src/pipeline/make.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTAVI\"",
+      "file_sha256": null,
+      "line": 265,
+      "path": "crates/longroad-gpu/src/texback.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -345,7 +361,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA 6\"",
       "file_sha256": null,
-      "line": 3088,
+      "line": 3191,
       "path": "crates/longroad-shader/src/emit/valu_tests.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -532,7 +548,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 57,
+    "keywords": 59,
     "license": 0,
     "vendor": 2
   },

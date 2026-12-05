@@ -1,6 +1,6 @@
 # Slaktarn700/SlaktarnVI
 
-Analyzed commit: `3e7f5db` (2026-12-02) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `5177642` (2026-12-05) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -73,7 +73,7 @@ Analyzed commit: `3e7f5db` (2026-12-02) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
-- `README.md`:33 — Matched keyword "legally obtained copy"
+- `README.md`:50 — Matched keyword "legally obtained copy"
 - `docs/README-xmem.md`:7 — Matched keyword "bring your own dump"
 - `docs/README-xmem.md`:7 — Matched keyword "your own dump"
 - `victory.example.toml`:7 — Matched keyword "your own dump"

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-05T01:09:09+08:00",
-    "sha": "1cbf0229749682e2196a6e680937889dc8351db1"
+    "date": "2026-12-06T02:06:35+08:00",
+    "sha": "805d775276159192b617ad487afe79db7f0739e5"
   },
   "branch": "main",
   "findings": [
@@ -103,14 +103,6 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"XDK\"",
-      "file_sha256": null,
-      "line": 454,
-      "path": "src/d3d12_xs/abi/part02_command_list.inc",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
       "description": "Matched keyword \"internal use only\"",
       "file_sha256": null,
       "line": 64,
@@ -119,7 +111,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA6\" in 9 of the last 100 commit messages (latest 14ca063)",
+      "description": "Matched keyword \"GTA6\" in 8 of the last 100 commit messages (latest 14ca063)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -433,7 +425,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 90,
+      "line": 126,
       "path": "docs/handoff-2026-12-04.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -441,7 +433,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 197,
+      "line": 233,
       "path": "docs/handoff-2026-12-04.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -449,7 +441,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 201,
+      "line": 237,
       "path": "docs/handoff-2026-12-04.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -570,13 +562,13 @@
     "assets": 0,
     "circumvention": 2,
     "dmca": 0,
-    "keywords": 155,
+    "keywords": 160,
     "license": 0,
     "vendor": 3
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 97
+    "KW-PORTWATCH": 103
   },
   "unavailable_since": null
 }

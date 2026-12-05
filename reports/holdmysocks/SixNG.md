@@ -1,6 +1,6 @@
 # holdmysocks/SixNG
 
-Analyzed commit: `8f8114d` (2026-12-04) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `8d110da` (2026-12-05) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -128,7 +128,7 @@ Analyzed commit: `8f8114d` (2026-12-04) · Branch: `master` · Detected license:
 - `crates/sixng-cli/src/main.rs`:19 — Matched keyword "GTA VI"
 - `crates/sixng-cli/src/main.rs`:1206 — Matched keyword "GTA VI"
 - `crates/sixng-cli/src/main.rs`:1595 — Matched keyword "GTA6"
-- `crates/sixng-cli/src/main.rs`:2077 — Matched keyword "GTA VI"
+- `crates/sixng-cli/src/main.rs`:2082 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/carparks.rs`:4 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/elevators.rs`:4 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/enum_values.txt`:6 — Matched keyword "GTA6"
@@ -144,7 +144,7 @@ Analyzed commit: `8f8114d` (2026-12-04) · Branch: `master` · Detected license:
 - `crates/sixng-core/src/names.rs`:443 — Matched keyword "GTA6"
 - `crates/sixng-core/src/names.rs`:446 — Matched keyword "GTA6"
 - `crates/sixng-core/src/names.rs`:503 — Matched keyword "GTA6"
-- `crates/sixng-core/src/outfit.rs`:1583 — Matched keyword "GTA VI"
+- `crates/sixng-core/src/outfit.rs`:1588 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/rpf9.rs`:1 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/vehexport.rs`:108 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/vehexport.rs`:475 — Matched keyword "GTA VI"
@@ -153,12 +153,12 @@ Analyzed commit: `8f8114d` (2026-12-04) · Branch: `master` · Detected license:
 - `crates/sixng-core/src/vehplates.rs`:104 — Matched keyword "GTA VI"
 - `crates/sixng-gui/src/map3d.rs`:208 — Matched keyword "Rockstar"
 - `crates/sixng-gui/src/map3d.rs`:211 — Matched keyword "Rockstar"
-- `crates/sixng-gui/src/model_view.rs`:6279 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:8242 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:8650 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:8671 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:16028 — Matched keyword "Rockstar"
-- `crates/sixng-gui/src/pages.rs`:242 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:6592 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:8555 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:8963 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:8984 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:16544 — Matched keyword "Rockstar"
+- `crates/sixng-gui/src/pages.rs`:244 — Matched keyword "GTA VI"
 - `crates/sixng-gui/src/render3d.rs`:3758 — Matched keyword "GTA VI"
 - `scripts/blender_rigify.py`:168 — Matched keyword "GTA VI"
 

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-02T15:18:29-03:00",
-    "sha": "350fbe0e9077f8d502fb3d9b36976da550292570"
+    "date": "2026-12-05T01:08:12-03:00",
+    "sha": "a2560349abc78398d5a2545d9ac8f5d0371bbc1a"
   },
   "branch": "main",
   "findings": [
@@ -113,7 +113,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 164,
+      "line": 178,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -121,7 +121,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 226,
+      "line": 240,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -129,7 +129,7 @@
       "category": "keywords",
       "description": "Matched keyword \"legally obtained copy\"",
       "file_sha256": null,
-      "line": 318,
+      "line": 332,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -137,7 +137,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 494,
+      "line": 508,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },

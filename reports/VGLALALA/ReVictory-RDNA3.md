@@ -1,6 +1,6 @@
 # VGLALALA/ReVictory-RDNA3
 
-Analyzed commit: `cd43b59` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `9e02f52` (2026-12-05) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -13,8 +13,8 @@ Analyzed commit: `cd43b59` (2026-12-04) · Branch: `main` · Detected license: G
 | DMCA notice history | Nothing found |
 | Commonly protected file types | 14 findings |
 | Circumvention-related indicators | Nothing found |
-| Embedded third-party code | 3 findings |
-| Keyword matches | 32 findings |
+| Embedded third-party code | 4 findings |
+| Keyword matches | 33 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -58,7 +58,7 @@ Analyzed commit: `cd43b59` (2026-12-04) · Branch: `main` · Detected license: G
 
 ### Embedded third-party code
 
-#### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 2 findings
+#### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 3 findings
 
 > **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
@@ -66,7 +66,8 @@ Analyzed commit: `cd43b59` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
-- `crates/victory-formats/src/texture.rs`:19 — Copyright notice naming a holder other than the repository owner
+- `crates/victory-formats/src/texture.rs`:21 — Copyright notice naming a holder other than the repository owner
+- `crates/victory-formats/src/texture/patterns.rs`:7 — Copyright notice naming a holder other than the repository owner
 - `crates/victory-shader/src/gfx10/opcodes.rs`:4 — Copyright notice naming a holder other than the repository owner
 
 #### License file in a subdirectory (`VENDOR-LICENSE`) — 1 finding
@@ -81,7 +82,7 @@ Analyzed commit: `cd43b59` (2026-12-04) · Branch: `main` · Detected license: G
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 12 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 13 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -101,8 +102,9 @@ Analyzed commit: `cd43b59` (2026-12-04) · Branch: `main` · Detected license: G
 - `crates/victory-recomp/src/tables.rs`:136 — Matched keyword "leaked"
 - `crates/victory-recomp/src/tables.rs`:146 — Matched keyword "leaked"
 - `crates/victory-recomp/src/tables.rs`:147 — Matched keyword "leaked"
+- `docs/asset-policy.md`:6 — Matched keyword "proprietary"
 
-#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 2 findings
+#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 3 findings
 
 > **Legal context:** 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
 
@@ -110,10 +112,11 @@ Analyzed commit: `cd43b59` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
-- `docs/README-upstream.md`:78 — Matched keyword "your own dump"
+- `README.md`:249 — Matched keyword "bring your own game"
+- `docs/README-upstream.md`:86 — Matched keyword "your own dump"
 - `victory.example.toml`:7 — Matched keyword "your own dump"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 18 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 17 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -121,23 +124,22 @@ Analyzed commit: `cd43b59` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTA 6" in 1 of the last 100 commit messages (latest 631b2ed)
-- Matched keyword "GTA6" in 2 of the last 100 commit messages (latest 04d9ff3)
-- Matched keyword "Vice City" in 1 of the last 100 commit messages (latest 631b2ed)
+- Matched keyword "GTA VI" in 1 of the last 100 commit messages (latest 5f017fd)
 - `crates/victory-gpu/src/compose.rs`:3 — Matched keyword "Grand Theft Auto"
 - `crates/victory-gpu/src/overlay/picker.rs`:3 — Matched keyword "GTA VI"
 - `crates/victory-gpu/src/overlay/picker.rs`:5 — Matched keyword "GTA VI"
-- `crates/victory-gpu/src/overlay/ui.rs`:843 — Matched keyword "Vice City"
+- `crates/victory-gpu/src/overlay/ui.rs`:881 — Matched keyword "Vice City"
 - `crates/victory-gpu/src/watch.rs`:2665 — Matched keyword "Grand Theft Auto"
 - `crates/victory-hle/src/modules/apu.rs`:13 — Matched keyword "GTA6"
 - `crates/victory-hle/src/modules/files.rs`:88 — Matched keyword "GTA6"
-- `crates/victory-hle/src/modules/lifecycle.rs`:392 — Matched keyword "Grand Theft Auto"
-- `crates/victory-hle/src/modules/xmem.rs`:284 — Matched keyword "Grand Theft Auto"
-- `crates/victory-hle/src/modules/xmem.rs`:290 — Matched keyword "Grand Theft Auto"
-- `crates/victory-hle/src/modules/xmem.rs`:1475 — Matched keyword "Grand Theft Auto"
-- `crates/victory-hle/src/modules/xmem.rs`:1489 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/lifecycle.rs`:393 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:303 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:309 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:350 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:1673 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:1687 — Matched keyword "Grand Theft Auto"
 - `crates/victory-hle/src/modules/xmem/soft.rs`:31 — Matched keyword "Grand Theft Auto"
-- `crates/victory-hle/src/profiles.rs`:24 — Matched keyword "GTA VI"
+- `crates/victory-hle/src/profiles.rs`:30 — Matched keyword "GTA VI"
 - `crates/victory-loader/src/frame_rate.rs`:2 — Matched keyword "Grand Theft Auto"
 
 ---

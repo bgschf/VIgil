@@ -1,6 +1,6 @@
 # srmooon/sixmoon
 
-Analyzed commit: `845f2d3` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `8386bac` (2026-12-05) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -78,18 +78,18 @@ Analyzed commit: `845f2d3` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
-- Matched keyword "your own dump" in 1 of the last 62 commit messages (latest ec353e2)
+- Matched keyword "your own dump" in 1 of the last 66 commit messages (latest ec353e2)
 - Matched keyword "your own dump" in repository description
 - `Play-sixmoon.cmd`:9 — Matched keyword "your own dump"
 - `README.md`:3 — Matched keyword "your own dump"
-- `README.md`:65 — Matched keyword "your own dump"
+- `README.md`:89 — Matched keyword "your own dump"
 - `apps/sixmoon/src/play.rs`:1481 — Matched keyword "your own dump"
 - `docs/README-foxhound.md`:8 — Matched keyword "legally obtained copy"
 - `docs/README-foxhound.md`:45 — Matched keyword "your own dump"
 - `docs/linux-proton.md`:35 — Matched keyword "your own dump"
 - `docs/release/README.txt`:4 — Matched keyword "your own dump"
 - `recomplauncher.json`:10 — Matched keyword "your own dump"
-- `scripts/launcher.ps1`:265 — Matched keyword "your own dump"
+- `scripts/launcher.ps1`:267 — Matched keyword "your own dump"
 - `scripts/play-rig.ps1`:725 — Matched keyword "your own dump"
 - `sixmoon.example.toml`:7 — Matched keyword "your own dump"
 

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-04T04:16:25+03:00",
-    "sha": "f576e6d4800b89b8e6ae1f6be11e29c982092a85"
+    "date": "2026-12-05T11:16:33+03:00",
+    "sha": "873008376599232ee036e4a39c84e44ccee04619"
   },
   "branch": "main",
   "findings": [
@@ -15,7 +15,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"leaked\" in 1 of the last 62 commit messages (latest fa51a4a)",
+      "description": "Matched keyword \"leaked\" in 1 of the last 64 commit messages (latest fa51a4a)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -89,7 +89,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 320,
+      "line": 318,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -103,7 +103,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\" in 1 of the last 62 commit messages (latest 75ef3ab)",
+      "description": "Matched keyword \"GTA VI\" in 1 of the last 64 commit messages (latest 75ef3ab)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -119,7 +119,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA6\" in 14 of the last 62 commit messages (latest 6ca5f65)",
+      "description": "Matched keyword \"GTA6\" in 15 of the last 64 commit messages (latest e1a2b35)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -135,7 +135,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTAVI\" in 2 of the last 62 commit messages (latest c7280ea)",
+      "description": "Matched keyword \"GTAVI\" in 2 of the last 64 commit messages (latest c7280ea)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -151,7 +151,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Rockstar\" in 2 of the last 62 commit messages (latest c88d67d)",
+      "description": "Matched keyword \"Rockstar\" in 2 of the last 64 commit messages (latest c88d67d)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -159,7 +159,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Take-Two\" in 3 of the last 62 commit messages (latest 7252b91)",
+      "description": "Matched keyword \"Take-Two\" in 3 of the last 64 commit messages (latest 7252b91)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -528,13 +528,13 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 110,
+    "keywords": 111,
     "license": 1,
     "vendor": 0
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 50
+    "KW-PORTWATCH": 51
   },
   "unavailable_since": null
 }

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-04T14:32:00-06:00",
-    "sha": "b581f7e0a8086158953a64068ba29305d5450d68"
+    "date": "2026-12-05T15:08:07-06:00",
+    "sha": "8c4e6633098326b94873f86140974306824b0cce"
   },
   "branch": "main",
   "findings": [
@@ -12,6 +12,14 @@
       "line": null,
       "path": "LICENSE",
       "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 11,
+      "path": "THIRD-PARTY.md",
+      "rule_id": "VENDOR-COPYRIGHT"
     },
     {
       "category": "vendor",
@@ -49,6 +57,14 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
+      "line": 92,
+      "path": "CONTRIBUTING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
       "line": 65,
       "path": "LICENSE",
       "rule_id": "KW-GLOBAL"
@@ -73,7 +89,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 235,
+      "line": 299,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -81,7 +97,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 240,
+      "line": 304,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -135,17 +151,17 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA6\" in 2 of the last 100 commit messages (latest 383b18c)",
+      "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": null,
-      "path": null,
+      "line": 34,
+      "path": "THIRD-PARTY.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 281,
+      "line": 286,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -153,7 +169,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 612,
+      "line": 625,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -260,9 +276,9 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 22,
+    "keywords": 23,
     "license": 0,
-    "vendor": 3
+    "vendor": 4
   },
   "suppressed": [],
   "truncated": {},

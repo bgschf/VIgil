@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-04T23:20:07Z",
-    "sha": "f013302ade1cec9f3f06f787be42ddbf39c48eca"
+    "date": "2026-12-05T00:00:00Z",
+    "sha": "82424d15e4933df258169c953ff1a9598ddd549a"
   },
   "branch": "main",
   "findings": [
@@ -18,7 +18,7 @@
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
       "line": 9,
-      "path": "engine/THIRD-PARTY-NOTICES.txt",
+      "path": "engine/base-d/THIRD-PARTY-NOTICES.txt",
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
@@ -26,7 +26,7 @@
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
       "line": 3,
-      "path": "engine/crates/leila-gpu/src/sharpen/NIS_Main.hlsl",
+      "path": "engine/base-d/crates/leila-gpu/src/sharpen/NIS_Main.hlsl",
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
@@ -34,7 +34,7 @@
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
       "line": 3,
-      "path": "engine/crates/leila-gpu/src/sharpen/NIS_Scaler.hlsli",
+      "path": "engine/base-d/crates/leila-gpu/src/sharpen/NIS_Scaler.hlsli",
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
@@ -42,7 +42,7 @@
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
       "line": 7,
-      "path": "engine/crates/leila-gpu/src/sharpen/cas.hlsl",
+      "path": "engine/base-d/crates/leila-gpu/src/sharpen/cas.hlsl",
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
@@ -50,7 +50,7 @@
       "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
       "file_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
       "line": null,
-      "path": "engine/LICENSE",
+      "path": "engine/base-d/LICENSE",
       "rule_id": "VENDOR-LICENSE"
     },
     {
@@ -58,7 +58,7 @@
       "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
       "file_sha256": "26c35a6ce9bd1bc506eeeaa12ee6d7a84b905e0cb65412f9fb1b3e7e2e94b35e",
       "line": null,
-      "path": "engine/crates/leila-gpu/src/sharpen/LICENSE",
+      "path": "engine/base-d/crates/leila-gpu/src/sharpen/LICENSE",
       "rule_id": "VENDOR-LICENSE"
     },
     {
@@ -90,7 +90,7 @@
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
       "line": 65,
-      "path": "engine/LICENSE",
+      "path": "engine/base-d/LICENSE",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -98,7 +98,7 @@
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
       "line": 670,
-      "path": "engine/LICENSE",
+      "path": "engine/base-d/LICENSE",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -106,23 +106,23 @@
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
       "line": 671,
-      "path": "engine/LICENSE",
+      "path": "engine/base-d/LICENSE",
       "rule_id": "KW-GLOBAL"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 1662,
-      "path": "engine/apps/leila/src/run.rs",
+      "line": 1629,
+      "path": "engine/base-d/apps/leila/src/run.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 18253,
-      "path": "engine/crates/leila-gpu/src/host.rs",
+      "line": 18257,
+      "path": "engine/base-d/crates/leila-gpu/src/host.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -130,7 +130,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 314,
-      "path": "engine/crates/leila-gpu/src/host/sweeper.rs",
+      "path": "engine/base-d/crates/leila-gpu/src/host/sweeper.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -138,7 +138,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 320,
-      "path": "engine/crates/leila-gpu/src/host/sweeper.rs",
+      "path": "engine/base-d/crates/leila-gpu/src/host/sweeper.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -146,7 +146,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 338,
-      "path": "engine/crates/leila-gpu/src/host/sweeper.rs",
+      "path": "engine/base-d/crates/leila-gpu/src/host/sweeper.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -154,7 +154,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 375,
-      "path": "engine/crates/leila-gpu/src/host/sweeper.rs",
+      "path": "engine/base-d/crates/leila-gpu/src/host/sweeper.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -162,7 +162,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 385,
-      "path": "engine/crates/leila-gpu/src/host/sweeper.rs",
+      "path": "engine/base-d/crates/leila-gpu/src/host/sweeper.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -170,7 +170,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 3687,
-      "path": "engine/crates/leila-gpu/src/shadow.rs",
+      "path": "engine/base-d/crates/leila-gpu/src/shadow.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -178,7 +178,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 3688,
-      "path": "engine/crates/leila-gpu/src/shadow.rs",
+      "path": "engine/base-d/crates/leila-gpu/src/shadow.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -186,7 +186,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 3690,
-      "path": "engine/crates/leila-gpu/src/shadow.rs",
+      "path": "engine/base-d/crates/leila-gpu/src/shadow.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -194,32 +194,24 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 3691,
-      "path": "engine/crates/leila-gpu/src/shadow.rs",
+      "path": "engine/base-d/crates/leila-gpu/src/shadow.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"XDK\"",
+      "file_sha256": null,
+      "line": 315,
+      "path": "engine/patches/0002.patch",
       "rule_id": "KW-GLOBAL"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 1510,
-      "path": "engine/apps/leila/src/play.rs",
+      "line": 1555,
+      "path": "engine/base-d/apps/leila/src/play.rs",
       "rule_id": "KW-OWNCOPY"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA 6\" in repository description",
-      "file_sha256": null,
-      "line": null,
-      "path": null,
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\" in repository topics",
-      "file_sha256": null,
-      "line": null,
-      "path": null,
-      "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
@@ -330,7 +322,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 27,
+    "keywords": 26,
     "license": 0,
     "vendor": 6
   },

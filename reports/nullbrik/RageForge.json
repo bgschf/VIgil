@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-11-27T16:33:40+01:00",
-    "sha": "a1e5fc9242ae93b3c4bd62dfe8272182e6419084"
+    "date": "2026-12-05T21:30:01+01:00",
+    "sha": "97e8484b9974cf9ef75a3ad08529d7063955301f"
   },
   "branch": "main",
   "findings": [
@@ -14,19 +14,51 @@
       "rule_id": "LIC-INFO"
     },
     {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
+      "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
       "file_sha256": null,
-      "line": 10,
-      "path": "Directory.Build.props",
-      "rule_id": "VENDOR-COPYRIGHT"
+      "line": 9,
+      "path": "RageForge.Gta6/Model/ShadingModelNames.cs",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
+      "file_sha256": null,
+      "line": 52,
+      "path": "RageForge.Gta6/Model/ShadingModelNames.cs",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
+      "file_sha256": null,
+      "line": 64,
+      "path": "RageForge.Gta6/Model/ShadingModelNames.cs",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
+      "file_sha256": null,
+      "line": 72,
+      "path": "RageForge.Gta6/Model/ShadingModels.cs",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
+      "file_sha256": null,
+      "line": 119,
+      "path": "RageForge.Gta6/World/SurfaceInference.cs",
+      "rule_id": "CIRC-KEYWORD"
     },
     {
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
-      "line": 25,
-      "path": "THIRD_PARTY_NOTICES.md",
+      "line": 10,
+      "path": "Directory.Build.props",
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
@@ -134,14 +166,6 @@
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 3,
-      "path": "licenses/silicon-rans-LICENSE.txt",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
@@ -191,6 +215,22 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"GTA VI\" in 5 of the last 100 commit messages (latest 1009833)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\" in 10 of the last 100 commit messages (latest ce95833)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"GTA6\" in repository topics",
       "file_sha256": null,
       "line": null,
@@ -219,6 +259,14 @@
       "file_sha256": null,
       "line": null,
       "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 21,
+      "path": "CONTRIBUTING.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -255,7 +303,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
+      "description": "Matched keyword \"RAGE engine\"",
       "file_sha256": null,
       "line": 3,
       "path": "README.md",
@@ -263,9 +311,57 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"RAGE engine\"",
+      "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 3,
+      "line": 4,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 13,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 26,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 66,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 88,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 103,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 138,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -273,7 +369,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 137,
+      "line": 156,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -281,7 +377,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Take-Two\"",
       "file_sha256": null,
-      "line": 137,
+      "line": 156,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -289,24 +385,232 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 1,
-      "path": "docs/RPF9.md",
+      "line": 167,
+      "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
+      "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 15,
-      "path": "docs/RPF9.md",
+      "line": 3,
+      "path": "RageForge.Cli/AnimCommands.cs",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"RAGE engine\"",
+      "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 37,
-      "path": "src/RageForge.Cli/UserCommands.cs",
+      "line": 4,
+      "path": "RageForge.Cli/AnimCommands.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "RageForge.Cli/AnimCommands.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 23,
+      "path": "RageForge.Cli/AnimCommands.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 8,
+      "path": "RageForge.Cli/AudioCommands.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "RageForge.Cli/AudioCommands.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 10,
+      "path": "RageForge.Cli/AudioCommands.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 11,
+      "path": "RageForge.Cli/AudioCommands.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 12,
+      "path": "RageForge.Cli/AudioCommands.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 13,
+      "path": "RageForge.Cli/AudioCommands.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 57,
+      "path": "RageForge.Cli/AudioCommands.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "RageForge.Cli/EnvironmentCommands.Env.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 6,
+      "path": "RageForge.Cli/EnvironmentCommands.Env.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "RageForge.Cli/EnvironmentCommands.Inland.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "RageForge.Cli/EnvironmentCommands.Inland.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "RageForge.Cli/EnvironmentCommands.Ocean.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 6,
+      "path": "RageForge.Cli/EnvironmentCommands.Ocean.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "RageForge.Cli/EnvironmentCommands.Particles.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "RageForge.Cli/EnvironmentCommands.Particles.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "RageForge.Cli/EnvironmentCommands.Probes.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "RageForge.Cli/EnvironmentCommands.Probes.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "RageForge.Cli/EnvironmentCommands.Shapes.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 6,
+      "path": "RageForge.Cli/EnvironmentCommands.Shapes.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "RageForge.Cli/EnvironmentCommands.Timecycle.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "RageForge.Cli/EnvironmentCommands.Timecycle.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "RageForge.Cli/EnvironmentCommands.Water.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 6,
+      "path": "RageForge.Cli/EnvironmentCommands.Water.cs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "RageForge.Cli/EnvironmentCommands.cs",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -319,6 +623,12 @@
   "reason": null,
   "repo": "nullbrik/RageForge",
   "rules": {
+    "CIRC-KEYWORD": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.",
+      "remediation": "If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.",
+      "title": "Circumvention-related term or key format"
+    },
     "KW-GLOBAL": {
       "informational": false,
       "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
@@ -348,13 +658,15 @@
   "status": "analyzed",
   "summary": {
     "assets": 0,
-    "circumvention": 0,
+    "circumvention": 5,
     "dmca": 0,
-    "keywords": 21,
+    "keywords": 1346,
     "license": 0,
-    "vendor": 16
+    "vendor": 14
   },
   "suppressed": [],
-  "truncated": {},
+  "truncated": {
+    "KW-PORTWATCH": 1290
+  },
   "unavailable_since": null
 }

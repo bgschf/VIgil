@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-11-29T07:42:40+03:00",
-    "sha": "c23cf5cef7e4aa94f505734a76ebb25c42dc5621"
+    "date": "2026-12-05T11:16:00+03:00",
+    "sha": "95da8ca0e27cba836b1d87df919f654d7476692a"
   },
   "branch": "master",
   "findings": [
@@ -41,8 +41,48 @@
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
+      "line": 7,
+      "path": "src/bc6h.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 7,
+      "path": "src/bc6h_layout.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 7,
+      "path": "src/bc6h_pixels.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
       "line": 10,
       "path": "src/tables.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 6,
+      "path": "src/texture.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 7,
+      "path": "src/ttpf.rs",
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
@@ -52,6 +92,30 @@
       "line": 11,
       "path": "tools/gen_tables.py",
       "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 120,
+      "path": "docs/findings/bc6h.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 42,
+      "path": "docs/findings/pixel-validation.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "tests/bc6h.rs",
+      "rule_id": "KW-GLOBAL"
     },
     {
       "category": "keywords",
@@ -65,7 +129,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 147,
+      "line": 219,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -73,8 +137,24 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 147,
+      "line": 219,
       "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 38,
+      "path": "THIRD_PARTY_NOTICES.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 57,
+      "path": "THIRD_PARTY_NOTICES.md",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -87,6 +167,12 @@
   "reason": null,
   "repo": "Ahmet-Dedeler/bcpack-rs",
   "rules": {
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
     "KW-PORTWATCH": {
       "informational": false,
       "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
@@ -112,9 +198,9 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 3,
+    "keywords": 8,
     "license": 1,
-    "vendor": 5
+    "vendor": 10
   },
   "suppressed": [],
   "truncated": {},

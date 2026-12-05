@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-04T17:39:04-06:00",
-    "sha": "91f3a04749feb9ab4eb610d4967944542c453633"
+    "date": "2026-12-05T14:56:07-06:00",
+    "sha": "ca49e25940b51315b5cb112380c91141294eeef3"
   },
   "branch": "main",
   "findings": [
@@ -193,7 +193,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 417,
+      "line": 418,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -201,7 +201,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 422,
+      "line": 423,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -209,7 +209,15 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 3405,
+      "line": 32,
+      "path": "apps/victory/src/phone_yt/icon.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 5132,
       "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -287,10 +295,50 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA6\" in 2 of the last 100 commit messages (latest 04d9ff3)",
+      "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": null,
-      "path": null,
+      "line": 1,
+      "path": "apps/victory/src/phone_yt/hooks.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 1,
+      "path": "apps/victory/src/phone_yt/icon.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 88,
+      "path": "apps/victory/src/phone_yt/icon.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 128,
+      "path": "apps/victory/src/phone_yt/icon.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "apps/victory/src/phone_yt/mod.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 109,
+      "path": "apps/victory/src/phone_yt/webview.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -311,17 +359,17 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
+      "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 5,
-      "path": "crates/victory-gpu/src/overlay/picker.rs",
+      "line": 904,
+      "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Vice City\"",
+      "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 885,
+      "line": 1651,
       "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -329,7 +377,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 2647,
+      "line": 2752,
       "path": "crates/victory-gpu/src/watch.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -353,7 +401,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 392,
+      "line": 628,
       "path": "crates/victory-hle/src/modules/lifecycle.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -361,7 +409,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 303,
+      "line": 306,
       "path": "crates/victory-hle/src/modules/xmem.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -369,7 +417,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 309,
+      "line": 312,
       "path": "crates/victory-hle/src/modules/xmem.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -377,7 +425,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 351,
+      "line": 353,
       "path": "crates/victory-hle/src/modules/xmem.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -385,7 +433,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 1709,
+      "line": 1676,
       "path": "crates/victory-hle/src/modules/xmem.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -393,7 +441,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 1723,
+      "line": 1690,
       "path": "crates/victory-hle/src/modules/xmem.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -419,6 +467,38 @@
       "file_sha256": null,
       "line": 2,
       "path": "crates/victory-loader/src/frame_rate.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "crates/victory-loader/src/graphics_menu.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 33,
+      "path": "crates/victory-loader/src/graphics_menu.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 114,
+      "path": "crates/victory-loader/src/graphics_menu.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 505,
+      "path": "crates/victory-loader/src/graphics_menu.rs",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -480,7 +560,7 @@
     "assets": 14,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 34,
+    "keywords": 44,
     "license": 0,
     "vendor": 3
   },

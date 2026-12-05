@@ -1,6 +1,6 @@
 # ByBogdy/victory-bogdy
 
-Analyzed commit: `e72d5da` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `9c9cf19` (2026-12-05) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -108,11 +108,11 @@ Analyzed commit: `e72d5da` (2026-12-04) · Branch: `main` · Detected license: G
 - `README.es.md`:5 — Matched keyword "GTA 6"
 - `README.es.md`:7 — Matched keyword "Rockstar"
 - `README.es.md`:7 — Matched keyword "Take-Two"
-- `README.es.md`:104 — Matched keyword "GTA 6"
+- `README.es.md`:110 — Matched keyword "GTA 6"
 - `README.md`:5 — Matched keyword "GTA 6"
 - `README.md`:7 — Matched keyword "Rockstar"
 - `README.md`:7 — Matched keyword "Take-Two"
-- `README.md`:105 — Matched keyword "GTA 6"
+- `README.md`:107 — Matched keyword "GTA 6"
 - `docs/DISCORD_RICH_PRESENCE.md`:5 — Matched keyword "GTA 6"
 - `docs/LEGAL_AND_ASSETS.md`:17 — Matched keyword "Rockstar"
 - `docs/LEGAL_AND_ASSETS.md`:17 — Matched keyword "Take-Two"

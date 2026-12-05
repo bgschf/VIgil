@@ -1,6 +1,6 @@
 # 0Arbor0/Arbor-mix
 
-Analyzed commit: `350fbe0` (2026-12-02) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `a256034` (2026-12-05) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -82,10 +82,10 @@ Analyzed commit: `350fbe0` (2026-12-02) · Branch: `main` · Detected license: G
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
 - `Play-VIctory.cmd`:9 — Matched keyword "your own dump"
-- `README.md`:164 — Matched keyword "your own dump"
-- `README.md`:226 — Matched keyword "your own dump"
-- `README.md`:318 — Matched keyword "legally obtained copy"
-- `README.md`:494 — Matched keyword "your own dump"
+- `README.md`:178 — Matched keyword "your own dump"
+- `README.md`:240 — Matched keyword "your own dump"
+- `README.md`:332 — Matched keyword "legally obtained copy"
+- `README.md`:508 — Matched keyword "your own dump"
 - `apps/victory/src/play.rs`:958 — Matched keyword "your own dump"
 - `docs/README-foxhound.md`:8 — Matched keyword "legally obtained copy"
 - `docs/README-foxhound.md`:45 — Matched keyword "your own dump"

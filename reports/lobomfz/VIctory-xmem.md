@@ -1,6 +1,6 @@
 # lobomfz/VIctory-xmem
 
-Analyzed commit: `b581f7e` (2026-12-04) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `8c4e663` (2026-12-05) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -13,8 +13,8 @@ Analyzed commit: `b581f7e` (2026-12-04) · Branch: `main` · Detected license: G
 | DMCA notice history | Nothing found |
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
-| Embedded third-party code | 3 findings |
-| Keyword matches | 22 findings |
+| Embedded third-party code | 4 findings |
+| Keyword matches | 23 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -33,7 +33,7 @@ Analyzed commit: `b581f7e` (2026-12-04) · Branch: `main` · Detected license: G
 
 ### Embedded third-party code
 
-#### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 3 findings
+#### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 4 findings
 
 > **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
@@ -41,13 +41,14 @@ Analyzed commit: `b581f7e` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#vendor-copyright)
 
+- `THIRD-PARTY.md`:11 — Copyright notice naming a holder other than the repository owner
 - `crates/victory-formats/src/texture.rs`:21 — Copyright notice naming a holder other than the repository owner
 - `crates/victory-formats/src/texture/patterns.rs`:7 — Copyright notice naming a holder other than the repository owner
 - `crates/victory-shader/src/gfx10/opcodes.rs`:4 — Copyright notice naming a holder other than the repository owner
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 11 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 12 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -56,11 +57,12 @@ Analyzed commit: `b581f7e` (2026-12-04) · Branch: `main` · Detected license: G
 [About this rule](../../docs/methodology.md#kw-global)
 
 - `.gitignore`:2 — Matched keyword "proprietary"
+- `CONTRIBUTING.md`:92 — Matched keyword "proprietary"
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
-- `README.md`:235 — Matched keyword "proprietary"
-- `README.md`:240 — Matched keyword "proprietary"
+- `README.md`:299 — Matched keyword "proprietary"
+- `README.md`:304 — Matched keyword "proprietary"
 - `crates/victory-gpu/src/port_descriptors.rs`:150 — Matched keyword "leaked"
 - `crates/victory-loader/src/keyboard_events.rs`:60 — Matched keyword "leaked"
 - `crates/victory-loader/src/thunks.rs`:37 — Matched keyword "leaked"
@@ -85,9 +87,9 @@ Analyzed commit: `b581f7e` (2026-12-04) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTA6" in 2 of the last 100 commit messages (latest 383b18c)
-- `apps/victory/src/run.rs`:281 — Matched keyword "Grand Theft Auto"
-- `apps/victory/src/run.rs`:612 — Matched keyword "Grand Theft Auto"
+- `THIRD-PARTY.md`:34 — Matched keyword "GTA VI"
+- `apps/victory/src/run.rs`:286 — Matched keyword "Grand Theft Auto"
+- `apps/victory/src/run.rs`:625 — Matched keyword "Grand Theft Auto"
 - `config/native-keys.default.txt`:1 — Matched keyword "GTA VI"
 - `crates/victory-gpu/src/compose.rs`:3 — Matched keyword "Grand Theft Auto"
 - `crates/victory-hle/src/modules/files.rs`:88 — Matched keyword "GTA6"
