@@ -1,6 +1,6 @@
 {
   "errors": {},
-  "last_run": "2026-12-05T22:55:42Z",
+  "last_run": "2026-12-06T23:05:50Z",
   "notifications": {},
   "results": {
     "0Arbor0/Arbor-mix": "analyzed",
@@ -52,7 +52,7 @@
     "eikkapine/victory-amd": "unavailable",
     "ethan00013/keylime": "analyzed",
     "fishingpvalues/gta6-pc-port-hub": "analyzed",
-    "fxceless/blackbebec": "analyzed",
+    "fxceless/blackbebec": "unavailable",
     "fxceless/victory-fork": "unavailable",
     "holdmysocks/SixNG": "analyzed",
     "jadeowaowa/scarlett-layer": "analyzed",

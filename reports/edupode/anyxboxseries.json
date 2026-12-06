@@ -1,24 +1,24 @@
 {
   "analyzed_commit": {
-    "date": "2026-11-25T04:08:39Z",
-    "sha": "9ca2d05329fe878db6abea6060889f9a95566719"
+    "date": "2026-12-06T18:11:59Z",
+    "sha": "14d02bf290b134843f36548aa75946ec951a6758"
   },
   "branch": "main",
   "findings": [
     {
       "category": "license",
-      "description": "A license file exists, but GitHub could not match it to a known license.",
+      "description": "Detected license: GNU General Public License v3.0 (GPL-3.0)",
       "file_sha256": null,
       "line": null,
       "path": "LICENSE",
-      "rule_id": "LIC-UNRECOGNIZED"
+      "rule_id": "LIC-INFO"
     },
     {
       "category": "assets",
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "76a87575233aafd5fccf265ab3098dfbe837090bf8e3708aaf83bae8b73b9f98",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Asteroid/Asteroid_Touch.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Asteroid/Asteroid_Touch.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -26,7 +26,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "31fa2508049f74bbb45399d001c98851bba5371e72fe6716a68a241e9ec8a31a",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Explosion/Explosion_Large.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Explosion/Explosion_Large.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -34,7 +34,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "f51fb34c7df5a922602f926f9592b786b8e8647940306a1c4413261cbdfc9cce",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Explosion/Explosion_Medium.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Explosion/Explosion_Medium.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -42,7 +42,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "8a5b1a2ef742779c5e50db9466399ae7e6aa841cdb72b44bf034fb8c98fb7df9",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Explosion/Explosion_Shockwave.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Explosion/Explosion_Shockwave.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -50,7 +50,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "31f28a3ec927ce5ef6c8b63e66fa7eabf4e7b649cc7786df061d76f46c57d75b",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Laser/Laser_Fire0.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Laser/Laser_Fire0.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -58,7 +58,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "b3b9fb8fe10a2dd9d10a7b3c2dd7b7d26cacfc63f22208feef77a6d431e9d0d9",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Laser/Laser_Fire1.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Laser/Laser_Fire1.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -66,7 +66,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "e7761438e0fa65a9c5f5cceec18fc23769e12024af231c92dbfaf00b6bfd687f",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Laser/Laser_Fire2.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Laser/Laser_Fire2.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -74,7 +74,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "51e9b1147735d880898194d1fd2718f29c14e15754f456556c8f829bfc531e62",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Menu/Menu_Scroll.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Menu/Menu_Scroll.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -82,7 +82,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "6b7135476c28ddba141876cb84aea4ee7d9d253a1e541919544093ff559f1fe0",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Menu/Menu_Select.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Menu/Menu_Select.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -90,7 +90,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "a6dacae170102c0e6f1d76c340ea0ab9e723a3e32aaef2ad176a9766f8d66f9e",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Music/OneStepBeyond.mp3",
+      "path": "Old/NetRumble-Windows/assets/audio/Music/OneStepBeyond.mp3",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -98,7 +98,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "a9580eb9535f856e610981048bd82c3d805ed43dbe1d34bc136b640d381d1888",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Player/Player_Spawn.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Player/Player_Spawn.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -106,7 +106,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "6827ac424f974ab55255e45db78022a0f5063beab527afbdc14d639571fa674f",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/PowerUp/PowerUp_Spawn.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/PowerUp/PowerUp_Spawn.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -114,7 +114,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "9fbd2751e35eef2d137f608620c0da1e65bfe62a1f9870a21f8398b4770a2583",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/PowerUp/PowerUp_Touch.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/PowerUp/PowerUp_Touch.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -122,7 +122,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "7ced745234507bf2560b70707b0a8bb33d6222546459a7ccad5fbde69b5cb62f",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Rocket/Rocket.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Rocket/Rocket.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -130,7 +130,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "26187d17bb0b21b994169256a805259c6c7b4d96d93f62b1348de81e285eb240",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Rocket/Rocket_Fire0.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Rocket/Rocket_Fire0.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -138,7 +138,7 @@
       "description": "Audio or video file (matched by extension)",
       "file_sha256": "7b761a8c48170a7068b12a14d164eeae29c6c6ba1d47a245def0b3df662359b4",
       "line": null,
-      "path": "NetRumble-Windows/assets/audio/Rocket/Rocket_Fire1.wav",
+      "path": "Old/NetRumble-Windows/assets/audio/Rocket/Rocket_Fire1.wav",
       "rule_id": "ASSET-MEDIA"
     },
     {
@@ -146,7 +146,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "2c24939afc610588958da5f3703634f109fa4230efe34f43cf6d7906ff33256b",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid0.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid0.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -154,7 +154,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "c0ea3ca46492f75ed017bbcf17280731b05c9d009ad1574830069d6105f940d5",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid1.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid1.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -162,7 +162,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "73199e7c46ba151226895ef5a664aba75680e165e227d8fd623874cb296e788a",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid2.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Asteroids/Asteroid2.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -170,7 +170,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "2ba8f9fd5300d6434f165d772c0369cd426bc944a74e2e29fbaee79bf9892dd7",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_End.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_End.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -178,7 +178,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "d5b0b7e44c6a5a81a3ace1f6f1c1b24eb95cd883f27e3bcd3b4bd0046e77e9ae",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_Horizontal.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_Horizontal.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -186,7 +186,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "5d8fa100a1cfb5f34463cd64aadba7e8ca603b2bc1dcf2f786e4685861765164",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_Vertical.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Barriers/Barrier_Vertical.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -194,7 +194,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "16dfc23dbf37160e445f4290e3a5e25cdc5c484493eb38e6625694e264e6bd79",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Default.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Default.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -202,7 +202,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "89864c47490f8e4fec2bcd392867c738a7dae9a968ff9713d3c0d05b5da169a9",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Smoke.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Smoke.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -210,7 +210,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "fd1633be0197f5a21d2759aa48e67719f7d20fdc06704d139a37895c824ff57e",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Spark.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Particles/Particle_Spark.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -218,7 +218,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "daf90eaf30742b5079203d1e531226247bfcf94e6da82cf448208b36385a765b",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_DoubleLaser.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_DoubleLaser.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -226,7 +226,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "dbd241af33ae2addc72c3deca3d702fa0d3caa6af0463e6b691c670d43049ec7",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_Rocket.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_Rocket.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -234,7 +234,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "1c8588c0335b8650a6bbb4cccb44b2fdaa0dda1b03d7981c183384e465e28995",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_TripleLaser.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/PowerUps/PowerUp_TripleLaser.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -242,7 +242,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "6cc1bdfbe1b926c8ab37118196d1f42ccd16e4c662781ba2d99458b272d0a62c",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Laser.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Laser.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -250,7 +250,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "a5ad40ed3cb06f5a80e545767b176f844c61b127a76c4c62b3357d2439cdc92e",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Mine.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Mine.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -258,7 +258,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "5bcb7cfd6f63208d41fbe16527169d526cfbc55bf81499a7e5336fb7e85ed3d2",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Rocket.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Projectiles/Projectile_Rocket.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -266,7 +266,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "e90c1c3a46123704e48cafcc3a2e9a1508aefaa7c55b9024a1dd14ced6f440b1",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Base.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Base.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -274,7 +274,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "1fa324f2990dacc70ed7b9a713e835213baf6a25f28c27bc28a936d2f8e01b7f",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Overlay.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Overlay.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -282,7 +282,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "b26ae4a5cfabe9f0a001cb1d187bf041685062d39746a3b158190ff05d932199",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Silhouette.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship0/Ship0_Silhouette.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -290,7 +290,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "790319258e1191656e9565046a640d020fe34e2d76b643d4fd213da7fd6f4cab",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Base.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Base.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -298,7 +298,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "b4321246fb7a93efbb489233b6a5bfb2f9322327cdbcffc68c064ac3d0e2304c",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Overlay.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Overlay.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -306,7 +306,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "d4850403434260c5eddd90b089f3451e682443a2805a257eeb7b3e4eb78226d3",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Silhouette.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship1/Ship1_Silhouette.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -314,7 +314,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "17d1fc1a725047eaa171c7596a95d16875ef3cf5378ebbf2f1b61543f9179e81",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Base.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Base.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -322,7 +322,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "91338a01dfc7abbf72c8c202018d429578bf1a5063f1bef6ac563762a748c071",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Overlay.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Overlay.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -330,7 +330,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "27614251f9d224eeeff2774247f2aec399944f0e45162a5ba7f29b22e9756c59",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Silhouette.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship2/Ship2_Silhouette.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -338,7 +338,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "264c12a4132ddb5b29523ad20b2007b5bd4accea4652eb6b9341c7a3908c69a9",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Base.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Base.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -346,7 +346,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "5d390a62c782c3119fc615cfe78ed2c5ae29e430c5b5682625437133da606569",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Overlay.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Overlay.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -354,7 +354,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "23369c1af10716b2a2ecaf992cddae8cf1091885942feacf8c4b2062fba4e21b",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Silhouette.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/Ship3/Ship3_Silhouette.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -362,7 +362,7 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "ed9df472db197b5b47deb5f36603050851fd0e74711d9ebee8b66608f71abf23",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/ShipShield/ShipShield_Base.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/ShipShield/ShipShield_Base.png",
       "rule_id": "ASSET-SCREENSHOT"
     },
     {
@@ -370,15 +370,39 @@
       "description": "Screenshot or gameplay image (matched by path)",
       "file_sha256": "c163f5efd1f6f68a18d5b04b3e7932b941769aa0f0eff6efa53880470698605b",
       "line": null,
-      "path": "NetRumble-Windows/assets/textures/Gameplay/Ships/ShipShield/ShipShield_Move.png",
+      "path": "Old/NetRumble-Windows/assets/textures/Gameplay/Ships/ShipShield/ShipShield_Move.png",
       "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "assets",
+      "description": "Screenshot or gameplay image (matched by path)",
+      "file_sha256": "b75254db264401d6f523325864ee4284d4bb25e94f3a65705b5851ce4bd8b422",
+      "line": null,
+      "path": "engine/launcher/screenshot.png",
+      "rule_id": "ASSET-SCREENSHOT"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
+      "file_sha256": null,
+      "line": 186,
+      "path": "trainer/launcher/SaveProgress.cs",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
+      "file_sha256": null,
+      "line": 530,
+      "path": "trainer/launcher/SaveProgressData.cs",
+      "rule_id": "CIRC-KEYWORD"
     },
     {
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
       "line": 19,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-formats/src/texture.rs",
+      "path": "Old/victory/victory-fxceless-visual-comparison/crates/victory-formats/src/texture.rs",
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
@@ -386,15 +410,39 @@
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
       "line": 4,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-shader/src/gfx10/opcodes.rs",
+      "path": "Old/victory/victory-fxceless-visual-comparison/crates/victory-shader/src/gfx10/opcodes.rs",
       "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 19,
+      "path": "engine/crates/victory-formats/src/texture.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 4,
+      "path": "engine/crates/victory-shader/src/gfx10/opcodes.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "422bb8486cf2924ca0d82be872afabb4a71bc9058120dac554e6bb9ed25f58bb",
+      "line": null,
+      "path": "Old/LICENSE",
+      "rule_id": "VENDOR-LICENSE"
     },
     {
       "category": "vendor",
       "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
       "file_sha256": "7df20dcdf9197e9945c14858d41c60f11b52b93e5b69e2b63416b874d598d322",
       "line": null,
-      "path": "NetRumble-Windows/LICENSE",
+      "path": "Old/NetRumble-Windows/LICENSE",
       "rule_id": "VENDOR-LICENSE"
     },
     {
@@ -402,7 +450,7 @@
       "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
       "file_sha256": "942fc9122b69ef3a5af855b82839209a80db97684e00022ffa1a5d3b85ba3e3a",
       "line": null,
-      "path": "native/third_party/xbox2windows/LICENSE",
+      "path": "Old/native/third_party/xbox2windows/LICENSE",
       "rule_id": "VENDOR-LICENSE"
     },
     {
@@ -410,71 +458,31 @@
       "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
       "file_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
       "line": null,
-      "path": "victory/victory-fxceless-visual-comparison/LICENSE",
+      "path": "Old/victory/victory-fxceless-visual-comparison/LICENSE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "line": null,
+      "path": "engine/LICENSE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "a38b5daa6e50a37558695bae45316833be9200b1363e09296b4fc66ac94854a2",
+      "line": null,
+      "path": "trainer/LICENSE",
       "rule_id": "VENDOR-LICENSE"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 256,
-      "path": "NetRumble-Windows/docs/gameplay-reference.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 3812,
-      "path": "NetRumble-Windows/scripts/autoload/net_manager.gd",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 7681,
-      "path": "NetRumble-Windows/tools/tests/pregame_flow_tests.gd",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 7684,
-      "path": "NetRumble-Windows/tools/tests/pregame_flow_tests.gd",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 7686,
-      "path": "NetRumble-Windows/tools/tests/pregame_flow_tests.gd",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 1041,
-      "path": "NetRumble-Windows/tools/tests/save_tests.gd",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 2,
-      "path": "victory/victory-fxceless-visual-comparison/.gitignore",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
       "line": 65,
-      "path": "victory/victory-fxceless-visual-comparison/LICENSE",
+      "path": "LICENSE",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -482,7 +490,7 @@
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
       "line": 670,
-      "path": "victory/victory-fxceless-visual-comparison/LICENSE",
+      "path": "LICENSE",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -490,7 +498,87 @@
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
       "line": 671,
-      "path": "victory/victory-fxceless-visual-comparison/LICENSE",
+      "path": "LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 256,
+      "path": "Old/NetRumble-Windows/docs/gameplay-reference.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 3812,
+      "path": "Old/NetRumble-Windows/scripts/autoload/net_manager.gd",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7681,
+      "path": "Old/NetRumble-Windows/tools/tests/pregame_flow_tests.gd",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7684,
+      "path": "Old/NetRumble-Windows/tools/tests/pregame_flow_tests.gd",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7686,
+      "path": "Old/NetRumble-Windows/tools/tests/pregame_flow_tests.gd",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1041,
+      "path": "Old/NetRumble-Windows/tools/tests/save_tests.gd",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 2,
+      "path": "Old/victory/victory-fxceless-visual-comparison/.gitignore",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 65,
+      "path": "Old/victory/victory-fxceless-visual-comparison/LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 670,
+      "path": "Old/victory/victory-fxceless-visual-comparison/LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 671,
+      "path": "Old/victory/victory-fxceless-visual-comparison/LICENSE",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -498,7 +586,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 37,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-loader/src/thunks.rs",
+      "path": "Old/victory/victory-fxceless-visual-comparison/crates/victory-loader/src/thunks.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -506,7 +594,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 133,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-loader/src/thunks.rs",
+      "path": "Old/victory/victory-fxceless-visual-comparison/crates/victory-loader/src/thunks.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -514,7 +602,7 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 141,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-loader/src/tls.rs",
+      "path": "Old/victory/victory-fxceless-visual-comparison/crates/victory-loader/src/tls.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -522,7 +610,119 @@
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
       "line": 5,
-      "path": "victory/victory-fxceless-visual-comparison/docs/asset-policy.md",
+      "path": "Old/victory/victory-fxceless-visual-comparison/docs/asset-policy.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 2,
+      "path": "engine/.gitignore",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 65,
+      "path": "engine/LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 670,
+      "path": "engine/LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 671,
+      "path": "engine/LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 37,
+      "path": "engine/crates/victory-loader/src/thunks.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 134,
+      "path": "engine/crates/victory-loader/src/thunks.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 141,
+      "path": "engine/crates/victory-loader/src/tls.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "engine/docs/asset-policy.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 24,
+      "path": "engine/linux/README.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "engine/scripts/new-release-key.ps1",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 18,
+      "path": "engine/server/hardware-worker/README.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 85,
+      "path": "trainer/LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 690,
+      "path": "trainer/LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 691,
+      "path": "trainer/LICENSE",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -530,15 +730,175 @@
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
       "line": 7,
-      "path": "victory/victory-fxceless-visual-comparison/victory.example.toml",
+      "path": "Old/victory/victory-fxceless-visual-comparison/victory.example.toml",
       "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 20,
+      "path": "engine/LEGAL.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 9,
+      "path": "engine/Play-VIctory.cmd",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 61,
+      "path": "engine/README.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 399,
+      "path": "engine/README.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 536,
+      "path": "engine/README.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 799,
+      "path": "engine/apps/victory/src/play.rs",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 21,
+      "path": "engine/docs/CODE-SIGNING-POLICY.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 8,
+      "path": "engine/docs/GUIDE-30FPS.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 30,
+      "path": "engine/docs/GUIDE-30FPS.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 8,
+      "path": "engine/docs/README-foxhound.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 45,
+      "path": "engine/docs/README-foxhound.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 8,
+      "path": "engine/linux/README.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 57,
+      "path": "engine/linux/julia-launcher.py",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 401,
+      "path": "engine/linux/play.sh",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "engine/victory.example.toml",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 24,
+      "path": "trainer/LEGAL.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 140,
+      "path": "trainer/README.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"legally obtained copy\"",
+      "file_sha256": null,
+      "line": 137,
+      "path": "trainer/docs/index.html",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\" in 1 of the last 50 commit messages (latest 5e2eb5a)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\" in repository description",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"GTA 6\"",
       "file_sha256": null,
       "line": 239,
-      "path": ".planning/2026-11-22-leonida-contribution-and-audit/progress.md",
+      "path": "Old/.planning/2026-11-22-leonida-contribution-and-audit/progress.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -546,7 +906,7 @@
       "description": "Matched keyword \"GTA 6\"",
       "file_sha256": null,
       "line": 261,
-      "path": ".planning/2026-11-22-leonida-contribution-and-audit/progress.md",
+      "path": "Old/.planning/2026-11-22-leonida-contribution-and-audit/progress.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -554,15 +914,23 @@
       "description": "Matched keyword \"GTA 6\"",
       "file_sha256": null,
       "line": 267,
-      "path": ".planning/2026-11-22-leonida-contribution-and-audit/progress.md",
+      "path": "Old/.planning/2026-11-22-leonida-contribution-and-audit/progress.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 19,
-      "path": "CHANGELOG.md",
+      "line": 11,
+      "path": "Old/CHANGELOG.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 30,
+      "path": "Old/CHANGELOG.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -570,199 +938,7 @@
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 23,
-      "path": "INICIAR-AGORA.cmd",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 8,
-      "path": "README.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 24,
-      "path": "README.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 26,
-      "path": "README.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 1,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 4,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 31,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 41,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 56,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 60,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA 6\"",
-      "file_sha256": null,
-      "line": 76,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 78,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 91,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 94,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 98,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 103,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 115,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 124,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 125,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 133,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 138,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 140,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 142,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 143,
-      "path": "SCARLETT_TEST_GOAL.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 145,
-      "path": "SCARLETT_TEST_GOAL.md",
+      "path": "Old/INICIAR-AGORA.cmd",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -770,23 +946,135 @@
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 5,
-      "path": "docs/COMPATIBILITY.md",
+      "path": "Old/README.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 7,
-      "path": "docs/COMPATIBILITY.md",
+      "line": 73,
+      "path": "Old/README.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 82,
-      "path": "docs/COMPATIBILITY.md",
+      "line": 116,
+      "path": "Old/README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 1,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 31,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 41,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 56,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 60,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 76,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 78,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 91,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 94,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 98,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 103,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 115,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 124,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -794,7 +1082,111 @@
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 125,
-      "path": "docs/status.html",
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 133,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 138,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 140,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 142,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 143,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 145,
+      "path": "Old/SCARLETT_TEST_GOAL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "Old/docs/COMPATIBILITY.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "Old/docs/COMPATIBILITY.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 82,
+      "path": "Old/docs/COMPATIBILITY.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "Old/docs/LAYER.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 19,
+      "path": "Old/docs/LAYER.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 21,
+      "path": "Old/docs/LAYER.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 125,
+      "path": "Old/docs/status.html",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -802,7 +1194,7 @@
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 128,
-      "path": "docs/status.html",
+      "path": "Old/docs/status.html",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -810,7 +1202,7 @@
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 170,
-      "path": "docs/status.html",
+      "path": "Old/docs/status.html",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -818,7 +1210,7 @@
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 213,
-      "path": "docs/status.html",
+      "path": "Old/docs/status.html",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -826,7 +1218,7 @@
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 231,
-      "path": "docs/status.html",
+      "path": "Old/docs/status.html",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -834,7 +1226,7 @@
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
       "line": 3,
-      "path": "victory/victory-fxceless-visual-comparison/README.md",
+      "path": "Old/victory/victory-fxceless-visual-comparison/README.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -842,7 +1234,7 @@
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
       "line": 189,
-      "path": "victory/victory-fxceless-visual-comparison/apps/victory/src/run.rs",
+      "path": "Old/victory/victory-fxceless-visual-comparison/apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -850,7 +1242,7 @@
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
       "line": 16,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-core/src/config.rs",
+      "path": "Old/victory/victory-fxceless-visual-comparison/crates/victory-core/src/config.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -858,7 +1250,7 @@
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
       "line": 3,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-game/Cargo.toml",
+      "path": "Old/victory/victory-fxceless-visual-comparison/crates/victory-game/Cargo.toml",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -866,7 +1258,7 @@
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
       "line": 1,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-game/src/lib.rs",
+      "path": "Old/victory/victory-fxceless-visual-comparison/crates/victory-game/src/lib.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -874,7 +1266,7 @@
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
       "line": 8,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-game/src/lib.rs",
+      "path": "Old/victory/victory-fxceless-visual-comparison/crates/victory-game/src/lib.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -882,59 +1274,11 @@
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
       "line": 20,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-gpu/src/console.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
-      "file_sha256": null,
-      "line": 37,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-gpu/src/descriptor.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
-      "file_sha256": null,
-      "line": 76,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-gpu/src/descriptor.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
-      "file_sha256": null,
-      "line": 760,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-gpu/src/descriptor.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
-      "file_sha256": null,
-      "line": 32,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-gpu/src/device.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
-      "file_sha256": null,
-      "line": 96,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-gpu/src/device.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
-      "file_sha256": null,
-      "line": 162,
-      "path": "victory/victory-fxceless-visual-comparison/crates/victory-gpu/src/device.rs",
+      "path": "Old/victory/victory-fxceless-visual-comparison/crates/victory-gpu/src/console.rs",
       "rule_id": "KW-PORTWATCH"
     }
   ],
-  "license": "Other (NOASSERTION)",
+  "license": "GNU General Public License v3.0 (GPL-3.0)",
   "not_evaluated": [
     "Copied snippets",
     "Dependency licenses",
@@ -955,6 +1299,12 @@
       "remediation": "If the image shows a third-party game, keeping it in the repository is commonly weighed against linking to or describing the result instead.",
       "title": "Screenshot or gameplay image"
     },
+    "CIRC-KEYWORD": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.",
+      "remediation": "If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.",
+      "title": "Circumvention-related term or key format"
+    },
     "KW-GLOBAL": {
       "informational": false,
       "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
@@ -973,11 +1323,11 @@
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (game and publisher names)"
     },
-    "LIC-UNRECOGNIZED": {
-      "informational": false,
-      "legal_basis": "17 U.S.C. §106 — beyond limitations such as fair use (§107), the permissions others have depend largely on the license terms, so unclear terms leave users unsure of what is allowed.",
-      "remediation": "If the custom wording is not intentional, consider adopting a recognized license text unchanged.",
-      "title": "License file not recognized"
+    "LIC-INFO": {
+      "informational": true,
+      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
+      "remediation": null,
+      "title": "Detected project license"
     },
     "VENDOR-COPYRIGHT": {
       "informational": false,
@@ -995,16 +1345,16 @@
   "schema_version": 2,
   "status": "analyzed",
   "summary": {
-    "assets": 45,
-    "circumvention": 0,
+    "assets": 46,
+    "circumvention": 2,
     "dmca": 0,
-    "keywords": 144,
-    "license": 1,
-    "vendor": 5
+    "keywords": 217,
+    "license": 0,
+    "vendor": 10
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 79
+    "KW-PORTWATCH": 117
   },
   "unavailable_since": null
 }

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-05T14:56:07-06:00",
-    "sha": "ca49e25940b51315b5cb112380c91141294eeef3"
+    "date": "2026-12-06T15:27:30-06:00",
+    "sha": "ba7996164180c35244f7f1e8b969b651e9b1b88a"
   },
   "branch": "main",
   "findings": [
@@ -126,6 +126,30 @@
       "rule_id": "ASSET-BINARY"
     },
     {
+      "category": "assets",
+      "description": "Audio or video file (matched by extension)",
+      "file_sha256": "f18237b683e004582aaee57e7eeac120d830189fc5032566db1a8ded76818b27",
+      "line": null,
+      "path": "crates/victory-gpu/assets/achieve-ps5.wav",
+      "rule_id": "ASSET-MEDIA"
+    },
+    {
+      "category": "assets",
+      "description": "Audio or video file (matched by extension)",
+      "file_sha256": "0b8c999b5979c85bc9b4f1eefe0ecb1500e87ae0af519c34687a1dade9cdf540",
+      "line": null,
+      "path": "crates/victory-gpu/assets/achieve-steam.wav",
+      "rule_id": "ASSET-MEDIA"
+    },
+    {
+      "category": "assets",
+      "description": "Audio or video file (matched by extension)",
+      "file_sha256": "19275ef79fe501ba7623866c1fc7d4719a8c24309761e6c15df3bace524e176f",
+      "line": null,
+      "path": "crates/victory-gpu/assets/achieve-xbox.wav",
+      "rule_id": "ASSET-MEDIA"
+    },
+    {
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
@@ -193,7 +217,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 418,
+      "line": 608,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -201,7 +225,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 423,
+      "line": 613,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -217,7 +241,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 5132,
+      "line": 7815,
       "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -361,7 +385,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 904,
+      "line": 999,
       "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -369,7 +393,31 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 1651,
+      "line": 1916,
+      "path": "crates/victory-gpu/src/overlay/ui.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 3653,
+      "path": "crates/victory-gpu/src/overlay/ui.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 3686,
+      "path": "crates/victory-gpu/src/overlay/ui.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 3695,
       "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -377,7 +425,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 2752,
+      "line": 2756,
       "path": "crates/victory-gpu/src/watch.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -385,7 +433,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 13,
+      "line": 19,
       "path": "crates/victory-hle/src/modules/apu.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -401,7 +449,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 628,
+      "line": 1136,
       "path": "crates/victory-hle/src/modules/lifecycle.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -433,7 +481,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 1676,
+      "line": 1689,
       "path": "crates/victory-hle/src/modules/xmem.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -441,7 +489,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 1690,
+      "line": 1703,
       "path": "crates/victory-hle/src/modules/xmem.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -459,6 +507,14 @@
       "file_sha256": null,
       "line": 30,
       "path": "crates/victory-hle/src/profiles.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 34,
+      "path": "crates/victory-loader/src/detail.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -517,6 +573,12 @@
       "remediation": "If the binary is third-party or built from someone else's code, distribute it only as its license allows (or fetch it at build time) and document its source.",
       "title": "Executable or compiled binary"
     },
+    "ASSET-MEDIA": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.",
+      "remediation": "If the file is not original or openly licensed, remove it from the repository and from its git history; otherwise document its source and license next to it.",
+      "title": "Audio or video file"
+    },
     "KW-GLOBAL": {
       "informational": false,
       "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
@@ -557,10 +619,10 @@
   "schema_version": 2,
   "status": "analyzed",
   "summary": {
-    "assets": 14,
+    "assets": 17,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 44,
+    "keywords": 48,
     "license": 0,
     "vendor": 3
   },

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-03T13:40:28Z",
-    "sha": "a1022a60c35b8c4976510f835909803e025e5f9c"
+    "date": "2026-12-05T21:22:50Z",
+    "sha": "3572bc144af1950d00a7c2ea67489a074e92ecfd"
   },
   "branch": "main",
   "findings": [
@@ -36,6 +36,94 @@
       "line": 4,
       "path": "crates/victory-shader/src/gfx10/opcodes.rs",
       "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 14,
+      "path": "docs/bcpack-third-party.md",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 19,
+      "path": "larp/crates/larp-formats/src/texture.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 2,
+      "path": "larp/crates/larp-gpu/d3d12ma/D3D12MemAlloc.cpp",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 2,
+      "path": "larp/crates/larp-gpu/d3d12ma/D3D12MemAlloc.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 3,
+      "path": "larp/crates/larp-gpu/src/nis/NIS_Main.hlsl",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 3,
+      "path": "larp/crates/larp-gpu/src/nis/NIS_Scaler.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 4,
+      "path": "larp/crates/larp-shader/src/gfx10/opcodes.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "line": null,
+      "path": "larp/LICENSE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "5478a2f36b736e13dd3250b9c71a4ab521bc327fb9d112a92c647bf3e69ddb68",
+      "line": null,
+      "path": "larp/crates/larp-gpu/d3d12ma/LICENSE.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "7af18e6093af41d516228ffd65e782859bf2918931d8c3670c7ba8b74afa8288",
+      "line": null,
+      "path": "larp/crates/larp-gpu/d3d12ma/NOTICES.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "62207f1c0fae72800ea7d28ee108e7dbeb852dde20b00c70fc7b0d235e19e46d",
+      "line": null,
+      "path": "larp/crates/larp-gpu/src/nis/LICENSE.txt",
+      "rule_id": "VENDOR-LICENSE"
     },
     {
       "category": "keywords",
@@ -119,6 +207,62 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 65,
+      "path": "larp/LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 670,
+      "path": "larp/LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 671,
+      "path": "larp/LICENSE",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 37,
+      "path": "larp/crates/larp-loader/src/thunks.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 126,
+      "path": "larp/crates/larp-loader/src/thunks.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 154,
+      "path": "larp/crates/larp-loader/src/tls.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 162,
+      "path": "larp/crates/larp-loader/src/tls.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
       "line": 6,
@@ -129,7 +273,7 @@
       "category": "keywords",
       "description": "Matched keyword \"bring your own dump\"",
       "file_sha256": null,
-      "line": 10,
+      "line": 14,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -137,7 +281,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 10,
+      "line": 14,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -220,6 +364,12 @@
       "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
       "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
       "title": "Copyright notice naming another holder"
+    },
+    "VENDOR-LICENSE": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
+      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
+      "title": "License file in a subdirectory"
     }
   },
   "schema_version": 2,
@@ -228,9 +378,9 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 18,
+    "keywords": 25,
     "license": 0,
-    "vendor": 3
+    "vendor": 14
   },
   "suppressed": [],
   "truncated": {},

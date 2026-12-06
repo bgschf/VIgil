@@ -1,6 +1,6 @@
 # Skrills68/Valhalla-xmem
 
-Analyzed commit: `a1022a6` (2026-12-03) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `3572bc1` (2026-12-05) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -13,8 +13,8 @@ Analyzed commit: `a1022a6` (2026-12-03) · Branch: `main` · Detected license: G
 | DMCA notice history | Nothing found |
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
-| Embedded third-party code | 3 findings |
-| Keyword matches | 18 findings |
+| Embedded third-party code | 14 findings |
+| Keyword matches | 25 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -33,7 +33,7 @@ Analyzed commit: `a1022a6` (2026-12-03) · Branch: `main` · Detected license: G
 
 ### Embedded third-party code
 
-#### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 3 findings
+#### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 10 findings
 
 > **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
@@ -44,10 +44,30 @@ Analyzed commit: `a1022a6` (2026-12-03) · Branch: `main` · Detected license: G
 - `crates/victory-formats/src/texture.rs`:21 — Copyright notice naming a holder other than the repository owner
 - `crates/victory-formats/src/texture/patterns.rs`:7 — Copyright notice naming a holder other than the repository owner
 - `crates/victory-shader/src/gfx10/opcodes.rs`:4 — Copyright notice naming a holder other than the repository owner
+- `docs/bcpack-third-party.md`:14 — Copyright notice naming a holder other than the repository owner
+- `larp/crates/larp-formats/src/texture.rs`:19 — Copyright notice naming a holder other than the repository owner
+- `larp/crates/larp-gpu/d3d12ma/D3D12MemAlloc.cpp`:2 — Copyright notice naming a holder other than the repository owner
+- `larp/crates/larp-gpu/d3d12ma/D3D12MemAlloc.h`:2 — Copyright notice naming a holder other than the repository owner
+- `larp/crates/larp-gpu/src/nis/NIS_Main.hlsl`:3 — Copyright notice naming a holder other than the repository owner
+- `larp/crates/larp-gpu/src/nis/NIS_Scaler.h`:3 — Copyright notice naming a holder other than the repository owner
+- `larp/crates/larp-shader/src/gfx10/opcodes.rs`:4 — Copyright notice naming a holder other than the repository owner
+
+#### License file in a subdirectory (`VENDOR-LICENSE`) — 4 findings
+
+> **Legal context:** 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
+
+> **Common remediation:** If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.
+
+[About this rule](../../docs/methodology.md#vendor-license)
+
+- `larp/LICENSE` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
+- `larp/crates/larp-gpu/d3d12ma/LICENSE.txt` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
+- `larp/crates/larp-gpu/d3d12ma/NOTICES.txt` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
+- `larp/crates/larp-gpu/src/nis/LICENSE.txt` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 10 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 17 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -65,6 +85,13 @@ Analyzed commit: `a1022a6` (2026-12-03) · Branch: `main` · Detected license: G
 - `crates/victory-loader/src/thunks.rs`:134 — Matched keyword "leaked"
 - `crates/victory-loader/src/tls.rs`:141 — Matched keyword "leaked"
 - `docs/asset-policy.md`:5 — Matched keyword "proprietary"
+- `larp/LICENSE`:65 — Matched keyword "proprietary"
+- `larp/LICENSE`:670 — Matched keyword "proprietary"
+- `larp/LICENSE`:671 — Matched keyword "proprietary"
+- `larp/crates/larp-loader/src/thunks.rs`:37 — Matched keyword "leaked"
+- `larp/crates/larp-loader/src/thunks.rs`:126 — Matched keyword "leaked"
+- `larp/crates/larp-loader/src/tls.rs`:154 — Matched keyword "leaked"
+- `larp/crates/larp-loader/src/tls.rs`:162 — Matched keyword "leaked"
 
 #### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 7 findings
 
@@ -75,8 +102,8 @@ Analyzed commit: `a1022a6` (2026-12-03) · Branch: `main` · Detected license: G
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
 - `INSTALL.md`:6 — Matched keyword "your own dump"
-- `README.md`:10 — Matched keyword "bring your own dump"
-- `README.md`:10 — Matched keyword "your own dump"
+- `README.md`:14 — Matched keyword "bring your own dump"
+- `README.md`:14 — Matched keyword "your own dump"
 - `docs/README-xmem.md`:7 — Matched keyword "bring your own dump"
 - `docs/README-xmem.md`:7 — Matched keyword "your own dump"
 - `valhalla/play.sh`:18 — Matched keyword "your own dump"
