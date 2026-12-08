@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-05T21:42:19+01:00",
-    "sha": "517764250a021448655fa34b825d2f69a86e0268"
+    "date": "2026-12-08T04:34:54+01:00",
+    "sha": "660ea84c8ea6bc7beeb0fa833b44818e11621afa"
   },
   "branch": "main",
   "findings": [
@@ -14,19 +14,51 @@
       "rule_id": "LIC-INFO"
     },
     {
+      "category": "assets",
+      "description": "Audio or video file (matched by extension)",
+      "file_sha256": "0b2139c20b5e31894987d52193ff1eddf7a7bbcbcff2d637648bcc6e49a615e4",
+      "line": null,
+      "path": "linux/launcher/music/valhalla-nights.ogg",
+      "rule_id": "ASSET-MEDIA"
+    },
+    {
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
-      "line": 21,
-      "path": "crates/victory-formats/src/texture.rs",
+      "line": 19,
+      "path": "crates/larp-formats/src/texture.rs",
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
-      "line": 7,
-      "path": "crates/victory-formats/src/texture/patterns.rs",
+      "line": 2,
+      "path": "crates/larp-gpu/d3d12ma/D3D12MemAlloc.cpp",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 2,
+      "path": "crates/larp-gpu/d3d12ma/D3D12MemAlloc.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 3,
+      "path": "crates/larp-gpu/src/nis/NIS_Main.hlsl",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 3,
+      "path": "crates/larp-gpu/src/nis/NIS_Scaler.h",
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
@@ -34,15 +66,39 @@
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
       "line": 4,
-      "path": "crates/victory-shader/src/gfx10/opcodes.rs",
+      "path": "crates/larp-shader/src/gfx10/opcodes.rs",
       "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "5478a2f36b736e13dd3250b9c71a4ab521bc327fb9d112a92c647bf3e69ddb68",
+      "line": null,
+      "path": "crates/larp-gpu/d3d12ma/LICENSE.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "7af18e6093af41d516228ffd65e782859bf2918931d8c3670c7ba8b74afa8288",
+      "line": null,
+      "path": "crates/larp-gpu/d3d12ma/NOTICES.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "62207f1c0fae72800ea7d28ee108e7dbeb852dde20b00c70fc7b0d235e19e46d",
+      "line": null,
+      "path": "crates/larp-gpu/src/nis/LICENSE.txt",
+      "rule_id": "VENDOR-LICENSE"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 2,
-      "path": ".gitignore",
+      "line": 8,
+      "path": "AGENTS.md",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -73,16 +129,48 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 150,
-      "path": "crates/victory-gpu/src/port_descriptors.rs",
+      "line": 203,
+      "path": "apps/larp/src/host_name.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 60,
-      "path": "crates/victory-loader/src/keyboard_events.rs",
+      "line": 227,
+      "path": "apps/larp/src/host_name.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 240,
+      "path": "apps/larp/src/host_name.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 241,
+      "path": "apps/larp/src/host_name.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 705,
+      "path": "apps/larp/src/run.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1682,
+      "path": "crates/larp-gpu/src/queue.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -90,55 +178,71 @@
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
       "line": 37,
-      "path": "crates/victory-loader/src/thunks.rs",
+      "path": "crates/larp-loader/src/thunks.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 134,
-      "path": "crates/victory-loader/src/thunks.rs",
+      "line": 126,
+      "path": "crates/larp-loader/src/thunks.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 141,
-      "path": "crates/victory-loader/src/tls.rs",
+      "line": 164,
+      "path": "crates/larp-loader/src/tls.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 172,
+      "path": "crates/larp-loader/src/tls.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/setup-and-quickstart.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"confidential\"",
+      "file_sha256": null,
+      "line": 478,
+      "path": "tools/measure/tests/test_analyze.py",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"confidential\"",
+      "file_sha256": null,
+      "line": 486,
+      "path": "tools/measure/tests/test_analyze.py",
       "rule_id": "KW-GLOBAL"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"legally obtained copy\"",
       "file_sha256": null,
-      "line": 50,
+      "line": 25,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"bring your own dump\"",
+      "description": "Matched keyword \"bring your own copy\"",
       "file_sha256": null,
-      "line": 7,
-      "path": "docs/README-xmem.md",
-      "rule_id": "KW-OWNCOPY"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"your own dump\"",
-      "file_sha256": null,
-      "line": 7,
-      "path": "docs/README-xmem.md",
-      "rule_id": "KW-OWNCOPY"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"your own dump\"",
-      "file_sha256": null,
-      "line": 7,
-      "path": "victory.example.toml",
+      "line": 3,
+      "path": "docs/assets/glance-3.svg",
       "rule_id": "KW-OWNCOPY"
     }
   ],
@@ -151,6 +255,12 @@
   "reason": null,
   "repo": "Slaktarn700/SlaktarnVI",
   "rules": {
+    "ASSET-MEDIA": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.",
+      "remediation": "If the file is not original or openly licensed, remove it from the repository and from its git history; otherwise document its source and license next to it.",
+      "title": "Audio or video file"
+    },
     "KW-GLOBAL": {
       "informational": false,
       "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
@@ -174,17 +284,23 @@
       "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
       "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
       "title": "Copyright notice naming another holder"
+    },
+    "VENDOR-LICENSE": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
+      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
+      "title": "License file in a subdirectory"
     }
   },
   "schema_version": 2,
   "status": "analyzed",
   "summary": {
-    "assets": 0,
+    "assets": 1,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 13,
+    "keywords": 19,
     "license": 0,
-    "vendor": 3
+    "vendor": 9
   },
   "suppressed": [],
   "truncated": {},

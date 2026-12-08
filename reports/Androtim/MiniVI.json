@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-06T23:16:59+01:00",
-    "sha": "f1adf6d7813357baa1833c3ecabfd34345fd657e"
+    "date": "2026-12-07T21:52:30+01:00",
+    "sha": "056a1b34756ccc633e100f2d09c04a3b01eca5b5"
   },
   "branch": "main",
   "findings": [
@@ -119,17 +119,9 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 7,
-      "path": "README.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 60,
+      "line": 113,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -324,7 +316,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 24,
+    "keywords": 23,
     "license": 0,
     "vendor": 9
   },

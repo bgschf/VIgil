@@ -1,6 +1,6 @@
 # VGLALALA/ReVictory-RDNA3
 
-Analyzed commit: `7536e3a` (2026-12-06) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `24435d7` (2026-12-08) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `7536e3a` (2026-12-06) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 9 findings |
-| Keyword matches | 36 findings |
+| Keyword matches | 18 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -62,7 +62,7 @@ Analyzed commit: `7536e3a` (2026-12-06) · Branch: `main` · Detected license: G
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 13 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 16 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -70,21 +70,24 @@ Analyzed commit: `7536e3a` (2026-12-06) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-global)
 
+- `AGENTS.md`:8 — Matched keyword "proprietary"
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
-- `apps/larp/src/host_name.rs`:202 — Matched keyword "leaked"
-- `apps/larp/src/host_name.rs`:226 — Matched keyword "leaked"
-- `apps/larp/src/host_name.rs`:239 — Matched keyword "leaked"
+- `apps/larp/src/host_name.rs`:203 — Matched keyword "leaked"
+- `apps/larp/src/host_name.rs`:227 — Matched keyword "leaked"
 - `apps/larp/src/host_name.rs`:240 — Matched keyword "leaked"
+- `apps/larp/src/host_name.rs`:241 — Matched keyword "leaked"
+- `apps/larp/src/run.rs`:680 — Matched keyword "leaked"
+- `crates/larp-gpu/src/queue.rs`:1682 — Matched keyword "leaked"
 - `crates/larp-loader/src/thunks.rs`:37 — Matched keyword "leaked"
 - `crates/larp-loader/src/thunks.rs`:126 — Matched keyword "leaked"
-- `crates/larp-loader/src/tls.rs`:154 — Matched keyword "leaked"
-- `crates/larp-loader/src/tls.rs`:162 — Matched keyword "leaked"
+- `crates/larp-loader/src/tls.rs`:164 — Matched keyword "leaked"
+- `crates/larp-loader/src/tls.rs`:172 — Matched keyword "leaked"
 - `docs/asset-policy.md`:6 — Matched keyword "proprietary"
 - `docs/setup-and-quickstart.md`:3 — Matched keyword "proprietary"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 23 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 2 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -94,27 +97,6 @@ Analyzed commit: `7536e3a` (2026-12-06) · Branch: `main` · Detected license: G
 
 - Matched keyword "GTA VI" in 1 of the last 100 commit messages (latest 4494143)
 - `apps/larp/src/support/profiles.rs`:38 — Matched keyword "GTA VI"
-- `crates/larp-hle/src/vehicle.rs`:422 — Matched keyword "GTA VI"
-- `docs/launchers/1-Select-Game-Folder.bat`:3 — Matched keyword "GTA VI"
-- `docs/launchers/1-Select-Game-Folder.bat`:11 — Matched keyword "GTA VI"
-- `docs/launchers/3-Play-SeriesS-KBM.bat`:3 — Matched keyword "GTA VI"
-- `docs/launchers/3-Play-SeriesS-KBM.bat`:9 — Matched keyword "GTA VI"
-- `docs/launchers/3-Play-SeriesS-KBM.bat`:46 — Matched keyword "GTA VI"
-- `docs/launchers/3-Play-SeriesX-KBM.bat`:3 — Matched keyword "GTA VI"
-- `docs/launchers/3-Play-SeriesX-KBM.bat`:9 — Matched keyword "GTA VI"
-- `docs/launchers/3-Play-SeriesX-KBM.bat`:46 — Matched keyword "GTA VI"
-- `docs/launchers/4-Play-SeriesS-Gamepad-Xbox.bat`:3 — Matched keyword "GTA VI"
-- `docs/launchers/4-Play-SeriesS-Gamepad-Xbox.bat`:9 — Matched keyword "GTA VI"
-- `docs/launchers/4-Play-SeriesS-Gamepad-Xbox.bat`:43 — Matched keyword "GTA VI"
-- `docs/launchers/4-Play-SeriesX-Gamepad-Xbox.bat`:3 — Matched keyword "GTA VI"
-- `docs/launchers/4-Play-SeriesX-Gamepad-Xbox.bat`:9 — Matched keyword "GTA VI"
-- `docs/launchers/4-Play-SeriesX-Gamepad-Xbox.bat`:43 — Matched keyword "GTA VI"
-- `docs/launchers/5-Play-SeriesS-Gamepad-PS.bat`:3 — Matched keyword "GTA VI"
-- `docs/launchers/5-Play-SeriesS-Gamepad-PS.bat`:9 — Matched keyword "GTA VI"
-- `docs/launchers/5-Play-SeriesS-Gamepad-PS.bat`:44 — Matched keyword "GTA VI"
-- `docs/launchers/5-Play-SeriesX-Gamepad-PS.bat`:3 — Matched keyword "GTA VI"
-- `docs/launchers/5-Play-SeriesX-Gamepad-PS.bat`:9 — Matched keyword "GTA VI"
-- `docs/launchers/5-Play-SeriesX-Gamepad-PS.bat`:44 — Matched keyword "GTA VI"
 
 ---
 Generated by [VIgil](../../README.md) — Verification & Integrity Guard for Intellectual Licensing. The history of this report is the git history of this file.

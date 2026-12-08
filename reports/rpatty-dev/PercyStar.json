@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-11-29T15:27:49Z",
-    "sha": "39b6085fdc65e2e3a9007765ca9ade17196bb268"
+    "date": "2026-12-07T09:12:46Z",
+    "sha": "27e8eac9857a58a4e27cda4b103b4425a2976bf2"
   },
   "branch": "main",
   "findings": [
@@ -297,7 +297,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 1284,
+      "line": 1297,
       "path": "src/main.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -305,7 +305,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 2998,
+      "line": 3011,
       "path": "src/main.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -313,7 +313,31 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 4508,
+      "line": 4521,
+      "path": "src/main.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 6689,
+      "path": "src/main.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 6713,
+      "path": "src/main.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 6732,
       "path": "src/main.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -321,7 +345,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 6931,
+      "line": 7240,
       "path": "src/main.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -329,7 +353,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 6934,
+      "line": 7243,
       "path": "src/main.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -337,15 +361,95 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 7094,
+      "line": 7403,
       "path": "src/main.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 100,
+      "path": "src/map_assembler.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 251,
+      "path": "src/map_assembler.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 428,
+      "path": "src/map_assembler.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 853,
+      "path": "src/map_assembler.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 876,
+      "path": "src/map_assembler.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 1245,
+      "path": "src/map_assembler.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 1471,
+      "path": "src/map_assembler.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 1481,
+      "path": "src/map_assembler.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 1508,
+      "path": "src/map_assembler.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA 6\"",
+      "file_sha256": null,
+      "line": 1517,
+      "path": "src/map_assembler.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 96,
+      "line": 95,
       "path": "src/model3d.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -353,7 +457,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 1545,
+      "line": 1547,
       "path": "src/rdna2.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -385,7 +489,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 1837,
+      "line": 1845,
       "path": "src/tex.rs",
       "rule_id": "KW-PORTWATCH"
     }
@@ -436,7 +540,7 @@
     "assets": 4,
     "circumvention": 22,
     "dmca": 0,
-    "keywords": 21,
+    "keywords": 34,
     "license": 1,
     "vendor": 0
   },

@@ -1,6 +1,6 @@
 # Ahmet-Dedeler/awesome-gta6-reverse-engineering
 
-Analyzed commit: `9a9fb42` (2026-12-06) · Branch: `main` · Detected license: Other (NOASSERTION)
+Analyzed commit: `b10cfe2` (2026-12-07) · Branch: `main` · Detected license: Other (NOASSERTION)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `9a9fb42` (2026-12-06) · Branch: `main` · Detected license: O
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | Nothing found |
-| Keyword matches | 111 findings |
+| Keyword matches | 90 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -35,7 +35,7 @@ Analyzed commit: `9a9fb42` (2026-12-06) · Branch: `main` · Detected license: O
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 10 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 7 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -43,18 +43,15 @@ Analyzed commit: `9a9fb42` (2026-12-06) · Branch: `main` · Detected license: O
 
 [About this rule](../../docs/methodology.md#kw-global)
 
-- Matched keyword "leaked" in 1 of the last 65 commit messages (latest fa51a4a)
+- Matched keyword "leaked" in 1 of the last 69 commit messages (latest fa51a4a)
 - `.github/ISSUE_TEMPLATE/submit-project.yml`:10 — Matched keyword "leaked"
 - `.github/ISSUE_TEMPLATE/submit-project.yml`:52 — Matched keyword "leaked"
 - `CONTRIBUTING.md`:10 — Matched keyword "leaked"
 - `README.md`:46 — Matched keyword "leaked"
-- `README.md`:99 — Matched keyword "leaked"
-- `README.md`:125 — Matched keyword "leaked executable"
-- `README.md`:125 — Matched keyword "leaked"
-- `README.md`:131 — Matched keyword "leaked"
-- `README.md`:320 — Matched keyword "leaked"
+- `README.md`:90 — Matched keyword "leaked"
+- `README.md`:273 — Matched keyword "leaked"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 101 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 83 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -63,14 +60,14 @@ Analyzed commit: `9a9fb42` (2026-12-06) · Branch: `main` · Detected license: O
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
 - Matched keyword "GTA 6" in repository description
-- Matched keyword "GTA VI" in 1 of the last 65 commit messages (latest 75ef3ab)
+- Matched keyword "GTA VI" in 1 of the last 69 commit messages (latest 75ef3ab)
 - Matched keyword "GTA VI" in repository description
-- Matched keyword "GTA6" in 15 of the last 65 commit messages (latest e1a2b35)
+- Matched keyword "GTA6" in 17 of the last 69 commit messages (latest 70d5ff5)
 - Matched keyword "GTA6" in repository topics
-- Matched keyword "GTAVI" in 2 of the last 65 commit messages (latest c7280ea)
+- Matched keyword "GTAVI" in 3 of the last 69 commit messages (latest 70d5ff5)
 - Matched keyword "GTAVI" in repository topics
-- Matched keyword "Rockstar" in 2 of the last 65 commit messages (latest c88d67d)
-- Matched keyword "Take-Two" in 3 of the last 65 commit messages (latest 7252b91)
+- Matched keyword "Rockstar" in 2 of the last 69 commit messages (latest c88d67d)
+- Matched keyword "Take-Two" in 3 of the last 69 commit messages (latest 7252b91)
 - `.github/ISSUE_TEMPLATE/submit-project.yml`:2 — Matched keyword "GTA VI"
 - `.github/ISSUE_TEMPLATE/submit-project.yml`:9 — Matched keyword "GTA VI"
 - `CITATION.cff`:4 — Matched keyword "GTA VI"
@@ -86,33 +83,33 @@ Analyzed commit: `9a9fb42` (2026-12-06) · Branch: `main` · Detected license: O
 - `README.md`:8 — Matched keyword "Rockstar"
 - `README.md`:17 — Matched keyword "GTA6"
 - `README.md`:55 — Matched keyword "GTA VI"
-- `README.md`:57 — Matched keyword "GTA6"
-- `README.md`:60 — Matched keyword "GTA VI"
-- `README.md`:61 — Matched keyword "GTA VI"
-- `README.md`:88 — Matched keyword "Rockstar"
-- `README.md`:92 — Matched keyword "GTA6"
-- `README.md`:102 — Matched keyword "Take-Two"
-- `README.md`:106 — Matched keyword "Take-Two"
-- `README.md`:107 — Matched keyword "Take-Two"
-- `README.md`:108 — Matched keyword "GTA VI"
-- `README.md`:108 — Matched keyword "Take-Two"
-- `README.md`:109 — Matched keyword "Take-Two"
-- `README.md`:110 — Matched keyword "GTA VI"
-- `README.md`:110 — Matched keyword "Take-Two"
-- `README.md`:112 — Matched keyword "GTA VI"
-- `README.md`:115 — Matched keyword "GTA VI"
-- `README.md`:115 — Matched keyword "Take-Two"
-- `README.md`:118 — Matched keyword "GTA VI"
+- `README.md`:56 — Matched keyword "GTA6"
+- `README.md`:58 — Matched keyword "GTA VI"
+- `README.md`:59 — Matched keyword "GTA VI"
+- `README.md`:82 — Matched keyword "Rockstar"
+- `README.md`:93 — Matched keyword "Take-Two"
+- `README.md`:97 — Matched keyword "Take-Two"
+- `README.md`:98 — Matched keyword "Take-Two"
+- `README.md`:99 — Matched keyword "GTA VI"
+- `README.md`:99 — Matched keyword "Take-Two"
+- `README.md`:100 — Matched keyword "GTA VI"
+- `README.md`:100 — Matched keyword "Take-Two"
+- `README.md`:102 — Matched keyword "GTA VI"
+- `README.md`:104 — Matched keyword "GTA VI"
+- `README.md`:104 — Matched keyword "Take-Two"
+- `README.md`:105 — Matched keyword "GTA VI"
+- `README.md`:106 — Matched keyword "GTA VI"
 - `README.md`:118 — Matched keyword "Take-Two"
-- `README.md`:119 — Matched keyword "GTA VI"
-- `README.md`:121 — Matched keyword "GTA VI"
-- `README.md`:123 — Matched keyword "GTA VI"
-- `README.md`:125 — Matched keyword "GTA6"
-- `README.md`:128 — Matched keyword "GTA VI"
-- `README.md`:131 — Matched keyword "GTA VI"
-- `README.md`:131 — Matched keyword "GTAVI"
-- `README.md`:132 — Matched keyword "GTAVI"
-- … and 51 more occurrences
+- `README.md`:119 — Matched keyword "Take-Two"
+- `README.md`:162 — Matched keyword "Take-Two"
+- `README.md`:169 — Matched keyword "GTA6"
+- `README.md`:172 — Matched keyword "GTA VI"
+- `README.md`:186 — Matched keyword "GTA6"
+- `README.md`:197 — Matched keyword "GTA6"
+- `README.md`:200 — Matched keyword "GTA6"
+- `README.md`:201 — Matched keyword "GTA6"
+- `README.md`:207 — Matched keyword "GTA VI"
+- … and 33 more occurrences
 
 ---
 Generated by [VIgil](../../README.md) — Verification & Integrity Guard for Intellectual Licensing. The history of this report is the git history of this file.

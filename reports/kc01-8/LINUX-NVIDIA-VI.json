@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-02T23:53:41-05:00",
-    "sha": "ff3a2b70fb86b4839f98ecfea5eedd874aeed18d"
+    "date": "2026-12-07T12:23:09-05:00",
+    "sha": "4fec5cdd0b87145fc68e12cd094084ab917edf24"
   },
   "branch": "main",
   "findings": [
@@ -73,7 +73,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 381,
+      "line": 393,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -137,7 +137,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 439,
+      "line": 451,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },

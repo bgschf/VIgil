@@ -1,6 +1,6 @@
 {
   "errors": {},
-  "last_run": "2026-12-06T23:05:50Z",
+  "last_run": "2026-12-08T05:33:16Z",
   "notifications": {},
   "results": {
     "0Arbor0/Arbor-mix": "analyzed",
@@ -67,10 +67,10 @@
     "monte-alt/vesper": "analyzed",
     "n-romanovich/NVIctory": "analyzed",
     "nineforge0/forge9": "analyzed",
-    "nullbrik/RageForge": "analyzed",
+    "nullbrik/RageForge": "unavailable",
     "omonkeyz/xbox-emulator": "analyzed",
     "p-portela/SCARAB": "analyzed",
-    "readmet3xt-lab/foxhound": "unavailable",
+    "readmet3xt-lab/foxhound": "analyzed",
     "realdody/americas-recomp": "unavailable",
     "rpatty-dev/PercyScarlett": "analyzed",
     "rpatty-dev/PercyStar": "analyzed",

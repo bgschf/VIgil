@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-05T15:08:07-06:00",
-    "sha": "8c4e6633098326b94873f86140974306824b0cce"
+    "date": "2026-12-08T03:46:55+01:00",
+    "sha": "f31bd1a5dbca386a3a3bb755f040b56abc4d49ac"
   },
   "branch": "main",
   "findings": [
@@ -57,14 +57,6 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 92,
-      "path": "CONTRIBUTING.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
       "line": 65,
       "path": "LICENSE",
       "rule_id": "KW-GLOBAL"
@@ -87,25 +79,9 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 299,
-      "path": "README.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 304,
-      "path": "README.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 150,
+      "line": 151,
       "path": "crates/victory-gpu/src/port_descriptors.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -137,9 +113,41 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 141,
+      "line": 154,
       "path": "crates/victory-loader/src/tls.rs",
       "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 161,
+      "path": "crates/victory-loader/src/tls.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 135,
+      "path": "docs/STABILITY-RETROSPECTIVE-STAGES-1-39.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 71,
+      "path": "README.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 84,
+      "path": "README.md",
+      "rule_id": "KW-OWNCOPY"
     },
     {
       "category": "keywords",
@@ -161,7 +169,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 286,
+      "line": 277,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -169,7 +177,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 625,
+      "line": 632,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -217,7 +225,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 969,
+      "line": 1035,
       "path": "crates/victory-hle/src/modules/xmem.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -227,6 +235,54 @@
       "file_sha256": null,
       "line": 2,
       "path": "crates/victory-loader/src/frame_rate.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 135,
+      "path": "docs/STABILITY-RETROSPECTIVE-STAGES-1-39.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 73,
+      "path": "launcher/tests/test_run_conf.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 91,
+      "path": "launcher/tests/test_run_conf.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 158,
+      "path": "launcher/tests/test_run_conf.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 159,
+      "path": "launcher/tests/test_run_conf.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 571,
+      "path": "tools/bench-results.sh",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -276,7 +332,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 23,
+    "keywords": 30,
     "license": 0,
     "vendor": 4
   },

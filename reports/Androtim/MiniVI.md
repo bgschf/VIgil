@@ -1,6 +1,6 @@
 # Androtim/MiniVI
 
-Analyzed commit: `f1adf6d` (2026-12-06) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `056a1b3` (2026-12-07) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `f1adf6d` (2026-12-06) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 9 findings |
-| Keyword matches | 24 findings |
+| Keyword matches | 23 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -62,7 +62,7 @@ Analyzed commit: `f1adf6d` (2026-12-06) · Branch: `main` · Detected license: G
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 17 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 16 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -74,8 +74,7 @@ Analyzed commit: `f1adf6d` (2026-12-06) · Branch: `main` · Detected license: G
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
-- `README.md`:7 — Matched keyword "leaked"
-- `README.md`:60 — Matched keyword "proprietary"
+- `README.md`:113 — Matched keyword "proprietary"
 - `apps/larp/src/host_name.rs`:203 — Matched keyword "leaked"
 - `apps/larp/src/host_name.rs`:227 — Matched keyword "leaked"
 - `apps/larp/src/host_name.rs`:240 — Matched keyword "leaked"

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-06T17:55:51-05:00",
-    "sha": "7536e3abba0cdb6c3842149f9105b0029aaa89bd"
+    "date": "2026-12-08T01:45:10Z",
+    "sha": "24435d734449de2e3ea1e2f2a052e6f5ac00b729"
   },
   "branch": "main",
   "findings": [
@@ -89,6 +89,14 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
+      "line": 8,
+      "path": "AGENTS.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
       "line": 65,
       "path": "LICENSE",
       "rule_id": "KW-GLOBAL"
@@ -113,7 +121,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 202,
+      "line": 203,
       "path": "apps/larp/src/host_name.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -121,15 +129,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 226,
-      "path": "apps/larp/src/host_name.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 239,
+      "line": 227,
       "path": "apps/larp/src/host_name.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -139,6 +139,30 @@
       "file_sha256": null,
       "line": 240,
       "path": "apps/larp/src/host_name.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 241,
+      "path": "apps/larp/src/host_name.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 680,
+      "path": "apps/larp/src/run.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1682,
+      "path": "crates/larp-gpu/src/queue.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -161,7 +185,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 154,
+      "line": 164,
       "path": "crates/larp-loader/src/tls.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -169,7 +193,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 162,
+      "line": 172,
       "path": "crates/larp-loader/src/tls.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -203,174 +227,6 @@
       "file_sha256": null,
       "line": 38,
       "path": "apps/larp/src/support/profiles.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 422,
-      "path": "crates/larp-hle/src/vehicle.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 3,
-      "path": "docs/launchers/1-Select-Game-Folder.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 11,
-      "path": "docs/launchers/1-Select-Game-Folder.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 3,
-      "path": "docs/launchers/3-Play-SeriesS-KBM.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 9,
-      "path": "docs/launchers/3-Play-SeriesS-KBM.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 46,
-      "path": "docs/launchers/3-Play-SeriesS-KBM.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 3,
-      "path": "docs/launchers/3-Play-SeriesX-KBM.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 9,
-      "path": "docs/launchers/3-Play-SeriesX-KBM.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 46,
-      "path": "docs/launchers/3-Play-SeriesX-KBM.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 3,
-      "path": "docs/launchers/4-Play-SeriesS-Gamepad-Xbox.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 9,
-      "path": "docs/launchers/4-Play-SeriesS-Gamepad-Xbox.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 43,
-      "path": "docs/launchers/4-Play-SeriesS-Gamepad-Xbox.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 3,
-      "path": "docs/launchers/4-Play-SeriesX-Gamepad-Xbox.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 9,
-      "path": "docs/launchers/4-Play-SeriesX-Gamepad-Xbox.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 43,
-      "path": "docs/launchers/4-Play-SeriesX-Gamepad-Xbox.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 3,
-      "path": "docs/launchers/5-Play-SeriesS-Gamepad-PS.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 9,
-      "path": "docs/launchers/5-Play-SeriesS-Gamepad-PS.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 44,
-      "path": "docs/launchers/5-Play-SeriesS-Gamepad-PS.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 3,
-      "path": "docs/launchers/5-Play-SeriesX-Gamepad-PS.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 9,
-      "path": "docs/launchers/5-Play-SeriesX-Gamepad-PS.bat",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 44,
-      "path": "docs/launchers/5-Play-SeriesX-Gamepad-PS.bat",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -420,7 +276,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 36,
+    "keywords": 18,
     "license": 0,
     "vendor": 9
   },

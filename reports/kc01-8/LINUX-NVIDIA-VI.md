@@ -1,6 +1,6 @@
 # kc01-8/LINUX-NVIDIA-VI
 
-Analyzed commit: `ff3a2b7` (2026-12-02) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `4fec5cd` (2026-12-07) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -59,7 +59,7 @@ Analyzed commit: `ff3a2b7` (2026-12-02) · Branch: `main` · Detected license: G
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
-- `README.md`:381 — Matched keyword "proprietary"
+- `README.md`:393 — Matched keyword "proprietary"
 - `crates/victory-gpu/src/descriptor/host.rs`:2340 — Matched keyword "leaked"
 - `crates/victory-gpu/src/draw.rs`:2706 — Matched keyword "leaked"
 - `crates/victory-hle/src/modules/dstorage.rs`:1637 — Matched keyword "leaked"
@@ -76,7 +76,7 @@ Analyzed commit: `ff3a2b7` (2026-12-02) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
-- `README.md`:439 — Matched keyword "your own dump"
+- `README.md`:451 — Matched keyword "your own dump"
 - `victory.example.toml`:7 — Matched keyword "your own dump"
 
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 103 findings

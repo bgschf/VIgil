@@ -1,6 +1,6 @@
 # lobomfz/VIctory-xmem
 
-Analyzed commit: `8c4e663` (2026-12-05) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `f31bd1a` (2026-12-08) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `8c4e663` (2026-12-05) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 4 findings |
-| Keyword matches | 23 findings |
+| Keyword matches | 30 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -48,7 +48,7 @@ Analyzed commit: `8c4e663` (2026-12-05) · Branch: `main` · Detected license: G
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 12 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 11 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -57,19 +57,18 @@ Analyzed commit: `8c4e663` (2026-12-05) · Branch: `main` · Detected license: G
 [About this rule](../../docs/methodology.md#kw-global)
 
 - `.gitignore`:2 — Matched keyword "proprietary"
-- `CONTRIBUTING.md`:92 — Matched keyword "proprietary"
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
-- `README.md`:299 — Matched keyword "proprietary"
-- `README.md`:304 — Matched keyword "proprietary"
-- `crates/victory-gpu/src/port_descriptors.rs`:150 — Matched keyword "leaked"
+- `crates/victory-gpu/src/port_descriptors.rs`:151 — Matched keyword "leaked"
 - `crates/victory-loader/src/keyboard_events.rs`:60 — Matched keyword "leaked"
 - `crates/victory-loader/src/thunks.rs`:37 — Matched keyword "leaked"
 - `crates/victory-loader/src/thunks.rs`:134 — Matched keyword "leaked"
-- `crates/victory-loader/src/tls.rs`:141 — Matched keyword "leaked"
+- `crates/victory-loader/src/tls.rs`:154 — Matched keyword "leaked"
+- `crates/victory-loader/src/tls.rs`:161 — Matched keyword "leaked"
+- `docs/STABILITY-RETROSPECTIVE-STAGES-1-39.md`:135 — Matched keyword "proprietary"
 
-#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 1 finding
+#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 3 findings
 
 > **Legal context:** 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
 
@@ -77,9 +76,11 @@ Analyzed commit: `8c4e663` (2026-12-05) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
+- `README.md`:71 — Matched keyword "your own dump"
+- `README.md`:84 — Matched keyword "your own dump"
 - `victory.example.toml`:7 — Matched keyword "your own dump"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 10 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 16 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -88,15 +89,21 @@ Analyzed commit: `8c4e663` (2026-12-05) · Branch: `main` · Detected license: G
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
 - `THIRD-PARTY.md`:34 — Matched keyword "GTA VI"
-- `apps/victory/src/run.rs`:286 — Matched keyword "Grand Theft Auto"
-- `apps/victory/src/run.rs`:625 — Matched keyword "Grand Theft Auto"
+- `apps/victory/src/run.rs`:277 — Matched keyword "Grand Theft Auto"
+- `apps/victory/src/run.rs`:632 — Matched keyword "Grand Theft Auto"
 - `config/native-keys.default.txt`:1 — Matched keyword "GTA VI"
 - `crates/victory-gpu/src/compose.rs`:3 — Matched keyword "Grand Theft Auto"
 - `crates/victory-hle/src/modules/files.rs`:88 — Matched keyword "GTA6"
 - `crates/victory-hle/src/modules/lifecycle.rs`:438 — Matched keyword "Grand Theft Auto"
 - `crates/victory-hle/src/modules/xmem.rs`:211 — Matched keyword "Grand Theft Auto"
-- `crates/victory-hle/src/modules/xmem.rs`:969 — Matched keyword "Grand Theft Auto"
+- `crates/victory-hle/src/modules/xmem.rs`:1035 — Matched keyword "Grand Theft Auto"
 - `crates/victory-loader/src/frame_rate.rs`:2 — Matched keyword "Grand Theft Auto"
+- `docs/STABILITY-RETROSPECTIVE-STAGES-1-39.md`:135 — Matched keyword "Rockstar"
+- `launcher/tests/test_run_conf.py`:73 — Matched keyword "GTA6"
+- `launcher/tests/test_run_conf.py`:91 — Matched keyword "GTA6"
+- `launcher/tests/test_run_conf.py`:158 — Matched keyword "GTA VI"
+- `launcher/tests/test_run_conf.py`:159 — Matched keyword "GTA VI"
+- `tools/bench-results.sh`:571 — Matched keyword "GTA VI"
 
 ---
 Generated by [VIgil](../../README.md) — Verification & Integrity Guard for Intellectual Licensing. The history of this report is the git history of this file.
