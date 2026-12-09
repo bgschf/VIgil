@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-06T23:43:40+08:00",
-    "sha": "f03b9eb79dc9d726117bb79932872722dd4bc3b5"
+    "date": "2026-12-08T13:52:25+08:00",
+    "sha": "e0f8135ba5135603ba253dc98a775dea6fe3853f"
   },
   "branch": "main",
   "findings": [
@@ -111,7 +111,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA6\" in 2 of the last 100 commit messages (latest 14ca063)",
+      "description": "Matched keyword \"GTA6\" in 1 of the last 100 commit messages (latest 14ca063)",
       "file_sha256": null,
       "line": null,
       "path": null,

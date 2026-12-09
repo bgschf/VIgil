@@ -1,6 +1,6 @@
 # Slaktarn700/SlaktarnVI
 
-Analyzed commit: `660ea84` (2026-12-08) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `d9fe8b1` (2026-12-08) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -90,8 +90,8 @@ Analyzed commit: `660ea84` (2026-12-08) · Branch: `main` · Detected license: G
 - `apps/larp/src/host_name.rs`:227 — Matched keyword "leaked"
 - `apps/larp/src/host_name.rs`:240 — Matched keyword "leaked"
 - `apps/larp/src/host_name.rs`:241 — Matched keyword "leaked"
-- `apps/larp/src/run.rs`:705 — Matched keyword "leaked"
-- `crates/larp-gpu/src/queue.rs`:1682 — Matched keyword "leaked"
+- `apps/larp/src/run.rs`:706 — Matched keyword "leaked"
+- `crates/larp-gpu/src/queue.rs`:1686 — Matched keyword "leaked"
 - `crates/larp-loader/src/thunks.rs`:37 — Matched keyword "leaked"
 - `crates/larp-loader/src/thunks.rs`:126 — Matched keyword "leaked"
 - `crates/larp-loader/src/tls.rs`:164 — Matched keyword "leaked"

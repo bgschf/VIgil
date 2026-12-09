@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-07T22:34:54-06:00",
-    "sha": "68fd993ef691fdcd89a5585959fdd697eb807f53"
+    "date": "2026-12-08T20:07:45-06:00",
+    "sha": "347f058f63925ffd5188c6af7230ac458e8bde53"
   },
   "branch": "main",
   "findings": [
@@ -217,7 +217,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 621,
+      "line": 691,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -225,7 +225,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 626,
+      "line": 696,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -241,7 +241,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 8116,
+      "line": 8571,
       "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -385,7 +385,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 381,
+      "line": 403,
       "path": "crates/victory-gpu/src/overlay/modmenu.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -393,7 +393,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 749,
+      "line": 771,
       "path": "crates/victory-gpu/src/overlay/modmenu.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -401,7 +401,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 1063,
+      "line": 1085,
       "path": "crates/victory-gpu/src/overlay/modmenu.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -433,7 +433,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 3952,
+      "line": 4320,
       "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -441,7 +441,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 3985,
+      "line": 4353,
       "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -449,7 +449,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 3994,
+      "line": 4362,
       "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -457,7 +457,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 2783,
+      "line": 2805,
       "path": "crates/victory-gpu/src/watch.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -481,7 +481,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 1136,
+      "line": 1167,
       "path": "crates/victory-hle/src/modules/lifecycle.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -588,6 +588,30 @@
       "line": 505,
       "path": "crates/victory-loader/src/graphics_menu.rs",
       "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTAVI\"",
+      "file_sha256": null,
+      "line": 30,
+      "path": "scripts/ab.ps1",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTAVI\"",
+      "file_sha256": null,
+      "line": 72,
+      "path": "scripts/pgo.ps1",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTAVI\"",
+      "file_sha256": null,
+      "line": 76,
+      "path": "scripts/pgo.ps1",
+      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "GNU General Public License v3.0 (GPL-3.0)",
@@ -654,7 +678,7 @@
     "assets": 17,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 52,
+    "keywords": 55,
     "license": 0,
     "vendor": 3
   },

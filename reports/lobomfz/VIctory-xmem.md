@@ -1,6 +1,6 @@
 # lobomfz/VIctory-xmem
 
-Analyzed commit: `f31bd1a` (2026-12-08) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `a798fc5` (2026-12-09) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `f31bd1a` (2026-12-08) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 4 findings |
-| Keyword matches | 30 findings |
+| Keyword matches | 32 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -48,7 +48,7 @@ Analyzed commit: `f31bd1a` (2026-12-08) · Branch: `main` · Detected license: G
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 11 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 13 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -60,7 +60,9 @@ Analyzed commit: `f31bd1a` (2026-12-08) · Branch: `main` · Detected license: G
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
-- `crates/victory-gpu/src/port_descriptors.rs`:151 — Matched keyword "leaked"
+- `crates/victory-gpu/src/port_descriptors.rs`:95 — Matched keyword "leaked"
+- `crates/victory-gpu/src/port_descriptors.rs`:168 — Matched keyword "leaked"
+- `crates/victory-gpu/src/port_descriptors.rs`:395 — Matched keyword "leaked"
 - `crates/victory-loader/src/keyboard_events.rs`:60 — Matched keyword "leaked"
 - `crates/victory-loader/src/thunks.rs`:37 — Matched keyword "leaked"
 - `crates/victory-loader/src/thunks.rs`:134 — Matched keyword "leaked"
@@ -76,8 +78,8 @@ Analyzed commit: `f31bd1a` (2026-12-08) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
-- `README.md`:71 — Matched keyword "your own dump"
-- `README.md`:84 — Matched keyword "your own dump"
+- `README.md`:72 — Matched keyword "your own dump"
+- `README.md`:85 — Matched keyword "your own dump"
 - `victory.example.toml`:7 — Matched keyword "your own dump"
 
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 16 findings
@@ -89,8 +91,8 @@ Analyzed commit: `f31bd1a` (2026-12-08) · Branch: `main` · Detected license: G
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
 - `THIRD-PARTY.md`:34 — Matched keyword "GTA VI"
-- `apps/victory/src/run.rs`:277 — Matched keyword "Grand Theft Auto"
-- `apps/victory/src/run.rs`:632 — Matched keyword "Grand Theft Auto"
+- `apps/victory/src/run.rs`:288 — Matched keyword "Grand Theft Auto"
+- `apps/victory/src/run.rs`:647 — Matched keyword "Grand Theft Auto"
 - `config/native-keys.default.txt`:1 — Matched keyword "GTA VI"
 - `crates/victory-gpu/src/compose.rs`:3 — Matched keyword "Grand Theft Auto"
 - `crates/victory-hle/src/modules/files.rs`:88 — Matched keyword "GTA6"

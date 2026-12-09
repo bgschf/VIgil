@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-07T21:52:30+01:00",
-    "sha": "056a1b34756ccc633e100f2d09c04a3b01eca5b5"
+    "date": "2026-12-08T14:24:47+01:00",
+    "sha": "92e2f33f07bee8cdea04bf3d70dcb55a74034539"
   },
   "branch": "main",
   "findings": [
@@ -185,7 +185,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 158,
+      "line": 164,
       "path": "crates/larp-loader/src/tls.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -193,7 +193,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 166,
+      "line": 172,
       "path": "crates/larp-loader/src/tls.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -249,7 +249,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTAVI\"",
       "file_sha256": null,
-      "line": 300,
+      "line": 349,
       "path": "apps/larp/src/play.rs",
       "rule_id": "KW-PORTWATCH"
     },

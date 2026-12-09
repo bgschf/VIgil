@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-08T03:46:55+01:00",
-    "sha": "f31bd1a5dbca386a3a3bb755f040b56abc4d49ac"
+    "date": "2026-12-09T02:26:32+01:00",
+    "sha": "a798fc5fb49d389640f2a70765ce514274144829"
   },
   "branch": "main",
   "findings": [
@@ -81,7 +81,23 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 151,
+      "line": 95,
+      "path": "crates/victory-gpu/src/port_descriptors.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 168,
+      "path": "crates/victory-gpu/src/port_descriptors.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 395,
       "path": "crates/victory-gpu/src/port_descriptors.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -137,7 +153,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 71,
+      "line": 72,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -145,7 +161,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 84,
+      "line": 85,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -169,7 +185,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 277,
+      "line": 288,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -177,7 +193,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 632,
+      "line": 647,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -332,7 +348,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 30,
+    "keywords": 32,
     "license": 0,
     "vendor": 4
   },

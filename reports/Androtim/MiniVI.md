@@ -1,6 +1,6 @@
 # Androtim/MiniVI
 
-Analyzed commit: `056a1b3` (2026-12-07) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `92e2f33` (2026-12-08) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -82,8 +82,8 @@ Analyzed commit: `056a1b3` (2026-12-07) · Branch: `main` · Detected license: G
 - `crates/larp-hle/src/modules/xasync.rs`:1431 — Matched keyword "leaked"
 - `crates/larp-loader/src/thunks.rs`:37 — Matched keyword "leaked"
 - `crates/larp-loader/src/thunks.rs`:126 — Matched keyword "leaked"
-- `crates/larp-loader/src/tls.rs`:158 — Matched keyword "leaked"
-- `crates/larp-loader/src/tls.rs`:166 — Matched keyword "leaked"
+- `crates/larp-loader/src/tls.rs`:164 — Matched keyword "leaked"
+- `crates/larp-loader/src/tls.rs`:172 — Matched keyword "leaked"
 - `docs/asset-policy.md`:5 — Matched keyword "proprietary"
 - `docs/setup-and-quickstart.md`:3 — Matched keyword "proprietary"
 
@@ -99,7 +99,7 @@ Analyzed commit: `056a1b3` (2026-12-07) · Branch: `main` · Detected license: G
 - `NOTICE`:133 — Matched keyword "GTAVI"
 - `apps/larp/src/lib.rs`:144 — Matched keyword "GTAVI"
 - `apps/larp/src/play.rs`:1 — Matched keyword "GTAVI"
-- `apps/larp/src/play.rs`:300 — Matched keyword "GTAVI"
+- `apps/larp/src/play.rs`:349 — Matched keyword "GTAVI"
 - `xtask/src/policy.rs`:242 — Matched keyword "Rockstar"
 - `xtask/src/policy.rs`:409 — Matched keyword "Rockstar"
 

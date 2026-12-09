@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-08T04:34:54+01:00",
-    "sha": "660ea84c8ea6bc7beeb0fa833b44818e11621afa"
+    "date": "2026-12-08T21:15:42+01:00",
+    "sha": "d9fe8b15f99fb5bd57a15d06fc7e33823101921c"
   },
   "branch": "main",
   "findings": [
@@ -161,7 +161,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 705,
+      "line": 706,
       "path": "apps/larp/src/run.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -169,7 +169,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 1682,
+      "line": 1686,
       "path": "crates/larp-gpu/src/queue.rs",
       "rule_id": "KW-GLOBAL"
     },

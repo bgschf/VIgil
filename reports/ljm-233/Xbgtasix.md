@@ -1,6 +1,6 @@
 # ljm-233/Xbgtasix
 
-Analyzed commit: `f03b9eb` (2026-12-06) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `e0f8135` (2026-12-08) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -93,7 +93,7 @@ Analyzed commit: `f03b9eb` (2026-12-06) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTA6" in 2 of the last 100 commit messages (latest 14ca063)
+- Matched keyword "GTA6" in 1 of the last 100 commit messages (latest 14ca063)
 - `docs/HANDOFF-GPT.md`:51 — Matched keyword "GTA6"
 - `docs/HANDOFF-GPT.md`:136 — Matched keyword "GTA6"
 - `docs/HANDOFF-GPT.md`:147 — Matched keyword "GTA6"
