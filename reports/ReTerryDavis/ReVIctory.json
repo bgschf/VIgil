@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-08T20:07:45-06:00",
-    "sha": "347f058f63925ffd5188c6af7230ac458e8bde53"
+    "date": "2026-12-09T00:23:42-06:00",
+    "sha": "dd307da3d8d33d38b29e1eb2dabd3cb9c9ac0967"
   },
   "branch": "main",
   "findings": [
@@ -241,7 +241,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 8571,
+      "line": 8604,
       "path": "crates/victory-gpu/src/overlay/ui.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -393,7 +393,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 771,
+      "line": 773,
       "path": "crates/victory-gpu/src/overlay/modmenu.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -401,7 +401,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 1085,
+      "line": 1087,
       "path": "crates/victory-gpu/src/overlay/modmenu.rs",
       "rule_id": "KW-PORTWATCH"
     },

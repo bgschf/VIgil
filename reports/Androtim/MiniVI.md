@@ -1,6 +1,6 @@
 # Androtim/MiniVI
 
-Analyzed commit: `92e2f33` (2026-12-08) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `8a58d63` (2026-12-09) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -99,7 +99,7 @@ Analyzed commit: `92e2f33` (2026-12-08) · Branch: `main` · Detected license: G
 - `NOTICE`:133 — Matched keyword "GTAVI"
 - `apps/larp/src/lib.rs`:144 — Matched keyword "GTAVI"
 - `apps/larp/src/play.rs`:1 — Matched keyword "GTAVI"
-- `apps/larp/src/play.rs`:349 — Matched keyword "GTAVI"
+- `apps/larp/src/play.rs`:384 — Matched keyword "GTAVI"
 - `xtask/src/policy.rs`:242 — Matched keyword "Rockstar"
 - `xtask/src/policy.rs`:409 — Matched keyword "Rockstar"
 

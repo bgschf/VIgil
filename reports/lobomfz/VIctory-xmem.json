@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-09T02:26:32+01:00",
-    "sha": "a798fc5fb49d389640f2a70765ce514274144829"
+    "date": "2026-12-10T06:07:47+01:00",
+    "sha": "efdee3ad3bfc12b55a064123af17b9910608a50b"
   },
   "branch": "main",
   "findings": [
@@ -185,7 +185,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 288,
+      "line": 325,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -193,7 +193,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 647,
+      "line": 714,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -225,7 +225,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 438,
+      "line": 439,
       "path": "crates/victory-hle/src/modules/lifecycle.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -251,6 +251,14 @@
       "file_sha256": null,
       "line": 2,
       "path": "crates/victory-loader/src/frame_rate.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 230,
+      "path": "docs/INVESTIGATION-MAIN-REGRESSIONS-2026-12-09.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -348,7 +356,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 32,
+    "keywords": 33,
     "license": 0,
     "vendor": 4
   },

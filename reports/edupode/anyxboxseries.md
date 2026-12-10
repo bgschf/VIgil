@@ -1,6 +1,6 @@
 # edupode/anyxboxseries
 
-Analyzed commit: `2d674cc` (2026-12-08) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `dad863b` (2026-12-10) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -12,9 +12,9 @@ Analyzed commit: `2d674cc` (2026-12-08) · Branch: `main` · Detected license: G
 | Project license | Nothing found |
 | DMCA notice history | Nothing found |
 | Commonly protected file types | 46 findings |
-| Circumvention-related indicators | 2 findings |
-| Embedded third-party code | 10 findings |
-| Keyword matches | 217 findings |
+| Circumvention-related indicators | 8 findings |
+| Embedded third-party code | 11 findings |
+| Keyword matches | 232 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -99,7 +99,7 @@ Analyzed commit: `2d674cc` (2026-12-08) · Branch: `main` · Detected license: G
 
 ### Circumvention-related indicators
 
-#### Circumvention-related term or key format (`CIRC-KEYWORD`) — 2 findings
+#### Circumvention-related term or key format (`CIRC-KEYWORD`) — 8 findings
 
 > **Legal context:** 17 U.S.C. §1201(a)(2) and §1201(b)(1) concern offering or trafficking in technology primarily designed to circumvent technological protection measures. The periodic exemptions adopted under §1201(a)(1)(C) cover only the act of circumvention, not distributing such technology; a few narrow statutory provisions (for example §1201(f) on interoperability) treat specific cases differently.
 
@@ -107,8 +107,14 @@ Analyzed commit: `2d674cc` (2026-12-08) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#circ-keyword)
 
+- `trainer/catalog/README.md`:18 — Matched pattern "keygen"
+- `trainer/docs/superpowers/plans/2026-12-09-julias-trainer-mod-loader.md`:81 — Matched pattern "keygen"
+- `trainer/docs/superpowers/plans/2026-12-09-julias-trainer-mod-loader.md`:98 — Matched pattern "keygen"
 - `trainer/launcher/SaveProgress.cs`:186 — Matched pattern "crack"
 - `trainer/launcher/SaveProgressData.cs`:530 — Matched pattern "crack"
+- `trainer/tools/CatalogTool.cs`:3 — Matched pattern "keygen"
+- `trainer/tools/CatalogTool.cs`:34 — Matched pattern "keygen"
+- `trainer/tools/CatalogTool.cs`:72 — Matched pattern "keygen"
 
 ### Embedded third-party code
 
@@ -125,7 +131,7 @@ Analyzed commit: `2d674cc` (2026-12-08) · Branch: `main` · Detected license: G
 - `engine/crates/victory-formats/src/texture.rs`:19 — Copyright notice naming a holder other than the repository owner
 - `engine/crates/victory-shader/src/gfx10/opcodes.rs`:4 — Copyright notice naming a holder other than the repository owner
 
-#### License file in a subdirectory (`VENDOR-LICENSE`) — 6 findings
+#### License file in a subdirectory (`VENDOR-LICENSE`) — 7 findings
 
 > **Legal context:** 17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).
 
@@ -139,10 +145,11 @@ Analyzed commit: `2d674cc` (2026-12-08) · Branch: `main` · Detected license: G
 - `Old/victory/victory-fxceless-visual-comparison/LICENSE` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
 - `engine/LICENSE` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
 - `trainer/LICENSE` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
+- `trainer/tools/rpf9-xbox/LICENSE` — A license or notice file outside the repository root, which usually indicates bundled third-party code.
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 31 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 32 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -181,8 +188,9 @@ Analyzed commit: `2d674cc` (2026-12-08) · Branch: `main` · Detected license: G
 - `trainer/LICENSE`:85 — Matched keyword "proprietary"
 - `trainer/LICENSE`:690 — Matched keyword "proprietary"
 - `trainer/LICENSE`:691 — Matched keyword "proprietary"
+- `trainer/docs/superpowers/specs/2026-12-09-mod-catalog-design.md`:58 — Matched keyword "leaked"
 
-#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 19 findings
+#### Keyword match (supply-your-own-copy instructions) (`KW-OWNCOPY`) — 20 findings
 
 > **Legal context:** 17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.
 
@@ -207,10 +215,11 @@ Analyzed commit: `2d674cc` (2026-12-08) · Branch: `main` · Detected license: G
 - `engine/linux/play.sh`:401 — Matched keyword "legally obtained copy"
 - `engine/victory.example.toml`:7 — Matched keyword "your own dump"
 - `trainer/LEGAL.md`:24 — Matched keyword "legally obtained copy"
-- `trainer/README.md`:140 — Matched keyword "legally obtained copy"
+- `trainer/README.md`:167 — Matched keyword "legally obtained copy"
 - `trainer/docs/index.html`:137 — Matched keyword "legally obtained copy"
+- `trainer/tools/rpf9-xbox/README.md`:17 — Matched keyword "your own dump"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 167 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 180 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -218,7 +227,7 @@ Analyzed commit: `2d674cc` (2026-12-08) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTA VI" in 1 of the last 54 commit messages (latest 5e2eb5a)
+- Matched keyword "GTA VI" in 1 of the last 56 commit messages (latest 5e2eb5a)
 - Matched keyword "GTA VI" in repository description
 - `Old/.planning/2026-11-22-leonida-contribution-and-audit/progress.md`:239 — Matched keyword "GTA 6"
 - `Old/.planning/2026-11-22-leonida-contribution-and-audit/progress.md`:261 — Matched keyword "GTA 6"
@@ -268,7 +277,7 @@ Analyzed commit: `2d674cc` (2026-12-08) · Branch: `main` · Detected license: G
 - `Old/victory/victory-fxceless-visual-comparison/crates/victory-game/src/lib.rs`:1 — Matched keyword "Grand Theft Auto"
 - `Old/victory/victory-fxceless-visual-comparison/crates/victory-game/src/lib.rs`:8 — Matched keyword "Grand Theft Auto"
 - `Old/victory/victory-fxceless-visual-comparison/crates/victory-gpu/src/console.rs`:20 — Matched keyword "Grand Theft Auto"
-- … and 117 more occurrences
+- … and 130 more occurrences
 
 ---
 Generated by [VIgil](../../README.md) — Verification & Integrity Guard for Intellectual Licensing. The history of this report is the git history of this file.

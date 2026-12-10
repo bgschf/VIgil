@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-08T23:45:40Z",
-    "sha": "2d674cca626485320d03b87169c8bf43c97c0f69"
+    "date": "2026-12-10T03:35:23Z",
+    "sha": "dad863b8fb98b9fd88193dd41255868c65b13709"
   },
   "branch": "main",
   "findings": [
@@ -383,6 +383,30 @@
     },
     {
       "category": "circumvention",
+      "description": "Matched pattern \"keygen\"",
+      "file_sha256": null,
+      "line": 18,
+      "path": "trainer/catalog/README.md",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"keygen\"",
+      "file_sha256": null,
+      "line": 81,
+      "path": "trainer/docs/superpowers/plans/2026-12-09-julias-trainer-mod-loader.md",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"keygen\"",
+      "file_sha256": null,
+      "line": 98,
+      "path": "trainer/docs/superpowers/plans/2026-12-09-julias-trainer-mod-loader.md",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
       "description": "Matched pattern \"crack\"",
       "file_sha256": null,
       "line": 186,
@@ -395,6 +419,30 @@
       "file_sha256": null,
       "line": 530,
       "path": "trainer/launcher/SaveProgressData.cs",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"keygen\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "trainer/tools/CatalogTool.cs",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"keygen\"",
+      "file_sha256": null,
+      "line": 34,
+      "path": "trainer/tools/CatalogTool.cs",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"keygen\"",
+      "file_sha256": null,
+      "line": 72,
+      "path": "trainer/tools/CatalogTool.cs",
       "rule_id": "CIRC-KEYWORD"
     },
     {
@@ -475,6 +523,14 @@
       "file_sha256": "a38b5daa6e50a37558695bae45316833be9200b1363e09296b4fc66ac94854a2",
       "line": null,
       "path": "trainer/LICENSE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "92213e2e2210b5e03b7b210be31d8c1812944613d6b2e66dc5eaf2b89c6a87c7",
+      "line": null,
+      "path": "trainer/tools/rpf9-xbox/LICENSE",
       "rule_id": "VENDOR-LICENSE"
     },
     {
@@ -727,6 +783,14 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 58,
+      "path": "trainer/docs/superpowers/specs/2026-12-09-mod-catalog-design.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
       "line": 7,
@@ -865,7 +929,7 @@
       "category": "keywords",
       "description": "Matched keyword \"legally obtained copy\"",
       "file_sha256": null,
-      "line": 140,
+      "line": 167,
       "path": "trainer/README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -879,7 +943,15 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\" in 1 of the last 54 commit messages (latest 5e2eb5a)",
+      "description": "Matched keyword \"your own dump\"",
+      "file_sha256": null,
+      "line": 17,
+      "path": "trainer/tools/rpf9-xbox/README.md",
+      "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\" in 1 of the last 56 commit messages (latest 5e2eb5a)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -1346,15 +1418,15 @@
   "status": "analyzed",
   "summary": {
     "assets": 46,
-    "circumvention": 2,
+    "circumvention": 8,
     "dmca": 0,
-    "keywords": 217,
+    "keywords": 232,
     "license": 0,
-    "vendor": 10
+    "vendor": 11
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 117
+    "KW-PORTWATCH": 130
   },
   "unavailable_since": null
 }

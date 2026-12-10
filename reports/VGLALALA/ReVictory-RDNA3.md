@@ -1,6 +1,6 @@
 # VGLALALA/ReVictory-RDNA3
 
-Analyzed commit: `9052c60` (2026-12-09) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `d05a2a2` (2026-12-10) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `9052c60` (2026-12-09) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 9 findings |
-| Keyword matches | 18 findings |
+| Keyword matches | 19 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -62,7 +62,7 @@ Analyzed commit: `9052c60` (2026-12-09) · Branch: `main` · Detected license: G
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 16 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 18 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -78,16 +78,18 @@ Analyzed commit: `9052c60` (2026-12-09) · Branch: `main` · Detected license: G
 - `apps/larp/src/host_name.rs`:227 — Matched keyword "leaked"
 - `apps/larp/src/host_name.rs`:240 — Matched keyword "leaked"
 - `apps/larp/src/host_name.rs`:241 — Matched keyword "leaked"
-- `apps/larp/src/run.rs`:680 — Matched keyword "leaked"
-- `crates/larp-gpu/src/queue.rs`:1682 — Matched keyword "leaked"
+- `apps/larp/src/run.rs`:726 — Matched keyword "leaked"
+- `crates/larp-gpu/src/queue.rs`:1686 — Matched keyword "leaked"
 - `crates/larp-loader/src/thunks.rs`:37 — Matched keyword "leaked"
 - `crates/larp-loader/src/thunks.rs`:126 — Matched keyword "leaked"
 - `crates/larp-loader/src/tls.rs`:164 — Matched keyword "leaked"
 - `crates/larp-loader/src/tls.rs`:172 — Matched keyword "leaked"
+- `crates/larp-shader/src/emit/by_hash.rs`:825 — Matched keyword "leaked"
+- `crates/larp-shader/src/emit/by_hash.rs`:829 — Matched keyword "leaked"
 - `docs/asset-policy.md`:6 — Matched keyword "proprietary"
 - `docs/setup-and-quickstart.md`:3 — Matched keyword "proprietary"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 2 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 1 finding
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -95,7 +97,6 @@ Analyzed commit: `9052c60` (2026-12-09) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTA VI" in 1 of the last 100 commit messages (latest 4494143)
 - `apps/larp/src/support/profiles.rs`:38 — Matched keyword "GTA VI"
 
 ---

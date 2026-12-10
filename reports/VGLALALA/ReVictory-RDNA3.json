@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-09T02:06:06+08:00",
-    "sha": "9052c60432da4ba46d40baa0f0c79ef147d8b4c9"
+    "date": "2026-12-10T00:42:42Z",
+    "sha": "d05a2a258b712de0d1f2314e24a5cddd95d2db40"
   },
   "branch": "main",
   "findings": [
@@ -153,7 +153,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 680,
+      "line": 726,
       "path": "apps/larp/src/run.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -161,7 +161,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 1682,
+      "line": 1686,
       "path": "crates/larp-gpu/src/queue.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -199,6 +199,22 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 825,
+      "path": "crates/larp-shader/src/emit/by_hash.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 829,
+      "path": "crates/larp-shader/src/emit/by_hash.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
       "line": 6,
@@ -212,14 +228,6 @@
       "line": 3,
       "path": "docs/setup-and-quickstart.md",
       "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\" in 1 of the last 100 commit messages (latest 4494143)",
-      "file_sha256": null,
-      "line": null,
-      "path": null,
-      "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
@@ -276,7 +284,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 18,
+    "keywords": 19,
     "license": 0,
     "vendor": 9
   },

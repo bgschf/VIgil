@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-08T14:24:47+01:00",
-    "sha": "92e2f33f07bee8cdea04bf3d70dcb55a74034539"
+    "date": "2026-12-09T13:25:56+01:00",
+    "sha": "8a58d63b2cd66435ad793b5ccfa008dedda8e1a0"
   },
   "branch": "main",
   "findings": [
@@ -249,7 +249,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTAVI\"",
       "file_sha256": null,
-      "line": 349,
+      "line": 384,
       "path": "apps/larp/src/play.rs",
       "rule_id": "KW-PORTWATCH"
     },

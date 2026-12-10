@@ -1,6 +1,6 @@
 # ReTerryDavis/ReVIctory
 
-Analyzed commit: `347f058` (2026-12-08) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `dd307da` (2026-12-09) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -109,7 +109,7 @@ Analyzed commit: `347f058` (2026-12-08) · Branch: `main` · Detected license: G
 - `README.md`:691 — Matched keyword "proprietary"
 - `README.md`:696 — Matched keyword "proprietary"
 - `apps/victory/src/phone_yt/icon.rs`:32 — Matched keyword "leaked"
-- `crates/victory-gpu/src/overlay/ui.rs`:8571 — Matched keyword "leaked"
+- `crates/victory-gpu/src/overlay/ui.rs`:8604 — Matched keyword "leaked"
 - `crates/victory-gpu/src/port_descriptors.rs`:169 — Matched keyword "leaked"
 - `crates/victory-gpu/src/port_descriptors.rs`:566 — Matched keyword "leaked"
 - `crates/victory-loader/src/thunks.rs`:37 — Matched keyword "leaked"
@@ -146,8 +146,8 @@ Analyzed commit: `347f058` (2026-12-08) · Branch: `main` · Detected license: G
 - `apps/victory/src/phone_yt/webview.rs`:109 — Matched keyword "GTA VI"
 - `crates/victory-gpu/src/compose.rs`:3 — Matched keyword "Grand Theft Auto"
 - `crates/victory-gpu/src/overlay/modmenu.rs`:403 — Matched keyword "Rockstar"
-- `crates/victory-gpu/src/overlay/modmenu.rs`:771 — Matched keyword "Rockstar"
-- `crates/victory-gpu/src/overlay/modmenu.rs`:1085 — Matched keyword "Rockstar"
+- `crates/victory-gpu/src/overlay/modmenu.rs`:773 — Matched keyword "Rockstar"
+- `crates/victory-gpu/src/overlay/modmenu.rs`:1087 — Matched keyword "Rockstar"
 - `crates/victory-gpu/src/overlay/picker.rs`:3 — Matched keyword "GTA VI"
 - `crates/victory-gpu/src/overlay/ui.rs`:999 — Matched keyword "Vice City"
 - `crates/victory-gpu/src/overlay/ui.rs`:1916 — Matched keyword "GTA VI"
