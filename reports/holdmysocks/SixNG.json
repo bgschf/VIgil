@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-09T23:10:52-05:00",
-    "sha": "5746a55a1f09054f86e2ce1f5e5e1fc31abc250d"
+    "date": "2026-12-10T17:33:24-05:00",
+    "sha": "2d2b4f78e7068d3e1cfdd6d732e8937f0855daf7"
   },
   "branch": "master",
   "findings": [
@@ -291,6 +291,54 @@
       "file_sha256": null,
       "line": 440,
       "path": "crates/sixng-core/src/pedtint.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 639,
+      "path": "crates/sixng-core/src/shops.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 641,
+      "path": "crates/sixng-core/src/shops.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 642,
+      "path": "crates/sixng-core/src/shops.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 779,
+      "path": "crates/sixng-core/src/shops.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 782,
+      "path": "crates/sixng-core/src/shops.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 784,
+      "path": "crates/sixng-core/src/shops.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -673,23 +721,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 7706,
-      "path": "crates/sixng-gui/src/model_view.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 9713,
-      "path": "crates/sixng-gui/src/model_view.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 10121,
+      "line": 8135,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -703,9 +735,25 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 10550,
+      "path": "crates/sixng-gui/src/model_view.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 10571,
+      "path": "crates/sixng-gui/src/model_view.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 19014,
+      "line": 19657,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -804,7 +852,7 @@
     "assets": 0,
     "circumvention": 14,
     "dmca": 0,
-    "keywords": 78,
+    "keywords": 84,
     "license": 0,
     "vendor": 1
   },

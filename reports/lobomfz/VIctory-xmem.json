@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-10T06:07:47+01:00",
-    "sha": "efdee3ad3bfc12b55a064123af17b9910608a50b"
+    "date": "2026-12-11T03:15:32Z",
+    "sha": "8ee35728a6fb9b13e3bd3e45c0861f0ee15a3451"
   },
   "branch": "main",
   "findings": [
@@ -153,7 +153,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 72,
+      "line": 75,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -161,7 +161,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 85,
+      "line": 88,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -185,7 +185,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 325,
+      "line": 395,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -193,7 +193,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 714,
+      "line": 784,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -273,7 +273,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 73,
+      "line": 74,
       "path": "launcher/tests/test_run_conf.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -281,15 +281,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 91,
-      "path": "launcher/tests/test_run_conf.py",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 158,
+      "line": 92,
       "path": "launcher/tests/test_run_conf.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -298,6 +290,46 @@
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 159,
+      "path": "launcher/tests/test_run_conf.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 160,
+      "path": "launcher/tests/test_run_conf.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 196,
+      "path": "launcher/tests/test_run_conf.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 231,
+      "path": "launcher/tests/test_run_conf.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 244,
+      "path": "launcher/tests/test_run_conf.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 305,
       "path": "launcher/tests/test_run_conf.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -356,7 +388,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 33,
+    "keywords": 37,
     "license": 0,
     "vendor": 4
   },

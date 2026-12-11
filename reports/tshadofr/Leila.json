@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-05T00:00:00Z",
-    "sha": "82424d15e4933df258169c953ff1a9598ddd549a"
+    "date": "2026-12-10T22:47:48Z",
+    "sha": "7eff88ea619c6e0ae5ec457a8369a65152a2b578"
   },
   "branch": "main",
   "findings": [
@@ -14,54 +14,6 @@
       "rule_id": "LIC-INFO"
     },
     {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 9,
-      "path": "engine/base-d/THIRD-PARTY-NOTICES.txt",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 3,
-      "path": "engine/base-d/crates/leila-gpu/src/sharpen/NIS_Main.hlsl",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 3,
-      "path": "engine/base-d/crates/leila-gpu/src/sharpen/NIS_Scaler.hlsli",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 7,
-      "path": "engine/base-d/crates/leila-gpu/src/sharpen/cas.hlsl",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
-      "file_sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
-      "line": null,
-      "path": "engine/base-d/LICENSE",
-      "rule_id": "VENDOR-LICENSE"
-    },
-    {
-      "category": "vendor",
-      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
-      "file_sha256": "26c35a6ce9bd1bc506eeeaa12ee6d7a84b905e0cb65412f9fb1b3e7e2e94b35e",
-      "line": null,
-      "path": "engine/base-d/crates/leila-gpu/src/sharpen/LICENSE",
-      "rule_id": "VENDOR-LICENSE"
-    },
-    {
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
@@ -84,134 +36,6 @@
       "line": 671,
       "path": "LICENSE",
       "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 65,
-      "path": "engine/base-d/LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 670,
-      "path": "engine/base-d/LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 671,
-      "path": "engine/base-d/LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 1629,
-      "path": "engine/base-d/apps/leila/src/run.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 18257,
-      "path": "engine/base-d/crates/leila-gpu/src/host.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 314,
-      "path": "engine/base-d/crates/leila-gpu/src/host/sweeper.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 320,
-      "path": "engine/base-d/crates/leila-gpu/src/host/sweeper.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 338,
-      "path": "engine/base-d/crates/leila-gpu/src/host/sweeper.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 375,
-      "path": "engine/base-d/crates/leila-gpu/src/host/sweeper.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 385,
-      "path": "engine/base-d/crates/leila-gpu/src/host/sweeper.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 3687,
-      "path": "engine/base-d/crates/leila-gpu/src/shadow.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 3688,
-      "path": "engine/base-d/crates/leila-gpu/src/shadow.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 3690,
-      "path": "engine/base-d/crates/leila-gpu/src/shadow.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 3691,
-      "path": "engine/base-d/crates/leila-gpu/src/shadow.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"XDK\"",
-      "file_sha256": null,
-      "line": 315,
-      "path": "engine/patches/0002.patch",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"your own dump\"",
-      "file_sha256": null,
-      "line": 1555,
-      "path": "engine/base-d/apps/leila/src/play.rs",
-      "rule_id": "KW-OWNCOPY"
     },
     {
       "category": "keywords",
@@ -249,7 +73,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 437,
+      "line": 498,
       "path": "launcher/src/screens/Settings.tsx",
       "rule_id": "KW-PORTWATCH"
     },
@@ -257,7 +81,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 437,
+      "line": 498,
       "path": "launcher/src/screens/Settings.tsx",
       "rule_id": "KW-PORTWATCH"
     },
@@ -265,7 +89,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Take-Two\"",
       "file_sha256": null,
-      "line": 437,
+      "line": 498,
       "path": "launcher/src/screens/Settings.tsx",
       "rule_id": "KW-PORTWATCH"
     }
@@ -285,12 +109,6 @@
       "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
       "title": "Keyword match (global list)"
     },
-    "KW-OWNCOPY": {
-      "informational": false,
-      "legal_basis": "17 U.S.C. §106 (reproduction and distribution of the game files) and §512(c) notice-and-takedown, as applied by GitHub's DMCA Takedown Policy.",
-      "remediation": "If the project only works with one specific copyrighted game build, documenting where its files come from is commonly reviewed together with the rest of the README.",
-      "title": "Keyword match (supply-your-own-copy instructions)"
-    },
     "KW-PORTWATCH": {
       "informational": false,
       "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
@@ -302,18 +120,6 @@
       "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
       "remediation": null,
       "title": "Detected project license"
-    },
-    "VENDOR-COPYRIGHT": {
-      "informational": false,
-      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
-      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
-      "title": "Copyright notice naming another holder"
-    },
-    "VENDOR-LICENSE": {
-      "informational": false,
-      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
-      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
-      "title": "License file in a subdirectory"
     }
   },
   "schema_version": 2,
@@ -322,9 +128,9 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 26,
+    "keywords": 10,
     "license": 0,
-    "vendor": 6
+    "vendor": 0
   },
   "suppressed": [],
   "truncated": {},
