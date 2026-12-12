@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-11T03:15:32Z",
-    "sha": "8ee35728a6fb9b13e3bd3e45c0861f0ee15a3451"
+    "date": "2026-12-11T22:49:57+01:00",
+    "sha": "fb940ae57d36031be7447fbb34c1a6cfa7e3c5e4"
   },
   "branch": "main",
   "findings": [
@@ -105,8 +105,48 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
+      "line": 1083,
+      "path": "crates/victory-hle/src/modules/xasync.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
       "line": 60,
       "path": "crates/victory-loader/src/keyboard_events.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 41,
+      "path": "crates/victory-loader/src/near.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1154,
+      "path": "crates/victory-loader/src/recording_threads.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 56,
+      "path": "crates/victory-loader/src/replay.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 100,
+      "path": "crates/victory-loader/src/replay.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -185,7 +225,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 395,
+      "line": 450,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -193,7 +233,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 784,
+      "line": 956,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -211,6 +251,14 @@
       "file_sha256": null,
       "line": 3,
       "path": "crates/victory-gpu/src/compose.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 965,
+      "path": "crates/victory-gpu/src/queue.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -233,7 +281,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 211,
+      "line": 216,
       "path": "crates/victory-hle/src/modules/xmem.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -241,7 +289,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 1035,
+      "line": 1054,
       "path": "crates/victory-hle/src/modules/xmem.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -251,6 +299,14 @@
       "file_sha256": null,
       "line": 2,
       "path": "crates/victory-loader/src/frame_rate.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 6348,
+      "path": "docs/ARCHITECTURE-PERF.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -267,6 +323,14 @@
       "file_sha256": null,
       "line": 135,
       "path": "docs/STABILITY-RETROSPECTIVE-STAGES-1-39.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 196,
+      "path": "launcher/tests/test_benchmark.py",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -337,7 +401,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 571,
+      "line": 587,
       "path": "tools/bench-results.sh",
       "rule_id": "KW-PORTWATCH"
     }
@@ -388,7 +452,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 37,
+    "keywords": 45,
     "license": 0,
     "vendor": 4
   },

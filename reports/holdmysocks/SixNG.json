@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-10T17:33:24-05:00",
-    "sha": "2d2b4f78e7068d3e1cfdd6d732e8937f0855daf7"
+    "date": "2026-12-11T15:59:44-05:00",
+    "sha": "ec47169a0d38d965a54b5bd75f4b6c1cb56ee551"
   },
   "branch": "master",
   "findings": [
@@ -721,7 +721,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 8135,
+      "line": 8658,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -729,7 +729,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 10142,
+      "line": 10854,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -737,7 +737,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 10550,
+      "line": 11262,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -745,7 +745,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 10571,
+      "line": 11283,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -753,7 +753,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 19657,
+      "line": 20369,
       "path": "crates/sixng-gui/src/model_view.rs",
       "rule_id": "KW-PORTWATCH"
     },

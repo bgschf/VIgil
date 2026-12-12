@@ -1,6 +1,6 @@
 # holdmysocks/SixNG
 
-Analyzed commit: `2d2b4f7` (2026-12-10) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `ec47169` (2026-12-11) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -160,11 +160,11 @@ Analyzed commit: `2d2b4f7` (2026-12-10) · Branch: `master` · Detected license:
 - `crates/sixng-core/src/vehplates.rs`:104 — Matched keyword "GTA VI"
 - `crates/sixng-gui/src/map3d.rs`:208 — Matched keyword "Rockstar"
 - `crates/sixng-gui/src/map3d.rs`:211 — Matched keyword "Rockstar"
-- `crates/sixng-gui/src/model_view.rs`:8135 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:10142 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:10550 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:10571 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:19657 — Matched keyword "Rockstar"
+- `crates/sixng-gui/src/model_view.rs`:8658 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:10854 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:11262 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:11283 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:20369 — Matched keyword "Rockstar"
 - `crates/sixng-gui/src/pages.rs`:316 — Matched keyword "GTA VI"
 - `crates/sixng-gui/src/render3d.rs`:3763 — Matched keyword "GTA VI"
 - `scripts/blender_helper_constraints.py`:13 — Matched keyword "GTA VI"
