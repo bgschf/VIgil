@@ -6,6 +6,15 @@ repos:
   - repo: 0Arbor0/Arbor-mix
     added: 2026-12-03
     portwatch: lab
+  - repo: 0v3rr/Tequesta
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: a76374915-coder/smoothlarp
+    added: 2026-12-12
+    portwatch: lab
+  - repo: AGVibecoder/Kestrel
+    added: 2026-12-12
+    portwatch: lab
   - repo: Ahmet-Dedeler/awesome-gta6-reverse-engineering
     added: 2026-12-02
     portwatch: tool
@@ -18,45 +27,99 @@ repos:
   - repo: Albotterin/AWC_from_RPF9_Extractor
     added: 2026-12-02
     portwatch: tool
-  - repo: Androtim/MiniVI
-    added: 2026-12-03
+  - repo: Androtim/MiniXS
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: anizz123/Launcher-AnizZ
+    added: 2026-12-12
     portwatch: lab
   - repo: anrq0/SeriesX-Emulator
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: Archivist-Atlas/gta-vi-astral
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: Awakelol/VIvid-8GB
+    added: 2026-12-12
+    portwatch: lab
   - repo: batatinhafcbatatinha-pixel/xseriesrecomp
     added: 2026-12-02
     portwatch: tool
+  - repo: baummarder/xHoly
+    added: 2026-12-12
+    portwatch: effort/watchlist
+  - repo: Blackwall-xs/blackwall-core
+    added: 2026-12-12
+    portwatch: effort/watchlist
+  - repo: bolado-dev/mandy-port
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: bonemeld/El1xr
+    added: 2026-12-12
+    portwatch: effort/tracked
   - repo: brcly/TuxBox
     added: 2026-12-02
     portwatch: effort/watchlist
   - repo: breadbbbb/rpf9-explorer
     added: 2026-12-02
     portwatch: tool
+  - repo: bulkynomad/ScarlettEdge
+    added: 2026-12-12
+    portwatch: effort/tracked
   - repo: ByBogdy/victory-bogdy
     added: 2026-12-03
+    portwatch: lab
+  - repo: bymsec/victory-rx580
+    added: 2026-12-12
     portwatch: lab
   - repo: californiaAlmonds/OpenScarlett
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: CaullenOmdahl/Boxon
+    added: 2026-12-12
+    portwatch: lab
   - repo: composerdemon-design/HITMAN-V7
     added: 2026-12-03
+    portwatch: lab
+  - repo: crossducking/RAZDA4A-XEN
+    added: 2026-12-12
     portwatch: lab
   - repo: Dark3581/AnyBox
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: dasidk/bandaid
+    added: 2026-12-12
+    portwatch: lab
+  - repo: DekompileDisDih/larp-xmem
+    added: 2026-12-12
+    portwatch: lab
+  - repo: DelusionalWizard/DelusionFix
+    added: 2026-12-12
+    portwatch: lab
   - repo: DexNom/VIctory
     added: 2026-12-02
     portwatch: effort/tracked
+  - repo: djesseazy/VIctory-INTEL
+    added: 2026-12-12
+    portwatch: lab
   - repo: edupode/anyxboxseries
     added: 2026-12-02
     portwatch: effort/watchlist
   - repo: eikkapine/victory-amd
     added: 2026-12-03
     portwatch: lab
+  - repo: elgatosr330/gta6-scarlett-research
+    added: 2026-12-12
+    portwatch: tool
+  - repo: EternaPeptix/ink-box
+    added: 2026-12-12
+    portwatch: effort/watchlist
   - repo: ethan00013/keylime
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: extremista13/extreme
+    added: 2026-12-12
+    portwatch: effort/tracked
   - repo: fishingpvalues/gta6-pc-port-hub
     added: 2026-12-02
     portwatch: tool
@@ -69,6 +132,18 @@ repos:
   - repo: fxceless/victory-fork
     added: 2026-12-02
     portwatch: effort/tracked
+  - repo: GeoKuz/victory-amd-xen
+    added: 2026-12-12
+    portwatch: lab
+  - repo: hacktymusprime/ctavi
+    added: 2026-12-12
+    portwatch: lab
+  - repo: hello3928/Project-VI
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: HmzMoha/VIctory-Nvidia-Fire
+    added: 2026-12-12
+    portwatch: lab
   - repo: holdmysocks/SixNG
     added: 2026-12-02
     portwatch: tool
@@ -78,6 +153,18 @@ repos:
   - repo: Hylanderry/DedSec
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: HyperExtendedReality/strata
+    added: 2026-12-12
+    portwatch: effort/watchlist
+  - repo: iamsandakelum/ravana
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: iceboerg00/larp-amd
+    added: 2026-12-12
+    portwatch: lab
+  - repo: ihaterockstargames/sixth-star
+    added: 2026-12-12
+    portwatch: effort/tracked
   - repo: ItsNotRexed/Leonida
     added: 2026-12-02
     portwatch: effort/tracked
@@ -87,30 +174,72 @@ repos:
   - repo: JamesCicada/GTAVI-Recomp
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: Jarvis-69/larp-amd-rx6000-21x9-custom
+    added: 2026-12-12
+    portwatch: lab
+  - repo: Jitheswar/VIspot
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: josebas33223/hoopee-basado-en-victory
+    added: 2026-12-12
+    portwatch: lab
   - repo: JoshRob297/rpf9-research
     added: 2026-12-02
     portwatch: tool
   - repo: JPTuba9/xlaunch-vi
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: JustNowaa/JustCity
+    added: 2026-12-12
+    portwatch: lab
+  - repo: ka1qux/clancy-larp
+    added: 2026-12-12
+    portwatch: lab
   - repo: Kajcsi/G6Recomp
     added: 2026-12-02
     portwatch: effort/watchlist
   - repo: kc01-8/LINUX-NVIDIA-VI
     added: 2026-12-03
     portwatch: lab
+  - repo: KevinPratap/ApexVI
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: Kiloutre/kilo-nvidia
+    added: 2026-12-12
+    portwatch: lab
   - repo: klong4/kuma
     added: 2026-12-03
+    portwatch: lab
+  - repo: Korruptt-cd/K0rruptt
+    added: 2026-12-12
     portwatch: lab
   - repo: kry-vex-gta/XBOX-Inspector
     added: 2026-12-02
     portwatch: tool
+  - repo: larpcity/larp
+    added: 2026-12-12
+    portwatch: lab
+  - repo: lennix1337/butucas-build
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: Leslie-d-a/VIctory-NVIDIA-HWRT
+    added: 2026-12-12
+    portwatch: lab
   - repo: Lesloo/longroad
     added: 2026-12-03
+    portwatch: lab
+  - repo: liam281648-web/GTA-VI-PORT-LATOR
+    added: 2026-12-12
     portwatch: lab
   - repo: Librett0/vice-lens
     added: 2026-12-02
     portwatch: tool
+  - repo: linkoovosh/LinkoArts-build
+    added: 2026-12-12
+    portwatch: lab
+  - repo: Linox-IDK/LNX-xsp
+    added: 2026-12-12
+    portwatch: effort/tracked
   - repo: ljm-233/Xbgtasix
     added: 2026-12-02
     portwatch: effort/watchlist
@@ -120,23 +249,47 @@ repos:
   - repo: LooperSalty/AnyXboxX
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: LovelyCrybaby/thanos-larp
+    added: 2026-12-12
+    portwatch: lab
+  - repo: LowBacon/NonbigR
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: luannzin/port-gellhorn
+    added: 2026-12-12
+    portwatch: effort/tracked
   - repo: luizwidmer/palmetto
     added: 2026-12-02
     portwatch: effort/watchlist
   - repo: lynxnathan/rage-tools-vi
     added: 2026-12-02
     portwatch: tool
+  - repo: MacosPorters/betterxen
+    added: 2026-12-12
+    portwatch: effort/tracked
   - repo: Marvisak/VIctory
     added: 2026-12-02
     portwatch: effort/tracked
   - repo: meetox80/6stars
     added: 2026-12-02
     portwatch: tool
-  - repo: monte-alt/vesper
-    added: 2026-12-03
+  - repo: MiguelSilva34/fatality
+    added: 2026-12-12
+    portwatch: lab
+  - repo: my-git-mirrors/larp-amd-rdna1
+    added: 2026-12-12
     portwatch: lab
   - repo: n-romanovich/NVIctory
     added: 2026-12-03
+    portwatch: effort/tracked
+  - repo: Nesyth/ReVictory-RT
+    added: 2026-12-12
+    portwatch: lab
+  - repo: NexusSAI/S3-VIctoryF
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: niansi12580/kestrel-next
+    added: 2026-12-12
     portwatch: lab
   - repo: nineforge0/forge9
     added: 2026-12-02
@@ -153,9 +306,24 @@ repos:
   - repo: OpenCommunityEdition/OpenScarlett
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: openragee/openrage
+    added: 2026-12-12
+    portwatch: tool
   - repo: p-portela/SCARAB
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: patife99/Orla
+    added: 2026-12-12
+    portwatch: lab
+  - repo: PEVsufferer/ViceMon
+    added: 2026-12-12
+    portwatch: lab
+  - repo: PlutonusDev/OpenEra
+    added: 2026-12-12
+    portwatch: effort/watchlist
+  - repo: Praisser/DarlingLucia
+    added: 2026-12-12
+    portwatch: lab
   - repo: ProhorovIlja/NativeX-Runtime
     added: 2026-12-02
     portwatch: effort/watchlist
@@ -165,8 +333,17 @@ repos:
   - repo: R0Y00/Xbox2Windows
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: ragetools/openrage
+    added: 2026-12-12
+    portwatch: tool
   - repo: realdody/americas-recomp
     added: 2026-12-02
+    portwatch: effort/tracked
+  - repo: recon-zhd0-gh/dingus-schmingus
+    added: 2026-12-12
+    portwatch: effort/tracked
+  - repo: RedLightDOWN/VIvidia
+    added: 2026-12-12
     portwatch: effort/tracked
   - repo: ReTerryDavis/ReVIctory
     added: 2026-12-03
@@ -177,14 +354,26 @@ repos:
   - repo: rpatty-dev/PercyStar
     added: 2026-12-02
     portwatch: tool
+  - repo: rxmanocontact-del/LimberDev-main
+    added: 2026-12-12
+    portwatch: lab
+  - repo: saltdam36/VIctibard
+    added: 2026-12-12
+    portwatch: effort/tracked
   - repo: sammwyy/xvalkyrie
     added: 2026-12-02
     portwatch: effort/watchlist
+  - repo: SandBar-developer/VIctory-SandBar
+    added: 2026-12-12
+    portwatch: lab
   - repo: SentinelInteractive/0x52504639
     added: 2026-12-02
     portwatch: tool
   - repo: Skrills68/Valhalla-xmem
     added: 2026-12-03
+    portwatch: lab
+  - repo: skuza-oss/vodka
+    added: 2026-12-12
     portwatch: lab
   - repo: Slaktarn700/SlaktarnVI
     added: 2026-12-03
@@ -194,6 +383,9 @@ repos:
     portwatch: lab
   - repo: srmooon/sixmoon
     added: 2026-12-03
+    portwatch: lab
+  - repo: srmooon/sixmoon2
+    added: 2026-12-12
     portwatch: lab
   - repo: SSTGxf/ScarlettCompat
     added: 2026-12-02
@@ -207,12 +399,18 @@ repos:
   - repo: sub-north/xbox-hle-lab
     added: 2026-12-02
     portwatch: tool
+  - repo: t11248729-crypto/Port.live
+    added: 2026-12-12
+    portwatch: lab
   - repo: ThatRecompDev/five-star-recomp
     added: 2026-12-02
     portwatch: effort/watchlist
   - repo: TheoBIET/OpenVI
     added: 2026-12-02
     portwatch: tool
+  - repo: Tiny-Lane/boxpcxs
+    added: 2026-12-12
+    portwatch: effort/tracked
   - repo: ToLIManl/VIctory-Hydra
     added: 2026-12-03
     portwatch: lab
@@ -225,9 +423,18 @@ repos:
   - repo: uiliannn/VItoriaBr
     added: 2026-12-02
     portwatch: effort/tracked
+  - repo: VexFlint/Flint-VI
+    added: 2026-12-12
+    portwatch: lab
   - repo: VGLALALA/ReVictory-RDNA3
     added: 2026-12-03
     portwatch: lab
+  - repo: vi-gilante/vigilante
+    added: 2026-12-12
+    portwatch: lab
+  - repo: VictoryX-dev/Revive
+    added: 2026-12-12
+    portwatch: effort/tracked
   - repo: vix0e0e/VIctory-LITE
     added: 2026-12-03
     portwatch: lab
@@ -237,9 +444,21 @@ repos:
   - repo: walkthestars/GTA6-Asset-Info
     added: 2026-12-02
     portwatch: tool
+  - repo: warpGTAIV/VIctory-8GB
+    added: 2026-12-12
+    portwatch: lab
+  - repo: wehatemattia/ProjectMattia
+    added: 2026-12-12
+    portwatch: lab
   - repo: woreksami/ttpf-studio
     added: 2026-12-02
     portwatch: tool
+  - repo: wtalal7025/nocx
+    added: 2026-12-12
+    portwatch: lab
+  - repo: xavisauque1/victory-sauque1
+    added: 2026-12-12
+    portwatch: lab
   - repo: Xayia/VIctory-xmem-cadyx
     added: 2026-12-03
     portwatch: lab
