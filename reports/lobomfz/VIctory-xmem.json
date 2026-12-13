@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-11T22:49:57+01:00",
-    "sha": "fb940ae57d36031be7447fbb34c1a6cfa7e3c5e4"
+    "date": "2026-12-13T06:09:01+01:00",
+    "sha": "508e6954dbc1f46649936d6616ea09ac901de05e"
   },
   "branch": "main",
   "findings": [
@@ -193,7 +193,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 75,
+      "line": 76,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -201,7 +201,7 @@
       "category": "keywords",
       "description": "Matched keyword \"your own dump\"",
       "file_sha256": null,
-      "line": 88,
+      "line": 89,
       "path": "README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -212,6 +212,30 @@
       "line": 7,
       "path": "victory.example.toml",
       "rule_id": "KW-OWNCOPY"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\" in 1 of the last 100 commit messages (latest 273e25d)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 12,
+      "path": ".claude/session-summary.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 661,
+      "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
@@ -233,7 +257,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 956,
+      "line": 978,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -306,6 +330,14 @@
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 6348,
+      "path": "docs/ARCHITECTURE-PERF.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 6638,
       "path": "docs/ARCHITECTURE-PERF.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -399,6 +431,22 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 637,
+      "path": "run.conf.default",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 638,
+      "path": "run.conf.default",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 587,
@@ -452,7 +500,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 45,
+    "keywords": 51,
     "license": 0,
     "vendor": 4
   },

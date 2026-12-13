@@ -1,6 +1,6 @@
 # SSTGxf/ScarlettCompat
 
-Analyzed commit: `b3524e6` (2026-11-26) · Branch: `main` · Detected license: MIT License (MIT)
+Analyzed commit: `65caa85` (2026-12-12) · Branch: `main` · Detected license: MIT License (MIT)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)

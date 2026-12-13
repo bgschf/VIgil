@@ -1,6 +1,6 @@
 # lobomfz/VIctory-xmem
 
-Analyzed commit: `fb940ae` (2026-12-11) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `508e695` (2026-12-13) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `fb940ae` (2026-12-11) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 4 findings |
-| Keyword matches | 45 findings |
+| Keyword matches | 51 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -83,11 +83,11 @@ Analyzed commit: `fb940ae` (2026-12-11) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
-- `README.md`:75 — Matched keyword "your own dump"
-- `README.md`:88 — Matched keyword "your own dump"
+- `README.md`:76 — Matched keyword "your own dump"
+- `README.md`:89 — Matched keyword "your own dump"
 - `victory.example.toml`:7 — Matched keyword "your own dump"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 24 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 30 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -95,9 +95,12 @@ Analyzed commit: `fb940ae` (2026-12-11) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
+- Matched keyword "Vice City" in 1 of the last 100 commit messages (latest 273e25d)
+- `.claude/session-summary.md`:12 — Matched keyword "Vice City"
+- `README.md`:661 — Matched keyword "Vice City"
 - `THIRD-PARTY.md`:34 — Matched keyword "GTA VI"
 - `apps/victory/src/run.rs`:450 — Matched keyword "Grand Theft Auto"
-- `apps/victory/src/run.rs`:956 — Matched keyword "Grand Theft Auto"
+- `apps/victory/src/run.rs`:978 — Matched keyword "Grand Theft Auto"
 - `config/native-keys.default.txt`:1 — Matched keyword "GTA VI"
 - `crates/victory-gpu/src/compose.rs`:3 — Matched keyword "Grand Theft Auto"
 - `crates/victory-gpu/src/queue.rs`:965 — Matched keyword "GTA VI"
@@ -107,6 +110,7 @@ Analyzed commit: `fb940ae` (2026-12-11) · Branch: `main` · Detected license: G
 - `crates/victory-hle/src/modules/xmem.rs`:1054 — Matched keyword "Grand Theft Auto"
 - `crates/victory-loader/src/frame_rate.rs`:2 — Matched keyword "Grand Theft Auto"
 - `docs/ARCHITECTURE-PERF.md`:6348 — Matched keyword "GTA VI"
+- `docs/ARCHITECTURE-PERF.md`:6638 — Matched keyword "Vice City"
 - `docs/INVESTIGATION-MAIN-REGRESSIONS-2026-12-09.md`:230 — Matched keyword "Vice City"
 - `docs/STABILITY-RETROSPECTIVE-STAGES-1-39.md`:135 — Matched keyword "Rockstar"
 - `launcher/tests/test_benchmark.py`:196 — Matched keyword "GTA VI"
@@ -118,6 +122,8 @@ Analyzed commit: `fb940ae` (2026-12-11) · Branch: `main` · Detected license: G
 - `launcher/tests/test_run_conf.py`:231 — Matched keyword "GTA6"
 - `launcher/tests/test_run_conf.py`:244 — Matched keyword "GTA6"
 - `launcher/tests/test_run_conf.py`:305 — Matched keyword "GTA6"
+- `run.conf.default`:637 — Matched keyword "Vice City"
+- `run.conf.default`:638 — Matched keyword "Vice City"
 - `tools/bench-results.sh`:587 — Matched keyword "GTA VI"
 
 ---

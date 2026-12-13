@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-11T13:22:59-05:00",
-    "sha": "ee329d1e262476c2131b9656829f0924500eecbe"
+    "date": "2026-12-12T11:43:28-05:00",
+    "sha": "c99ea2d739daa5455d48577466848c3d7a114983"
   },
   "branch": "main",
   "findings": [
@@ -87,6 +87,14 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"leaked\" in 1 of the last 100 commit messages (latest c99ea2d)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
       "line": 8,
@@ -153,7 +161,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 726,
+      "line": 789,
       "path": "apps/larp/src/run.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -163,6 +171,30 @@
       "file_sha256": null,
       "line": 1686,
       "path": "crates/larp-gpu/src/queue.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 195,
+      "path": "crates/larp-hle/src/modules/dstorage/store.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1681,
+      "path": "crates/larp-hle/src/settings.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1690,
+      "path": "crates/larp-hle/src/settings.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -201,7 +233,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 825,
+      "line": 844,
       "path": "crates/larp-shader/src/emit/by_hash.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -209,8 +241,16 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 829,
+      "line": 848,
       "path": "crates/larp-shader/src/emit/by_hash.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 35,
+      "path": "docs/architecture.md",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -231,10 +271,42 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"GTA6\" in 1 of the last 100 commit messages (latest c99ea2d)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
       "line": 38,
       "path": "apps/larp/src/support/profiles.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 1044,
+      "path": "crates/larp-game/src/prompts/hook.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 51,
+      "path": "crates/larp-hle/src/weather.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 48,
+      "path": "docs/weather.md",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -284,7 +356,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 19,
+    "keywords": 28,
     "license": 0,
     "vendor": 9
   },
