@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-03T12:34:38-05:00",
-    "sha": "a2b368246f4ae32a4ced5b634c87356a5d89ce2b"
+    "date": "2026-12-13T22:30:40-05:00",
+    "sha": "5f883c5046e72bae369210fd5745f2c777bde09f"
   },
   "branch": "main",
   "findings": [
@@ -124,6 +124,54 @@
       "line": 5,
       "path": "gta6x/rpf9_payload.py",
       "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 14,
+      "path": "tests/data/bcpack_synthetic_v1/licenses/THIRD_PARTY_NOTICES.md",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "753344b6ba63f03382ab1d0b6b4b64e1fb5ce0cfb858aee44217e5757cf807b8",
+      "line": null,
+      "path": "tests/data/bcpack_synthetic_v1/LICENSE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "c7963d5f486ca7f94b9141d20a08f0f2ec6f44447ceab499d8adc6ca516cf71e",
+      "line": null,
+      "path": "tests/data/bcpack_synthetic_v1/licenses/LICENSE-APACHE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "42a4bfbfaa721325ce5b6d15aba21a2eea8679f2b320289abe24b55e9df85bf2",
+      "line": null,
+      "path": "tests/data/bcpack_synthetic_v1/licenses/LICENSE-MIT",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "2414c782587f6e96661cb0d19d752432ddecfcc1a221b4cb12bc2253a54dc5ac",
+      "line": null,
+      "path": "tests/data/bcpack_synthetic_v1/licenses/LICENSE-bcdec",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "812bfb4d66a59a2a0000eaf70eb1236eba46a4d0546c20f3d5a3b8ea514cef2c",
+      "line": null,
+      "path": "tests/data/bcpack_synthetic_v1/licenses/LICENSE-gta6x",
+      "rule_id": "VENDOR-LICENSE"
     },
     {
       "category": "keywords",
@@ -249,7 +297,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 450,
+      "line": 471,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -257,7 +305,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 451,
+      "line": 472,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -265,7 +313,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 452,
+      "line": 473,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -552,6 +600,12 @@
       "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
       "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
       "title": "Copyright notice naming another holder"
+    },
+    "VENDOR-LICENSE": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
+      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
+      "title": "License file in a subdirectory"
     }
   },
   "schema_version": 2,
@@ -560,13 +614,13 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 290,
+    "keywords": 295,
     "license": 0,
-    "vendor": 14
+    "vendor": 20
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 240
+    "KW-PORTWATCH": 245
   },
   "unavailable_since": null
 }

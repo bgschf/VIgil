@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-09T13:25:56+01:00",
-    "sha": "8a58d63b2cd66435ad793b5ccfa008dedda8e1a0"
+    "date": "2026-12-14T07:35:03+01:00",
+    "sha": "3a61c34d4b931aa671866f4cb5d6119b18bc04e6"
   },
   "branch": "main",
   "findings": [
@@ -97,6 +97,14 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
+      "line": 9,
+      "path": "CONTRIBUTING.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
       "line": 65,
       "path": "LICENSE",
       "rule_id": "KW-GLOBAL"
@@ -121,8 +129,16 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 113,
+      "line": 117,
       "path": "README.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 25,
+      "path": "SECURITY.md",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -161,7 +177,15 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 1431,
+      "line": 218,
+      "path": "crates/larp-hle/src/modules/dstorage/store.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1443,
       "path": "crates/larp-hle/src/modules/xasync.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -177,7 +201,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 126,
+      "line": 136,
       "path": "crates/larp-loader/src/thunks.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -215,7 +239,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTAVI\" in 1 of the last 100 commit messages (latest efffd3a)",
+      "description": "Matched keyword \"GTAVI\" in 2 of the last 100 commit messages (latest 179d80e)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -225,7 +249,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTAVI\"",
       "file_sha256": null,
-      "line": 133,
+      "line": 138,
       "path": "NOTICE",
       "rule_id": "KW-PORTWATCH"
     },
@@ -233,7 +257,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTAVI\"",
       "file_sha256": null,
-      "line": 144,
+      "line": 162,
       "path": "apps/larp/src/lib.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -249,7 +273,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTAVI\"",
       "file_sha256": null,
-      "line": 384,
+      "line": 426,
       "path": "apps/larp/src/play.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -316,7 +340,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 23,
+    "keywords": 26,
     "license": 0,
     "vendor": 9
   },

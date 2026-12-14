@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-11-28T09:01:44-03:00",
-    "sha": "490358e730bfadce5219bc7e06674e2b1ab828e3"
+    "date": "2026-12-14T03:39:31-03:00",
+    "sha": "c33b35f2581e52f895dfaf97c7dfb537afa064df"
   },
   "branch": "main",
   "findings": [
@@ -15,9 +15,33 @@
     },
     {
       "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
+      "file_sha256": null,
+      "line": null,
+      "path": "handoff/textures/textures-0x2010-shotgun_glass_crack_decals-512.png",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
       "description": "Matched pattern \"denuvo\"",
       "file_sha256": null,
       "line": 9792,
+      "path": "investigation.md",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
+      "file_sha256": null,
+      "line": 12054,
+      "path": "investigation.md",
+      "rule_id": "CIRC-KEYWORD"
+    },
+    {
+      "category": "circumvention",
+      "description": "Matched pattern \"crack\"",
+      "file_sha256": null,
+      "line": 12055,
       "path": "investigation.md",
       "rule_id": "CIRC-KEYWORD"
     },
@@ -31,7 +55,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA6\" in 1 of the last 100 commit messages (latest a2e8ed3)",
+      "description": "Matched keyword \"GTA VI\" in 2 of the last 100 commit messages (latest 807fd25)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -39,17 +63,25 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
+      "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 4,
-      "path": "README.md",
+      "line": 3,
+      "path": "CREDITS.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
+      "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 166,
+      "line": 15,
+      "path": "CREDITS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 3,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -83,6 +115,38 @@
       "file_sha256": null,
       "line": 3,
       "path": "docs/index.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 3,
+      "path": "docs/reference/character-skeleton.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 11,
+      "path": "docs/reference/community-2026-12.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 14,
+      "path": "docs/reference/community-2026-12.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 96,
+      "path": "docs/reference/skinning.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -388,46 +452,6 @@
       "line": 10553,
       "path": "investigation.md",
       "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Rockstar\"",
-      "file_sha256": null,
-      "line": 10555,
-      "path": "investigation.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 10787,
-      "path": "investigation.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 10789,
-      "path": "investigation.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 2,
-      "path": "mkdocs.yml",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 4,
-      "path": "pyproject.toml",
-      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "MIT License (MIT)",
@@ -462,15 +486,15 @@
   "status": "analyzed",
   "summary": {
     "assets": 0,
-    "circumvention": 2,
+    "circumvention": 5,
     "dmca": 0,
-    "keywords": 83,
+    "keywords": 94,
     "license": 0,
     "vendor": 0
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 33
+    "KW-PORTWATCH": 44
   },
   "unavailable_since": null
 }

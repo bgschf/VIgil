@@ -1,6 +1,6 @@
 # Androtim/MiniVI
 
-Analyzed commit: `8a58d63` (2026-12-09) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `3a61c34` (2026-12-14) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `8a58d63` (2026-12-09) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | 9 findings |
-| Keyword matches | 23 findings |
+| Keyword matches | 26 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -62,7 +62,7 @@ Analyzed commit: `8a58d63` (2026-12-09) · Branch: `main` · Detected license: G
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 16 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 19 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -71,17 +71,20 @@ Analyzed commit: `8a58d63` (2026-12-09) · Branch: `main` · Detected license: G
 [About this rule](../../docs/methodology.md#kw-global)
 
 - `.gitignore`:2 — Matched keyword "proprietary"
+- `CONTRIBUTING.md`:9 — Matched keyword "proprietary"
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
-- `README.md`:113 — Matched keyword "proprietary"
+- `README.md`:117 — Matched keyword "proprietary"
+- `SECURITY.md`:25 — Matched keyword "proprietary"
 - `apps/larp/src/host_name.rs`:203 — Matched keyword "leaked"
 - `apps/larp/src/host_name.rs`:227 — Matched keyword "leaked"
 - `apps/larp/src/host_name.rs`:240 — Matched keyword "leaked"
 - `apps/larp/src/host_name.rs`:241 — Matched keyword "leaked"
-- `crates/larp-hle/src/modules/xasync.rs`:1431 — Matched keyword "leaked"
+- `crates/larp-hle/src/modules/dstorage/store.rs`:218 — Matched keyword "leaked"
+- `crates/larp-hle/src/modules/xasync.rs`:1443 — Matched keyword "leaked"
 - `crates/larp-loader/src/thunks.rs`:37 — Matched keyword "leaked"
-- `crates/larp-loader/src/thunks.rs`:126 — Matched keyword "leaked"
+- `crates/larp-loader/src/thunks.rs`:136 — Matched keyword "leaked"
 - `crates/larp-loader/src/tls.rs`:164 — Matched keyword "leaked"
 - `crates/larp-loader/src/tls.rs`:172 — Matched keyword "leaked"
 - `docs/asset-policy.md`:5 — Matched keyword "proprietary"
@@ -95,11 +98,11 @@ Analyzed commit: `8a58d63` (2026-12-09) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- Matched keyword "GTAVI" in 1 of the last 100 commit messages (latest efffd3a)
-- `NOTICE`:133 — Matched keyword "GTAVI"
-- `apps/larp/src/lib.rs`:144 — Matched keyword "GTAVI"
+- Matched keyword "GTAVI" in 2 of the last 100 commit messages (latest 179d80e)
+- `NOTICE`:138 — Matched keyword "GTAVI"
+- `apps/larp/src/lib.rs`:162 — Matched keyword "GTAVI"
 - `apps/larp/src/play.rs`:1 — Matched keyword "GTAVI"
-- `apps/larp/src/play.rs`:384 — Matched keyword "GTAVI"
+- `apps/larp/src/play.rs`:426 — Matched keyword "GTAVI"
 - `xtask/src/policy.rs`:242 — Matched keyword "Rockstar"
 - `xtask/src/policy.rs`:409 — Matched keyword "Rockstar"
 

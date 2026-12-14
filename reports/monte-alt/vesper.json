@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-05T07:54:20Z",
-    "sha": "fa8dd03d72e8bd4fb5c8e6b2f7da4afda6bd9953"
+    "date": "2026-12-14T05:19:01Z",
+    "sha": "52d33426be018d01523018493aace65d245d4ebf"
   },
   "branch": "main",
   "findings": [
@@ -65,7 +65,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 26,
+      "line": 25,
       "path": "README.md",
       "rule_id": "KW-GLOBAL"
     }
