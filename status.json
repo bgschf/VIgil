@@ -1,6 +1,6 @@
 {
   "errors": {},
-  "last_run": "2026-12-14T06:57:08Z",
+  "last_run": "2026-12-15T13:11:45Z",
   "notifications": {},
   "results": {
     "0Arbor0/Arbor-mix": "analyzed",
@@ -8,7 +8,7 @@
     "Ahmet-Dedeler/bcpack-rs": "analyzed",
     "Ahmet-Dedeler/rage9-re": "analyzed",
     "Albotterin/AWC_from_RPF9_Extractor": "analyzed",
-    "Androtim/MiniVI": "analyzed",
+    "Androtim/MiniVI": "unavailable",
     "ByBogdy/victory-bogdy": "analyzed",
     "Dark3581/AnyBox": "analyzed",
     "DexNom/VIctory": "unavailable",

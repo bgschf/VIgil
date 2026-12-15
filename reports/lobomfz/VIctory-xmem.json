@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-13T18:03:22+01:00",
-    "sha": "267a2c308d8af50cf726f8e0c07aa737beaf7df1"
+    "date": "2026-12-15T03:10:17+01:00",
+    "sha": "bc754dff4d369595f692c4fe0380c5d35ffa2bb3"
   },
   "branch": "main",
   "findings": [
@@ -215,6 +215,14 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"GTA6\" in 1 of the last 100 commit messages (latest 5a95bf4)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"Vice City\" in 1 of the last 100 commit messages (latest 273e25d)",
       "file_sha256": null,
       "line": null,
@@ -225,7 +233,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 12,
+      "line": 20,
       "path": ".claude/session-summary.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -249,7 +257,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 450,
+      "line": 449,
       "path": "apps/victory/src/run.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -257,8 +265,104 @@
       "category": "keywords",
       "description": "Matched keyword \"Grand Theft Auto\"",
       "file_sha256": null,
-      "line": 978,
+      "line": 987,
       "path": "apps/victory/src/run.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 470,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 471,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 486,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 511,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 512,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 531,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 534,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 536,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 619,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 807,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 808,
+      "path": "config/mods-catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Vice City\"",
+      "file_sha256": null,
+      "line": 1107,
+      "path": "config/mods-catalog.json",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -369,6 +473,30 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
+      "line": 136,
+      "path": "launcher/tests/test_mods.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 154,
+      "path": "launcher/tests/test_mods.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 160,
+      "path": "launcher/tests/test_mods.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
       "line": 74,
       "path": "launcher/tests/test_run_conf.py",
       "rule_id": "KW-PORTWATCH"
@@ -431,26 +559,58 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Vice City\"",
+      "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 637,
-      "path": "run.conf.default",
+      "line": 470,
+      "path": "launcher/victory_launcher/core/mods_catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 471,
+      "path": "launcher/victory_launcher/core/mods_catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 486,
+      "path": "launcher/victory_launcher/core/mods_catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 511,
+      "path": "launcher/victory_launcher/core/mods_catalog.json",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 512,
+      "path": "launcher/victory_launcher/core/mods_catalog.json",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 638,
-      "path": "run.conf.default",
+      "line": 531,
+      "path": "launcher/victory_launcher/core/mods_catalog.json",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
+      "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 587,
-      "path": "tools/bench-results.sh",
+      "line": 534,
+      "path": "launcher/victory_launcher/core/mods_catalog.json",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -500,11 +660,13 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 51,
+    "keywords": 81,
     "license": 0,
     "vendor": 4
   },
   "suppressed": [],
-  "truncated": {},
+  "truncated": {
+    "KW-PORTWATCH": 10
+  },
   "unavailable_since": null
 }

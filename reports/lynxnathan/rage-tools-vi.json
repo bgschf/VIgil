@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-14T03:39:31-03:00",
-    "sha": "c33b35f2581e52f895dfaf97c7dfb537afa064df"
+    "date": "2026-12-15T06:29:26-03:00",
+    "sha": "afe17e6eeed1fd1f3abf88df59fc75d45205b3b3"
   },
   "branch": "main",
   "findings": [
@@ -55,7 +55,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\" in 2 of the last 100 commit messages (latest 807fd25)",
+      "description": "Matched keyword \"GTA VI\" in 1 of the last 100 commit messages (latest 807fd25)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -488,13 +488,13 @@
     "assets": 0,
     "circumvention": 5,
     "dmca": 0,
-    "keywords": 94,
+    "keywords": 102,
     "license": 0,
     "vendor": 0
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 44
+    "KW-PORTWATCH": 52
   },
   "unavailable_since": null
 }

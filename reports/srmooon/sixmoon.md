@@ -1,6 +1,6 @@
 # srmooon/sixmoon
 
-Analyzed commit: `716a1b9` (2026-12-06) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `8da3c5f` (2026-12-14) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -78,11 +78,11 @@ Analyzed commit: `716a1b9` (2026-12-06) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-owncopy)
 
-- Matched keyword "your own dump" in 1 of the last 75 commit messages (latest ec353e2)
+- Matched keyword "your own dump" in 1 of the last 76 commit messages (latest ec353e2)
 - Matched keyword "your own dump" in repository description
 - `Play-sixmoon.cmd`:9 — Matched keyword "your own dump"
-- `README.md`:3 — Matched keyword "your own dump"
-- `README.md`:129 — Matched keyword "your own dump"
+- `README.md`:15 — Matched keyword "your own dump"
+- `README.md`:141 — Matched keyword "your own dump"
 - `apps/sixmoon/src/play.rs`:1592 — Matched keyword "your own dump"
 - `docs/README-foxhound.md`:8 — Matched keyword "legally obtained copy"
 - `docs/README-foxhound.md`:45 — Matched keyword "your own dump"
