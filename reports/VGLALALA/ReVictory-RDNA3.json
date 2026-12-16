@@ -1,366 +1,43 @@
 {
-  "analyzed_commit": {
-    "date": "2026-12-12T11:43:28-05:00",
-    "sha": "c99ea2d739daa5455d48577466848c3d7a114983"
-  },
-  "branch": "main",
+  "analyzed_commit": null,
+  "branch": null,
   "findings": [
     {
-      "category": "license",
-      "description": "Detected license: GNU General Public License v3.0 (GPL-3.0)",
+      "category": "dmca",
+      "description": "Mentioned in GitHub DMCA notice dated 2026-12-15: https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md",
       "file_sha256": null,
       "line": null,
-      "path": "LICENSE",
-      "rule_id": "LIC-INFO"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 19,
-      "path": "crates/larp-formats/src/texture.rs",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 2,
-      "path": "crates/larp-gpu/d3d12ma/D3D12MemAlloc.cpp",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 2,
-      "path": "crates/larp-gpu/d3d12ma/D3D12MemAlloc.h",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 3,
-      "path": "crates/larp-gpu/src/nis/NIS_Main.hlsl",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 3,
-      "path": "crates/larp-gpu/src/nis/NIS_Scaler.h",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 4,
-      "path": "crates/larp-shader/src/gfx10/opcodes.rs",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
-      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
-      "file_sha256": "5478a2f36b736e13dd3250b9c71a4ab521bc327fb9d112a92c647bf3e69ddb68",
-      "line": null,
-      "path": "crates/larp-gpu/d3d12ma/LICENSE.txt",
-      "rule_id": "VENDOR-LICENSE"
-    },
-    {
-      "category": "vendor",
-      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
-      "file_sha256": "7af18e6093af41d516228ffd65e782859bf2918931d8c3670c7ba8b74afa8288",
-      "line": null,
-      "path": "crates/larp-gpu/d3d12ma/NOTICES.txt",
-      "rule_id": "VENDOR-LICENSE"
-    },
-    {
-      "category": "vendor",
-      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
-      "file_sha256": "62207f1c0fae72800ea7d28ee108e7dbeb852dde20b00c70fc7b0d235e19e46d",
-      "line": null,
-      "path": "crates/larp-gpu/src/nis/LICENSE.txt",
-      "rule_id": "VENDOR-LICENSE"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\" in 1 of the last 100 commit messages (latest c99ea2d)",
-      "file_sha256": null,
-      "line": null,
-      "path": null,
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 8,
-      "path": "AGENTS.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 65,
-      "path": "LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 670,
-      "path": "LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 671,
-      "path": "LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 203,
-      "path": "apps/larp/src/host_name.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 227,
-      "path": "apps/larp/src/host_name.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 240,
-      "path": "apps/larp/src/host_name.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 241,
-      "path": "apps/larp/src/host_name.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 789,
-      "path": "apps/larp/src/run.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 1686,
-      "path": "crates/larp-gpu/src/queue.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 195,
-      "path": "crates/larp-hle/src/modules/dstorage/store.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 1681,
-      "path": "crates/larp-hle/src/settings.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 1690,
-      "path": "crates/larp-hle/src/settings.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 37,
-      "path": "crates/larp-loader/src/thunks.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 126,
-      "path": "crates/larp-loader/src/thunks.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 164,
-      "path": "crates/larp-loader/src/tls.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 172,
-      "path": "crates/larp-loader/src/tls.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 844,
-      "path": "crates/larp-shader/src/emit/by_hash.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"leaked\"",
-      "file_sha256": null,
-      "line": 848,
-      "path": "crates/larp-shader/src/emit/by_hash.rs",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 35,
-      "path": "docs/architecture.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 6,
-      "path": "docs/asset-policy.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 3,
-      "path": "docs/setup-and-quickstart.md",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\" in 1 of the last 100 commit messages (latest c99ea2d)",
-      "file_sha256": null,
-      "line": null,
-      "path": null,
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
-      "line": 38,
-      "path": "apps/larp/src/support/profiles.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Rockstar\"",
-      "file_sha256": null,
-      "line": 1044,
-      "path": "crates/larp-game/src/prompts/hook.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 51,
-      "path": "crates/larp-hle/src/weather.rs",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 48,
-      "path": "docs/weather.md",
-      "rule_id": "KW-PORTWATCH"
+      "path": "2026/12/2026-12-15-take-two.md",
+      "rule_id": "DMCA-REPO"
     }
   ],
-  "license": "GNU General Public License v3.0 (GPL-3.0)",
+  "license": null,
   "not_evaluated": [
     "Copied snippets",
     "Dependency licenses",
     "Subjective analysis (fair use, etc.)"
   ],
-  "reason": null,
+  "reason": "repository not found or not public",
   "repo": "VGLALALA/ReVictory-RDNA3",
   "rules": {
-    "KW-GLOBAL": {
+    "DMCA-REPO": {
       "informational": false,
-      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
-      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
-      "title": "Keyword match (global list)"
-    },
-    "KW-PORTWATCH": {
-      "informational": false,
-      "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
-      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
-      "title": "Keyword match (game and publisher names)"
-    },
-    "LIC-INFO": {
-      "informational": true,
-      "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
-      "remediation": null,
-      "title": "Detected project license"
-    },
-    "VENDOR-COPYRIGHT": {
-      "informational": false,
-      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
-      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
-      "title": "Copyright notice naming another holder"
-    },
-    "VENDOR-LICENSE": {
-      "informational": false,
-      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
-      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
-      "title": "License file in a subdirectory"
+      "legal_basis": "17 U.S.C. §512(c) sets out the notice-and-takedown process service providers such as GitHub follow; §512(g) provides for counter-notices. GitHub applies it through its DMCA Takedown Policy.",
+      "remediation": "If the notice applies to current content, GitHub's process allows removing the identified material or, if the notice is believed mistaken, filing a counter-notice under §512(g).",
+      "title": "Repository mentioned in a DMCA notice"
     }
   },
   "schema_version": 2,
-  "status": "analyzed",
+  "status": "unavailable",
   "summary": {
     "assets": 0,
     "circumvention": 0,
-    "dmca": 0,
-    "keywords": 28,
+    "dmca": 1,
+    "keywords": 0,
     "license": 0,
-    "vendor": 9
+    "vendor": 0
   },
   "suppressed": [],
   "truncated": {},
-  "unavailable_since": null
+  "unavailable_since": "2026-12-16"
 }

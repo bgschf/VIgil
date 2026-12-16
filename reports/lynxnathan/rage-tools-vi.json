@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-15T06:29:26-03:00",
-    "sha": "afe17e6eeed1fd1f3abf88df59fc75d45205b3b3"
+    "date": "2026-12-16T04:46:54-03:00",
+    "sha": "20dc6ab9e7464b2d9bdabd07c3b47ff0bcfc8642"
   },
   "branch": "main",
   "findings": [
@@ -55,14 +55,6 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\" in 1 of the last 100 commit messages (latest 807fd25)",
-      "file_sha256": null,
-      "line": null,
-      "path": null,
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
       "line": 3,
@@ -83,6 +75,14 @@
       "file_sha256": null,
       "line": 3,
       "path": "README.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 128,
+      "path": "docs/MODTOOL.md",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -145,14 +145,6 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 96,
-      "path": "docs/reference/skinning.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA VI\"",
-      "file_sha256": null,
       "line": 33,
       "path": "docs/reference/tools.md",
       "rule_id": "KW-PORTWATCH"
@@ -169,7 +161,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 64,
+      "line": 67,
       "path": "docs/reference/tools.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -452,6 +444,14 @@
       "line": 10553,
       "path": "investigation.md",
       "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 10555,
+      "path": "investigation.md",
+      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "MIT License (MIT)",
@@ -488,13 +488,13 @@
     "assets": 0,
     "circumvention": 5,
     "dmca": 0,
-    "keywords": 102,
+    "keywords": 116,
     "license": 0,
     "vendor": 0
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 52
+    "KW-PORTWATCH": 66
   },
   "unavailable_since": null
 }

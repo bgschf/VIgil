@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-15T02:36:30Z",
-    "sha": "690f7adf2e1ed15433b9c32452437c53123a72a8"
+    "date": "2026-12-15T23:46:32Z",
+    "sha": "d00fe53d67c7b8533f578559948d95f243d35e1b"
   },
   "branch": "main",
   "findings": [
@@ -479,6 +479,14 @@
     },
     {
       "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 3,
+      "path": "trainer/FlyingCars-LICENSE.txt",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
       "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
       "file_sha256": "422bb8486cf2924ca0d82be872afabb4a71bc9058120dac554e6bb9ed25f58bb",
       "line": null,
@@ -929,7 +937,7 @@
       "category": "keywords",
       "description": "Matched keyword \"legally obtained copy\"",
       "file_sha256": null,
-      "line": 167,
+      "line": 184,
       "path": "trainer/README.md",
       "rule_id": "KW-OWNCOPY"
     },
@@ -951,7 +959,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"GTA VI\" in 1 of the last 62 commit messages (latest 5e2eb5a)",
+      "description": "Matched keyword \"GTA VI\" in 1 of the last 63 commit messages (latest 5e2eb5a)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -1420,13 +1428,13 @@
     "assets": 46,
     "circumvention": 8,
     "dmca": 0,
-    "keywords": 234,
+    "keywords": 242,
     "license": 0,
-    "vendor": 11
+    "vendor": 12
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 132
+    "KW-PORTWATCH": 140
   },
   "unavailable_since": null
 }

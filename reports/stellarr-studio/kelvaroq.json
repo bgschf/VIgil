@@ -9,6 +9,14 @@
       "line": null,
       "path": "2026/12/2026-12-03-take-two.md",
       "rule_id": "DMCA-REPO"
+    },
+    {
+      "category": "dmca",
+      "description": "Mentioned in GitHub DMCA notice dated 2026-12-15: https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md",
+      "file_sha256": null,
+      "line": null,
+      "path": "2026/12/2026-12-15-take-two.md",
+      "rule_id": "DMCA-REPO"
     }
   ],
   "license": null,
@@ -32,7 +40,7 @@
   "summary": {
     "assets": 0,
     "circumvention": 0,
-    "dmca": 1,
+    "dmca": 2,
     "keywords": 0,
     "license": 0,
     "vendor": 0

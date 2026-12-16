@@ -1,6 +1,6 @@
 # holdmysocks/SixNG
 
-Analyzed commit: `e78164c` (2026-12-12) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `5b50f8b` (2026-12-15) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -41,8 +41,8 @@ Analyzed commit: `e78164c` (2026-12-12) · Branch: `master` · Detected license:
 
 [About this rule](../../docs/methodology.md#circ-keyword)
 
-- `crates/sixng-core/src/export.rs`:2589 — Matched pattern "crack"
-- `crates/sixng-core/src/export.rs`:2599 — Matched pattern "crack"
+- `crates/sixng-core/src/export.rs`:2736 — Matched pattern "crack"
+- `crates/sixng-core/src/export.rs`:2746 — Matched pattern "crack"
 - `crates/sixng-core/src/material.rs`:49 — Matched pattern "crack"
 - `crates/sixng-core/src/material.rs`:393 — Matched pattern "crack"
 - `crates/sixng-core/src/material.rs`:394 — Matched pattern "crack"
@@ -86,9 +86,9 @@ Analyzed commit: `e78164c` (2026-12-12) · Branch: `master` · Detected license:
 - `crates/sixng-core/src/fabric.rs`:443 — Matched keyword "leaked"
 - `crates/sixng-core/src/fabric.rs`:444 — Matched keyword "leaked"
 - `crates/sixng-core/src/fabric.rs`:445 — Matched keyword "leaked"
-- `crates/sixng-core/src/fabric.rs`:1928 — Matched keyword "leaked"
-- `crates/sixng-core/src/fabric.rs`:1929 — Matched keyword "leaked"
-- `crates/sixng-core/src/fabric.rs`:1930 — Matched keyword "leaked"
+- `crates/sixng-core/src/fabric.rs`:1971 — Matched keyword "leaked"
+- `crates/sixng-core/src/fabric.rs`:1972 — Matched keyword "leaked"
+- `crates/sixng-core/src/fabric.rs`:1973 — Matched keyword "leaked"
 - `crates/sixng-core/src/hairlink.rs`:257 — Matched keyword "leaked"
 - `crates/sixng-core/src/hairlink.rs`:258 — Matched keyword "leaked"
 - `crates/sixng-core/src/hairlink.rs`:259 — Matched keyword "leaked"
@@ -98,12 +98,12 @@ Analyzed commit: `e78164c` (2026-12-12) · Branch: `master` · Detected license:
 - `crates/sixng-core/src/pedtint.rs`:438 — Matched keyword "leaked"
 - `crates/sixng-core/src/pedtint.rs`:439 — Matched keyword "leaked"
 - `crates/sixng-core/src/pedtint.rs`:440 — Matched keyword "leaked"
-- `crates/sixng-core/src/shops.rs`:639 — Matched keyword "leaked"
-- `crates/sixng-core/src/shops.rs`:641 — Matched keyword "leaked"
-- `crates/sixng-core/src/shops.rs`:642 — Matched keyword "leaked"
-- `crates/sixng-core/src/shops.rs`:779 — Matched keyword "leaked"
-- `crates/sixng-core/src/shops.rs`:782 — Matched keyword "leaked"
-- `crates/sixng-core/src/shops.rs`:784 — Matched keyword "leaked"
+- `crates/sixng-core/src/shops.rs`:813 — Matched keyword "leaked"
+- `crates/sixng-core/src/shops.rs`:815 — Matched keyword "leaked"
+- `crates/sixng-core/src/shops.rs`:816 — Matched keyword "leaked"
+- `crates/sixng-core/src/shops.rs`:953 — Matched keyword "leaked"
+- `crates/sixng-core/src/shops.rs`:956 — Matched keyword "leaked"
+- `crates/sixng-core/src/shops.rs`:958 — Matched keyword "leaked"
 - `crates/sixng-core/src/skinoverlay.rs`:449 — Matched keyword "leaked"
 - `crates/sixng-core/src/skinoverlay.rs`:450 — Matched keyword "leaked"
 - `crates/sixng-core/src/skinoverlay.rs`:451 — Matched keyword "leaked"
@@ -133,9 +133,9 @@ Analyzed commit: `e78164c` (2026-12-12) · Branch: `master` · Detected license:
 - `THIRD_PARTY_NOTICES.md`:184 — Matched keyword "GTA6"
 - `assets/logo/sixng_banner.svg`:28 — Matched keyword "GTA VI"
 - `crates/sixng-cli/src/main.rs`:19 — Matched keyword "GTA VI"
-- `crates/sixng-cli/src/main.rs`:1288 — Matched keyword "GTA VI"
-- `crates/sixng-cli/src/main.rs`:1677 — Matched keyword "GTA6"
-- `crates/sixng-cli/src/main.rs`:2218 — Matched keyword "GTA VI"
+- `crates/sixng-cli/src/main.rs`:1313 — Matched keyword "GTA VI"
+- `crates/sixng-cli/src/main.rs`:1702 — Matched keyword "GTA6"
+- `crates/sixng-cli/src/main.rs`:2258 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/carparks.rs`:4 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/elevators.rs`:4 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/enum_values.txt`:6 — Matched keyword "GTA6"
@@ -160,12 +160,12 @@ Analyzed commit: `e78164c` (2026-12-12) · Branch: `master` · Detected license:
 - `crates/sixng-core/src/vehplates.rs`:104 — Matched keyword "GTA VI"
 - `crates/sixng-gui/src/map3d.rs`:208 — Matched keyword "Rockstar"
 - `crates/sixng-gui/src/map3d.rs`:211 — Matched keyword "Rockstar"
-- `crates/sixng-gui/src/model_view.rs`:8658 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:10854 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:11262 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:11283 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:20369 — Matched keyword "Rockstar"
-- `crates/sixng-gui/src/pages.rs`:316 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:8856 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:11053 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:11461 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:11482 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:20804 — Matched keyword "Rockstar"
+- `crates/sixng-gui/src/pages.rs`:322 — Matched keyword "GTA VI"
 - `crates/sixng-gui/src/render3d.rs`:3763 — Matched keyword "GTA VI"
 - `scripts/blender_helper_constraints.py`:13 — Matched keyword "GTA VI"
 - `scripts/blender_rigify.py`:168 — Matched keyword "GTA VI"

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-13T22:30:40-05:00",
-    "sha": "5f883c5046e72bae369210fd5745f2c777bde09f"
+    "date": "2026-12-15T19:48:59-05:00",
+    "sha": "bbe8d5b0e1ada51b22ede2f40f6fee2048052f70"
   },
   "branch": "main",
   "findings": [
@@ -172,6 +172,14 @@
       "line": null,
       "path": "tests/data/bcpack_synthetic_v1/licenses/LICENSE-gta6x",
       "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\" in 1 of the last 1 commit messages (latest bbe8d5b)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
@@ -361,7 +369,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 6927,
+      "line": 6925,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -369,7 +377,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 7151,
+      "line": 7149,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -377,7 +385,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 7177,
+      "line": 7175,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -385,7 +393,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 7185,
+      "line": 7183,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -393,7 +401,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 7188,
+      "line": 7186,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -401,7 +409,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 7268,
+      "line": 7266,
       "path": "gta6x/cli.py",
       "rule_id": "KW-PORTWATCH"
     },
@@ -564,14 +572,6 @@
       "line": 36621,
       "path": "gta6x/data/radio_catalog.json",
       "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Vice City\"",
-      "file_sha256": null,
-      "line": 37145,
-      "path": "gta6x/data/radio_catalog.json",
-      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "MIT License (MIT)",
@@ -614,13 +614,13 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 295,
+    "keywords": 296,
     "license": 0,
     "vendor": 20
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 245
+    "KW-PORTWATCH": 246
   },
   "unavailable_since": null
 }
