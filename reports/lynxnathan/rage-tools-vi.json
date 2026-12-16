@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-16T04:46:54-03:00",
-    "sha": "20dc6ab9e7464b2d9bdabd07c3b47ff0bcfc8642"
+    "date": "2026-12-16T19:59:01-03:00",
+    "sha": "97766642efd806f4cd422321a20e2cf323332073"
   },
   "branch": "main",
   "findings": [
@@ -54,6 +54,62 @@
       "rule_id": "CIRC-KEYWORD"
     },
     {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 3,
+      "path": "tools/vendor/three/three.module.min.js",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "296b18b04b0fe9d7484caa02e68b1d29544713d2bea62617887931965bb1703a",
+      "line": null,
+      "path": "tools/vendor/fsr/LICENSE.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "4c40a1ef62450b857c3b2aaf294936304cd552d965fbcd9d32d4c5bcf4ba4454",
+      "line": null,
+      "path": "tools/vendor/three/LICENSE",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\" in 1 of the last 100 commit messages (latest f1459cb)",
+      "file_sha256": null,
+      "line": null,
+      "path": null,
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 15476,
+      "path": "investigation.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 15479,
+      "path": "investigation.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 650,
+      "path": "plan.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
@@ -73,6 +129,22 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
+      "line": 25,
+      "path": "CREDITS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Rockstar\"",
+      "file_sha256": null,
+      "line": 25,
+      "path": "CREDITS.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
       "line": 3,
       "path": "README.md",
       "rule_id": "KW-PORTWATCH"
@@ -81,7 +153,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 128,
+      "line": 260,
       "path": "docs/MODTOOL.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -145,7 +217,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 33,
+      "line": 34,
       "path": "docs/reference/tools.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -153,7 +225,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 35,
+      "line": 36,
       "path": "docs/reference/tools.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -161,7 +233,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 67,
+      "line": 69,
       "path": "docs/reference/tools.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -436,22 +508,6 @@
       "line": 10317,
       "path": "investigation.md",
       "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA 6\"",
-      "file_sha256": null,
-      "line": 10553,
-      "path": "investigation.md",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Rockstar\"",
-      "file_sha256": null,
-      "line": 10555,
-      "path": "investigation.md",
-      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "MIT License (MIT)",
@@ -469,6 +525,12 @@
       "remediation": "If the code or text is designed to bypass a technological protection measure, maintainers commonly remove it from the repository and from its git history.",
       "title": "Circumvention-related term or key format"
     },
+    "KW-GLOBAL": {
+      "informational": false,
+      "legal_basis": "No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.",
+      "remediation": "If the referenced material belongs to someone else, confirm that it is distributed with permission.",
+      "title": "Keyword match (global list)"
+    },
     "KW-PORTWATCH": {
       "informational": false,
       "legal_basis": "17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.",
@@ -480,6 +542,18 @@
       "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
       "remediation": null,
       "title": "Detected project license"
+    },
+    "VENDOR-COPYRIGHT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
+      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
+      "title": "Copyright notice naming another holder"
+    },
+    "VENDOR-LICENSE": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
+      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
+      "title": "License file in a subdirectory"
     }
   },
   "schema_version": 2,
@@ -488,13 +562,13 @@
     "assets": 0,
     "circumvention": 5,
     "dmca": 0,
-    "keywords": 116,
+    "keywords": 124,
     "license": 0,
-    "vendor": 0
+    "vendor": 3
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 66
+    "KW-PORTWATCH": 70
   },
   "unavailable_since": null
 }

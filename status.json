@@ -1,6 +1,6 @@
 {
   "errors": {},
-  "last_run": "2026-12-16T07:52:39Z",
+  "last_run": "2026-12-16T23:21:01Z",
   "notifications": {},
   "results": {
     "0Arbor0/Arbor-mix": "analyzed",
@@ -40,7 +40,7 @@
     "ToLIManl/VIctory-Hydra": "analyzed",
     "VGLALALA/ReVictory-RDNA3": "unavailable",
     "Xayia/VIctory-xmem-cadyx": "unavailable",
-    "Zetsukae/Northstar": "analyzed",
+    "Zetsukae/Northstar": "unavailable",
     "Zettrox/ztrx": "unavailable",
     "anrq0/SeriesX-Emulator": "unavailable",
     "batatinhafcbatatinha-pixel/xseriesrecomp": "unavailable",
