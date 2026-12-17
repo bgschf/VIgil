@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-16T08:52:23-05:00",
-    "sha": "eac47484640057c992d0f85a1486a547f903c3d0"
+    "date": "2026-12-16T21:51:45-05:00",
+    "sha": "229137ceaa959286837d65ea2f667b67fe1de2e5"
   },
   "branch": "master",
   "findings": [
@@ -345,7 +345,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 449,
+      "line": 456,
       "path": "crates/sixng-core/src/skinoverlay.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -353,7 +353,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 450,
+      "line": 457,
       "path": "crates/sixng-core/src/skinoverlay.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -361,7 +361,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 451,
+      "line": 458,
       "path": "crates/sixng-core/src/skinoverlay.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -369,7 +369,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 550,
+      "line": 557,
       "path": "crates/sixng-core/src/skinoverlay.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -377,7 +377,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 551,
+      "line": 558,
       "path": "crates/sixng-core/src/skinoverlay.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -385,7 +385,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 552,
+      "line": 559,
       "path": "crates/sixng-core/src/skinoverlay.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -521,7 +521,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 2258,
+      "line": 2275,
       "path": "crates/sixng-cli/src/main.rs",
       "rule_id": "KW-PORTWATCH"
     },

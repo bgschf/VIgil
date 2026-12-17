@@ -1,6 +1,6 @@
 # holdmysocks/SixNG
 
-Analyzed commit: `eac4748` (2026-12-16) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `229137c` (2026-12-16) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -104,12 +104,12 @@ Analyzed commit: `eac4748` (2026-12-16) · Branch: `master` · Detected license:
 - `crates/sixng-core/src/shops.rs`:1040 — Matched keyword "leaked"
 - `crates/sixng-core/src/shops.rs`:1043 — Matched keyword "leaked"
 - `crates/sixng-core/src/shops.rs`:1045 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:449 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:450 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:451 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:550 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:551 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:552 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:456 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:457 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:458 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:557 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:558 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:559 — Matched keyword "leaked"
 - `crates/sixng-core/src/ttpf.rs`:554 — Matched keyword "leaked"
 - `crates/sixng-core/src/ttpf.rs`:555 — Matched keyword "leaked"
 - `crates/sixng-core/src/ttpf.rs`:556 — Matched keyword "leaked"
@@ -135,7 +135,7 @@ Analyzed commit: `eac4748` (2026-12-16) · Branch: `master` · Detected license:
 - `crates/sixng-cli/src/main.rs`:19 — Matched keyword "GTA VI"
 - `crates/sixng-cli/src/main.rs`:1313 — Matched keyword "GTA VI"
 - `crates/sixng-cli/src/main.rs`:1702 — Matched keyword "GTA6"
-- `crates/sixng-cli/src/main.rs`:2258 — Matched keyword "GTA VI"
+- `crates/sixng-cli/src/main.rs`:2275 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/carparks.rs`:4 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/elevators.rs`:4 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/enum_values.txt`:6 — Matched keyword "GTA6"
