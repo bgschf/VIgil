@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-08T23:26:21-06:00",
-    "sha": "122b0f95b8440cf6d05d976fd59e83522a110cab"
+    "date": "2026-12-20T22:56:44-06:00",
+    "sha": "55a4403c0d1bdf2509b5ef884147aea926cbf04f"
   },
   "branch": "main",
   "findings": [
@@ -15,7 +15,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"leaked\" in 1 of the last 54 commit messages (latest 1bcdd4d)",
+      "description": "Matched keyword \"leaked\" in 1 of the last 60 commit messages (latest 1bcdd4d)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -97,6 +97,22 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
+      "line": 5,
+      "path": "docs/TEXTURES.es.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 5,
+      "path": "docs/TEXTURES.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
       "line": 2,
       "path": "tools/resolve_path.py",
       "rule_id": "KW-PORTWATCH"
@@ -107,6 +123,22 @@
       "file_sha256": null,
       "line": 2,
       "path": "tools/rpf9.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 4,
+      "path": "tools/ttpf.py",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA VI\"",
+      "file_sha256": null,
+      "line": 729,
+      "path": "tools/ttpf.py",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -144,7 +176,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 12,
+    "keywords": 16,
     "license": 0,
     "vendor": 0
   },

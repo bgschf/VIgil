@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-20T16:48:11Z",
-    "sha": "3e84494380bc8f33af4d73015229cae47dab0a5c"
+    "date": "2026-12-21T21:36:12Z",
+    "sha": "ea17158b8357a7c76a7dcace14fd84cd91b826ae"
   },
   "branch": "main",
   "findings": [
@@ -155,6 +155,14 @@
       "file_sha256": null,
       "line": 1,
       "path": "crates/larp-overlay/assets/OFL.txt",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 5,
+      "path": "crates/larp-shader/src/emit/by_hash/wide_tiles.rs",
       "rule_id": "VENDOR-COPYRIGHT"
     },
     {
@@ -495,14 +503,6 @@
     },
     {
       "category": "vendor",
-      "description": "Copyright notice naming a holder other than the repository owner",
-      "file_sha256": null,
-      "line": 1,
-      "path": "third-party/opus-1.5.2/celt/arm/pitch_arm.h",
-      "rule_id": "VENDOR-COPYRIGHT"
-    },
-    {
-      "category": "vendor",
       "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
       "file_sha256": "5478a2f36b736e13dd3250b9c71a4ab521bc327fb9d112a92c647bf3e69ddb68",
       "line": null,
@@ -561,7 +561,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 136,
+      "line": 195,
       "path": "CHANGELOG.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -569,7 +569,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 934,
+      "line": 993,
       "path": "CHANGELOG.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -577,7 +577,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 1041,
+      "line": 1100,
       "path": "CHANGELOG.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -625,7 +625,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 270,
+      "line": 272,
       "path": "apps/larp/src/subrender.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -633,7 +633,15 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 4407,
+      "line": 274,
+      "path": "crates/larp-gpu/src/allocators.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 4472,
       "path": "crates/larp-gpu/src/descriptor/stage.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -641,7 +649,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 4413,
+      "line": 4478,
       "path": "crates/larp-gpu/src/descriptor/stage.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -659,6 +667,166 @@
       "file_sha256": null,
       "line": 525,
       "path": "crates/larp-gpu/src/framewarp/camera_tests.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8145,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8171,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8208,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8209,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8222,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8223,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8234,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8235,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8258,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8259,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8288,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8289,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 8302,
+      "path": "crates/larp-gpu/src/host.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7164,
+      "path": "crates/larp-gpu/src/list/thin.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7169,
+      "path": "crates/larp-gpu/src/list/thin.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7259,
+      "path": "crates/larp-gpu/src/list/thin.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7364,
+      "path": "crates/larp-gpu/src/list/thin.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7380,
+      "path": "crates/larp-gpu/src/list/thin.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7396,
+      "path": "crates/larp-gpu/src/list/thin.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 7901,
+      "path": "crates/larp-gpu/src/list/thin.rs",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -703,9 +871,33 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 30,
+      "path": "launcher/src-tauri/src/platform/linux/desktop.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 80,
+      "path": "linux/README.md",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"proprietary\"",
+      "file_sha256": null,
+      "line": 486,
+      "path": "site/index.html",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 837,
+      "line": 896,
       "path": "CHANGELOG.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -713,7 +905,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 845,
+      "line": 904,
       "path": "CHANGELOG.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -761,7 +953,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 321,
+      "line": 330,
       "path": "crates/larp-hle/src/native_actions.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -777,7 +969,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA VI\"",
       "file_sha256": null,
-      "line": 477,
+      "line": 489,
       "path": "crates/larp-hle/src/vehicle.rs",
       "rule_id": "KW-PORTWATCH"
     },
@@ -825,7 +1017,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 344,
+      "line": 350,
       "path": "launcher/src/controls.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -833,7 +1025,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1580,
+      "line": 1653,
       "path": "launcher/src/locales/ar.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -841,7 +1033,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1580,
+      "line": 1653,
       "path": "launcher/src/locales/de.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -849,7 +1041,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1580,
+      "line": 1653,
       "path": "launcher/src/locales/es.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -857,7 +1049,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1795,
+      "line": 1868,
       "path": "launcher/src/locales/fr.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -865,7 +1057,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1580,
+      "line": 1653,
       "path": "launcher/src/locales/it.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -873,7 +1065,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1514,
+      "line": 1587,
       "path": "launcher/src/locales/ja.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -881,7 +1073,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1776,
+      "line": 1849,
       "path": "launcher/src/locales/ko.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -889,7 +1081,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1580,
+      "line": 1653,
       "path": "launcher/src/locales/pl.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -897,7 +1089,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1580,
+      "line": 1653,
       "path": "launcher/src/locales/pt-BR.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -905,7 +1097,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1812,
+      "line": 1885,
       "path": "launcher/src/locales/ru.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -913,7 +1105,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1580,
+      "line": 1653,
       "path": "launcher/src/locales/tr.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -921,7 +1113,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1762,
+      "line": 1835,
       "path": "launcher/src/locales/zh-CN.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -929,7 +1121,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 1793,
+      "line": 1866,
       "path": "launcher/src/locales/zh-TW.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -937,7 +1129,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 240,
+      "line": 259,
       "path": "launcher/src/pages/settings/copy.ts",
       "rule_id": "KW-PORTWATCH"
     },
@@ -955,6 +1147,14 @@
       "file_sha256": null,
       "line": 1,
       "path": "shaders/disabled/foliage_mesh_common.hlsli",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 7,
+      "path": "site/index.html",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -1022,13 +1222,13 @@
     "assets": 8,
     "circumvention": 2,
     "dmca": 1,
-    "keywords": 51,
+    "keywords": 76,
     "license": 0,
-    "vendor": 319
+    "vendor": 320
   },
   "suppressed": [],
   "truncated": {
-    "VENDOR-COPYRIGHT": 263
+    "VENDOR-COPYRIGHT": 264
   },
   "unavailable_since": null
 }
