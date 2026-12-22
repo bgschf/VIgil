@@ -11,6 +11,14 @@ Unavailable since: 2026-12-16
 
 ### DMCA notice history
 
+#### Owner mentioned in a DMCA notice (`DMCA-OWNER`) — 1 finding
+
+> **Legal context:** 17 U.S.C. §512(c) notice-and-takedown process, as applied by GitHub's DMCA Takedown Policy.
+
+[About this rule](../../docs/methodology.md#dmca-owner)
+
+- Mentioned in GitHub DMCA notice dated 2026-12-22: https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md
+
 #### Repository mentioned in a DMCA notice (`DMCA-REPO`) — 1 finding
 
 > **Legal context:** 17 U.S.C. §512(c) sets out the notice-and-takedown process service providers such as GitHub follow; §512(g) provides for counter-notices. GitHub applies it through its DMCA Takedown Policy.

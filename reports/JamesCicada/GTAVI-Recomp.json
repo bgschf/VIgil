@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-21T21:36:12Z",
-    "sha": "ea17158b8357a7c76a7dcace14fd84cd91b826ae"
+    "date": "2026-12-22T13:50:34Z",
+    "sha": "dec597ad46de7c1c6a1d07c27559d5e24280768b"
   },
   "branch": "main",
   "findings": [
@@ -20,6 +20,14 @@
       "line": null,
       "path": "2026/02/2026-02-27-hypixel-2.md",
       "rule_id": "DMCA-OWNER"
+    },
+    {
+      "category": "assets",
+      "description": "Executable or compiled binary (matched by file signature)",
+      "file_sha256": "68bef4d3631b21d82c21ee5a79b8b7bc0e63eb40fe04faac8229c2e80212b7df",
+      "line": null,
+      "path": "plugins/cal_exit.asi",
+      "rule_id": "ASSET-BINARY"
     },
     {
       "category": "assets",
@@ -561,7 +569,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 195,
+      "line": 202,
       "path": "CHANGELOG.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -569,7 +577,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 993,
+      "line": 1000,
       "path": "CHANGELOG.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -577,7 +585,7 @@
       "category": "keywords",
       "description": "Matched keyword \"proprietary\"",
       "file_sha256": null,
-      "line": 1100,
+      "line": 1107,
       "path": "CHANGELOG.md",
       "rule_id": "KW-GLOBAL"
     },
@@ -897,7 +905,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 896,
+      "line": 903,
       "path": "CHANGELOG.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -905,7 +913,7 @@
       "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
-      "line": 904,
+      "line": 911,
       "path": "CHANGELOG.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -1011,6 +1019,22 @@
       "file_sha256": null,
       "line": 1,
       "path": "crates/larp-ultrawide/src/patches.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 279,
+      "path": "launcher-rs/src/config.rs",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"Grand Theft Auto\"",
+      "file_sha256": null,
+      "line": 254,
+      "path": "launcher-rs/src/ui.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
@@ -1167,6 +1191,12 @@
   "reason": null,
   "repo": "JamesCicada/GTAVI-Recomp",
   "rules": {
+    "ASSET-BINARY": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.",
+      "remediation": "If the binary is third-party or built from someone else's code, distribute it only as its license allows (or fetch it at build time) and document its source.",
+      "title": "Executable or compiled binary"
+    },
     "ASSET-FONT": {
       "informational": false,
       "legal_basis": "17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.",
@@ -1219,10 +1249,10 @@
   "schema_version": 2,
   "status": "analyzed",
   "summary": {
-    "assets": 8,
+    "assets": 9,
     "circumvention": 2,
     "dmca": 1,
-    "keywords": 76,
+    "keywords": 78,
     "license": 0,
     "vendor": 320
   },

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-10T22:47:48Z",
-    "sha": "7eff88ea619c6e0ae5ec457a8369a65152a2b578"
+    "date": "2026-12-23T00:41:05+03:00",
+    "sha": "8c58ecf9ff15c9615b618f4cffc4d0be7b1da4df"
   },
   "branch": "main",
   "findings": [
@@ -12,6 +12,166 @@
       "line": null,
       "path": "LICENSE",
       "rule_id": "LIC-INFO"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 4,
+      "path": "Docs/licenses/SDL3.txt",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 3,
+      "path": "Docs/licenses/chasmlol-frame-warp.txt",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 4,
+      "path": "Engine/Source/Formats/src/texture.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 2,
+      "path": "Engine/Source/Graphics/d3d12ma/D3D12MemAlloc.cpp",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 2,
+      "path": "Engine/Source/Graphics/d3d12ma/D3D12MemAlloc.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 3,
+      "path": "Engine/Source/Graphics/src/Upscaling/nis/NIS_Main.hlsl",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 3,
+      "path": "Engine/Source/Graphics/src/Upscaling/nis/NIS_Scaler.h",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 4,
+      "path": "Engine/Source/Shader/src/gfx10/opcodes.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "9ae763b3d786adcccbde9b5d0f0c4227ba7205b385efb5f06caaecb845dd4486",
+      "line": null,
+      "path": "Docs/licenses/NOTICES.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "b9ee49d92c874e73539482a82c141713c16bbbbd119f7a1c25ad4fb70da6bc09",
+      "line": null,
+      "path": "Engine/Source/Graphics/d3d12ma/LICENSE.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "7b7fc5046e474378f4fe0bde65508e0d2b3146b58568ebc7cc192aea85ff91b8",
+      "line": null,
+      "path": "Engine/Source/Graphics/d3d12ma/NOTICES.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "vendor",
+      "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
+      "file_sha256": "adb7cd028af85536a01e118e37fe3c648df2c66f125ac6e397b862e65c050cc5",
+      "line": null,
+      "path": "Engine/Source/Graphics/src/Upscaling/nis/LICENSE.txt",
+      "rule_id": "VENDOR-LICENSE"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 164,
+      "path": "Engine/Source/App/src/Launch/host_name.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 195,
+      "path": "Engine/Source/App/src/Launch/host_name.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 196,
+      "path": "Engine/Source/App/src/Launch/host_name.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 2377,
+      "path": "Engine/Source/Graphics/src/Descriptors/descriptor/stage.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 2383,
+      "path": "Engine/Source/Graphics/src/Descriptors/descriptor/stage.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1674,
+      "path": "Engine/Source/Graphics/src/Submission/queue.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1084,
+      "path": "Engine/Source/Shader/src/emit/by_hash.rs",
+      "rule_id": "KW-GLOBAL"
+    },
+    {
+      "category": "keywords",
+      "description": "Matched keyword \"leaked\"",
+      "file_sha256": null,
+      "line": 1088,
+      "path": "Engine/Source/Shader/src/emit/by_hash.rs",
+      "rule_id": "KW-GLOBAL"
     },
     {
       "category": "keywords",
@@ -39,58 +199,42 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
+      "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 23,
-      "path": "launcher/src/components/Credits.tsx",
+      "line": 25,
+      "path": "Engine/Source/App/src/Launch/discord/region.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Rockstar\"",
+      "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 23,
-      "path": "launcher/src/components/Credits.tsx",
+      "line": 27,
+      "path": "Engine/Source/App/src/Launch/discord/region.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Take-Two\"",
+      "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 23,
-      "path": "launcher/src/components/Credits.tsx",
+      "line": 41,
+      "path": "Engine/Source/App/src/Launch/discord/region.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Rockstar\"",
+      "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 170,
-      "path": "launcher/src/screens/Library.tsx",
+      "line": 106,
+      "path": "Engine/Source/App/src/Launch/discord/region.rs",
       "rule_id": "KW-PORTWATCH"
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"Grand Theft Auto\"",
+      "description": "Matched keyword \"Vice City\"",
       "file_sha256": null,
-      "line": 498,
-      "path": "launcher/src/screens/Settings.tsx",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Rockstar\"",
-      "file_sha256": null,
-      "line": 498,
-      "path": "launcher/src/screens/Settings.tsx",
-      "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"Take-Two\"",
-      "file_sha256": null,
-      "line": 498,
-      "path": "launcher/src/screens/Settings.tsx",
+      "line": 117,
+      "path": "Engine/Source/App/src/Launch/discord/region.rs",
       "rule_id": "KW-PORTWATCH"
     }
   ],
@@ -120,6 +264,18 @@
       "legal_basis": "17 U.S.C. §106 gives the copyright holder exclusive rights; a license grants others permission to use the work under stated terms.",
       "remediation": null,
       "title": "Detected project license"
+    },
+    "VENDOR-COPYRIGHT": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.",
+      "remediation": "If the file came from another project, keep its original notice intact and include that project's license text.",
+      "title": "Copyright notice naming another holder"
+    },
+    "VENDOR-LICENSE": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §106 and the bundled code's own license, which usually requires keeping its license text; terms and conditions for use of a work are copyright management information under §1202(c)(6).",
+      "remediation": "If the bundled code's license requires attribution, keep this file with the code and mention it in the project's documentation.",
+      "title": "License file in a subdirectory"
     }
   },
   "schema_version": 2,
@@ -128,9 +284,9 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 10,
+    "keywords": 16,
     "license": 0,
-    "vendor": 0
+    "vendor": 12
   },
   "suppressed": [],
   "truncated": {},

@@ -4,6 +4,14 @@
   "findings": [
     {
       "category": "dmca",
+      "description": "Mentioned in GitHub DMCA notice dated 2026-12-22: https://github.com/github/dmca/blob/master/2026/12/2026-12-22-take-two.md",
+      "file_sha256": null,
+      "line": null,
+      "path": "2026/12/2026-12-22-take-two.md",
+      "rule_id": "DMCA-OWNER"
+    },
+    {
+      "category": "dmca",
       "description": "Mentioned in GitHub DMCA notice dated 2026-12-15: https://github.com/github/dmca/blob/master/2026/12/2026-12-15-take-two.md",
       "file_sha256": null,
       "line": null,
@@ -20,6 +28,12 @@
   "reason": "repository not found or not public",
   "repo": "VGLALALA/ReVictory-RDNA3",
   "rules": {
+    "DMCA-OWNER": {
+      "informational": false,
+      "legal_basis": "17 U.S.C. §512(c) notice-and-takedown process, as applied by GitHub's DMCA Takedown Policy.",
+      "remediation": null,
+      "title": "Owner mentioned in a DMCA notice"
+    },
     "DMCA-REPO": {
       "informational": false,
       "legal_basis": "17 U.S.C. §512(c) sets out the notice-and-takedown process service providers such as GitHub follow; §512(g) provides for counter-notices. GitHub applies it through its DMCA Takedown Policy.",
@@ -32,7 +46,7 @@
   "summary": {
     "assets": 0,
     "circumvention": 0,
-    "dmca": 1,
+    "dmca": 2,
     "keywords": 0,
     "license": 0,
     "vendor": 0

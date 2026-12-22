@@ -1,6 +1,6 @@
 # JamesCicada/GTAVI-Recomp
 
-Analyzed commit: `ea17158` (2026-12-21) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `dec597a` (2026-12-22) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -11,10 +11,10 @@ Analyzed commit: `ea17158` (2026-12-21) · Branch: `main` · Detected license: G
 |---|---|
 | Project license | Nothing found |
 | DMCA notice history | 1 finding |
-| Commonly protected file types | 8 findings |
+| Commonly protected file types | 9 findings |
 | Circumvention-related indicators | 2 findings |
 | Embedded third-party code | 320 findings |
-| Keyword matches | 76 findings |
+| Keyword matches | 78 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -42,6 +42,16 @@ Analyzed commit: `ea17158` (2026-12-21) · Branch: `main` · Detected license: G
 - Mentioned in GitHub DMCA notice dated 2026-02-27: https://github.com/github/dmca/blob/master/2026/02/2026-02-27-hypixel-2.md
 
 ### Commonly protected file types
+
+#### Executable or compiled binary (`ASSET-BINARY`) — 1 finding
+
+> **Legal context:** 17 U.S.C. §106 gives copyright holders exclusive rights to reproduce and distribute their works; on GitHub these rights are usually enforced through §512(c) notices.
+
+> **Common remediation:** If the binary is third-party or built from someone else's code, distribute it only as its license allows (or fetch it at build time) and document its source.
+
+[About this rule](../../docs/methodology.md#asset-binary)
+
+- `plugins/cal_exit.asi` — Executable or compiled binary (matched by file signature)
 
 #### Font file (`ASSET-FONT`) — 8 findings
 
@@ -161,9 +171,9 @@ Analyzed commit: `ea17158` (2026-12-21) · Branch: `main` · Detected license: G
 [About this rule](../../docs/methodology.md#kw-global)
 
 - `.agents/skills/file-pr/SKILL.md`:27 — Matched keyword "proprietary"
-- `CHANGELOG.md`:195 — Matched keyword "leaked"
-- `CHANGELOG.md`:993 — Matched keyword "leaked"
-- `CHANGELOG.md`:1100 — Matched keyword "proprietary"
+- `CHANGELOG.md`:202 — Matched keyword "leaked"
+- `CHANGELOG.md`:1000 — Matched keyword "leaked"
+- `CHANGELOG.md`:1107 — Matched keyword "proprietary"
 - `CONTRIBUTING.md`:7 — Matched keyword "proprietary"
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
@@ -204,7 +214,7 @@ Analyzed commit: `ea17158` (2026-12-21) · Branch: `main` · Detected license: G
 - `linux/README.md`:80 — Matched keyword "proprietary"
 - `site/index.html`:486 — Matched keyword "proprietary"
 
-#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 33 findings
+#### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 35 findings
 
 > **Legal context:** 17 U.S.C. §106 reserves reproduction, derivative works and distribution to the right holder; §512(c) is the notice-and-takedown process GitHub applies. Names themselves are trademark matters, outside the DMCA.
 
@@ -212,8 +222,8 @@ Analyzed commit: `ea17158` (2026-12-21) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- `CHANGELOG.md`:896 — Matched keyword "Rockstar"
-- `CHANGELOG.md`:904 — Matched keyword "Rockstar"
+- `CHANGELOG.md`:903 — Matched keyword "Rockstar"
+- `CHANGELOG.md`:911 — Matched keyword "Rockstar"
 - `README.md`:5 — Matched keyword "Grand Theft Auto"
 - `apps/larp/src/first_person_fov.rs`:3 — Matched keyword "GTA6"
 - `crates/larp-game/src/prompts/hook.rs`:1045 — Matched keyword "Rockstar"
@@ -227,6 +237,8 @@ Analyzed commit: `ea17158` (2026-12-21) · Branch: `main` · Detected license: G
 - `crates/larp-ultrawide/UPSTREAM-CHANGELOG.md`:106 — Matched keyword "GTA VI"
 - `crates/larp-ultrawide/src/options.rs`:5 — Matched keyword "GTA VI"
 - `crates/larp-ultrawide/src/patches.rs`:1 — Matched keyword "GTA VI"
+- `launcher-rs/src/config.rs`:279 — Matched keyword "GTA6"
+- `launcher-rs/src/ui.rs`:254 — Matched keyword "Grand Theft Auto"
 - `launcher/src/controls.ts`:350 — Matched keyword "Vice City"
 - `launcher/src/locales/ar.ts`:1653 — Matched keyword "Vice City"
 - `launcher/src/locales/de.ts`:1653 — Matched keyword "Vice City"
