@@ -1,6 +1,6 @@
 # JoshRob297/rpf9-research
 
-Analyzed commit: `55a4403` (2026-12-20) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `f76691e` (2026-12-22) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -14,7 +14,7 @@ Analyzed commit: `55a4403` (2026-12-20) · Branch: `main` · Detected license: G
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
 | Embedded third-party code | Nothing found |
-| Keyword matches | 16 findings |
+| Keyword matches | 15 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
 | Subjective analysis (fair use, etc.) | Not evaluated |
@@ -33,7 +33,7 @@ Analyzed commit: `55a4403` (2026-12-20) · Branch: `main` · Detected license: G
 
 ### Keyword matches
 
-#### Keyword match (global list) (`KW-GLOBAL`) — 5 findings
+#### Keyword match (global list) (`KW-GLOBAL`) — 4 findings
 
 > **Legal context:** No specific DMCA provision; such terms can accompany material distributed without the right holder's permission, which 17 U.S.C. §106 reserves to the holder.
 
@@ -41,11 +41,10 @@ Analyzed commit: `55a4403` (2026-12-20) · Branch: `main` · Detected license: G
 
 [About this rule](../../docs/methodology.md#kw-global)
 
-- Matched keyword "leaked" in 1 of the last 60 commit messages (latest 1bcdd4d)
+- Matched keyword "leaked" in 1 of the last 62 commit messages (latest 1bcdd4d)
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
-- `docs/RPF9.md`:56 — Matched keyword "proprietary"
 
 #### Keyword match (game and publisher names) (`KW-PORTWATCH`) — 11 findings
 

@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-20T22:56:44-06:00",
-    "sha": "55a4403c0d1bdf2509b5ef884147aea926cbf04f"
+    "date": "2026-12-22T18:03:45-06:00",
+    "sha": "f76691eeca02ff8def654fd3095b1bc0d1a87cfb"
   },
   "branch": "main",
   "findings": [
@@ -15,7 +15,7 @@
     },
     {
       "category": "keywords",
-      "description": "Matched keyword \"leaked\" in 1 of the last 60 commit messages (latest 1bcdd4d)",
+      "description": "Matched keyword \"leaked\" in 1 of the last 62 commit messages (latest 1bcdd4d)",
       "file_sha256": null,
       "line": null,
       "path": null,
@@ -43,14 +43,6 @@
       "file_sha256": null,
       "line": 671,
       "path": "LICENSE",
-      "rule_id": "KW-GLOBAL"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"proprietary\"",
-      "file_sha256": null,
-      "line": 56,
-      "path": "docs/RPF9.md",
       "rule_id": "KW-GLOBAL"
     },
     {
@@ -176,7 +168,7 @@
     "assets": 0,
     "circumvention": 0,
     "dmca": 0,
-    "keywords": 16,
+    "keywords": 15,
     "license": 0,
     "vendor": 0
   },
