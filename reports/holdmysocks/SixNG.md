@@ -1,6 +1,6 @@
 # holdmysocks/SixNG
 
-Analyzed commit: `2972ca5` (2026-12-23) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `ab999bd` (2026-12-24) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -107,12 +107,12 @@ Analyzed commit: `2972ca5` (2026-12-23) · Branch: `master` · Detected license:
 - `crates/sixng-core/src/shops.rs`:1554 — Matched keyword "leaked"
 - `crates/sixng-core/src/shops.rs`:1557 — Matched keyword "leaked"
 - `crates/sixng-core/src/shops.rs`:1559 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:456 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:457 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:458 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:557 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:558 — Matched keyword "leaked"
-- `crates/sixng-core/src/skinoverlay.rs`:559 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:467 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:468 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:469 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:568 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:569 — Matched keyword "leaked"
+- `crates/sixng-core/src/skinoverlay.rs`:570 — Matched keyword "leaked"
 - `crates/sixng-core/src/ttpf.rs`:554 — Matched keyword "leaked"
 - `crates/sixng-core/src/ttpf.rs`:555 — Matched keyword "leaked"
 - `crates/sixng-core/src/ttpf.rs`:556 — Matched keyword "leaked"
@@ -136,9 +136,9 @@ Analyzed commit: `2972ca5` (2026-12-23) · Branch: `master` · Detected license:
 - `THIRD_PARTY_NOTICES.md`:184 — Matched keyword "GTA6"
 - `assets/logo/sixng_banner.svg`:28 — Matched keyword "GTA VI"
 - `crates/sixng-cli/src/main.rs`:19 — Matched keyword "GTA VI"
-- `crates/sixng-cli/src/main.rs`:1349 — Matched keyword "GTA VI"
-- `crates/sixng-cli/src/main.rs`:1738 — Matched keyword "GTA6"
-- `crates/sixng-cli/src/main.rs`:2346 — Matched keyword "GTA VI"
+- `crates/sixng-cli/src/main.rs`:1353 — Matched keyword "GTA VI"
+- `crates/sixng-cli/src/main.rs`:1742 — Matched keyword "GTA6"
+- `crates/sixng-cli/src/main.rs`:2356 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/carparks.rs`:4 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/elevators.rs`:4 — Matched keyword "GTA VI"
 - `crates/sixng-core/src/enum_values.txt`:6 — Matched keyword "GTA6"
@@ -163,11 +163,11 @@ Analyzed commit: `2972ca5` (2026-12-23) · Branch: `master` · Detected license:
 - `crates/sixng-core/src/vehplates.rs`:104 — Matched keyword "GTA VI"
 - `crates/sixng-gui/src/map3d.rs`:208 — Matched keyword "Rockstar"
 - `crates/sixng-gui/src/map3d.rs`:211 — Matched keyword "Rockstar"
-- `crates/sixng-gui/src/model_view.rs`:10233 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:12431 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:12839 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:12860 — Matched keyword "GTA VI"
-- `crates/sixng-gui/src/model_view.rs`:22912 — Matched keyword "Rockstar"
+- `crates/sixng-gui/src/model_view.rs`:10610 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:12824 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:13232 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:13253 — Matched keyword "GTA VI"
+- `crates/sixng-gui/src/model_view.rs`:23305 — Matched keyword "Rockstar"
 - `crates/sixng-gui/src/pages.rs`:325 — Matched keyword "GTA VI"
 - `crates/sixng-gui/src/render3d.rs`:3763 — Matched keyword "GTA VI"
 - `scripts/blender_helper_constraints.py`:13 — Matched keyword "GTA VI"

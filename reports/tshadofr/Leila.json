@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-23T00:41:05+03:00",
-    "sha": "8c58ecf9ff15c9615b618f4cffc4d0be7b1da4df"
+    "date": "2026-12-24T18:32:36Z",
+    "sha": "0c76f06cc35af17247e0c67964830734e95f9e26"
   },
   "branch": "main",
   "findings": [
@@ -33,6 +33,14 @@
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
+      "line": 3,
+      "path": "Docs/licenses/menu-actions.txt",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
       "line": 4,
       "path": "Engine/Source/Formats/src/texture.rs",
       "rule_id": "VENDOR-COPYRIGHT"
@@ -57,6 +65,14 @@
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
+      "line": 2,
+      "path": "Engine/Source/Graphics/src/Interface/modmenu/lists.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
       "line": 3,
       "path": "Engine/Source/Graphics/src/Upscaling/nis/NIS_Main.hlsl",
       "rule_id": "VENDOR-COPYRIGHT"
@@ -73,6 +89,14 @@
       "category": "vendor",
       "description": "Copyright notice naming a holder other than the repository owner",
       "file_sha256": null,
+      "line": 2,
+      "path": "Engine/Source/Loader/src/Gameplay/leila_actions/features.rs",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
       "line": 4,
       "path": "Engine/Source/Shader/src/gfx10/opcodes.rs",
       "rule_id": "VENDOR-COPYRIGHT"
@@ -80,7 +104,7 @@
     {
       "category": "vendor",
       "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
-      "file_sha256": "9ae763b3d786adcccbde9b5d0f0c4227ba7205b385efb5f06caaecb845dd4486",
+      "file_sha256": "4c3f40eb33167bd09369c0cd0cfb669e2cadf3f36b6e997d80b46db93c90d267",
       "line": null,
       "path": "Docs/licenses/NOTICES.txt",
       "rule_id": "VENDOR-LICENSE"
@@ -161,7 +185,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 1084,
+      "line": 1091,
       "path": "Engine/Source/Shader/src/emit/by_hash.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -169,7 +193,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 1088,
+      "line": 1095,
       "path": "Engine/Source/Shader/src/emit/by_hash.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -286,7 +310,7 @@
     "dmca": 0,
     "keywords": 16,
     "license": 0,
-    "vendor": 12
+    "vendor": 15
   },
   "suppressed": [],
   "truncated": {},
