@@ -1,6 +1,6 @@
 # SSTGxf/ScarlettCompat
 
-Analyzed commit: `65caa85` (2026-12-12) · Branch: `main` · Detected license: MIT License (MIT)
+Analyzed commit: `de240df` (2026-12-26) · Branch: `main` · Detected license: MIT License (MIT)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -41,7 +41,7 @@ Analyzed commit: `65caa85` (2026-12-12) · Branch: `main` · Detected license: M
 
 [About this rule](../../docs/methodology.md#kw-global)
 
-- `README.md`:24 — Matched keyword "XDK"
+- `README.md`:31 — Matched keyword "XDK"
 - `defs/AcpHal.def`:8 — Matched keyword "XDK"
 - `defs/d3d11_x.def`:5 — Matched keyword "XDK"
 - `defs/xg_x.def`:6 — Matched keyword "XDK"
@@ -89,7 +89,7 @@ Analyzed commit: `65caa85` (2026-12-12) · Branch: `main` · Detected license: M
 
 [About this rule](../../docs/methodology.md#kw-portwatch)
 
-- `README.md`:201 — Matched keyword "GTA VI"
+- `README.md`:208 — Matched keyword "GTA VI"
 - `docs/BOOT182-DIAGNOSIS.md`:57 — Matched keyword "GTA6"
 - `docs/SHADER-PIPELINE-CONFORMANCE.md`:42 — Matched keyword "GTA 6"
 - `docs/SHADER-PIPELINE-PHASE5.md`:193 — Matched keyword "GTA 6"
