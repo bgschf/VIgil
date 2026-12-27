@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-24T18:32:36Z",
-    "sha": "0c76f06cc35af17247e0c67964830734e95f9e26"
+    "date": "2026-12-27T04:58:06+03:00",
+    "sha": "fd1431f22e28f821fef36afa1e81a84f0c5023e8"
   },
   "branch": "main",
   "findings": [
@@ -103,8 +103,24 @@
     },
     {
       "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 15,
+      "path": "Launcher/src/licenses/xess-third-party.txt",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
+      "description": "Copyright notice naming a holder other than the repository owner",
+      "file_sha256": null,
+      "line": 3,
+      "path": "Launcher/src/licenses/xess.txt",
+      "rule_id": "VENDOR-COPYRIGHT"
+    },
+    {
+      "category": "vendor",
       "description": "A license or notice file outside the repository root, which usually indicates bundled third-party code.",
-      "file_sha256": "4c3f40eb33167bd09369c0cd0cfb669e2cadf3f36b6e997d80b46db93c90d267",
+      "file_sha256": "d0314a4007084be9be8621a1a89eb0b3398144b0d0fefedc58556f31c2a81930",
       "line": null,
       "path": "Docs/licenses/NOTICES.txt",
       "rule_id": "VENDOR-LICENSE"
@@ -161,7 +177,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 2377,
+      "line": 2384,
       "path": "Engine/Source/Graphics/src/Descriptors/descriptor/stage.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -169,7 +185,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 2383,
+      "line": 2390,
       "path": "Engine/Source/Graphics/src/Descriptors/descriptor/stage.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -185,7 +201,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 1091,
+      "line": 1122,
       "path": "Engine/Source/Shader/src/emit/by_hash.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -193,7 +209,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 1095,
+      "line": 1126,
       "path": "Engine/Source/Shader/src/emit/by_hash.rs",
       "rule_id": "KW-GLOBAL"
     },
@@ -310,7 +326,7 @@
     "dmca": 0,
     "keywords": 16,
     "license": 0,
-    "vendor": 15
+    "vendor": 17
   },
   "suppressed": [],
   "truncated": {},

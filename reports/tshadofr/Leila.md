@@ -1,6 +1,6 @@
 # tshadofr/Leila
 
-Analyzed commit: `0c76f06` (2026-12-24) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `fd1431f` (2026-12-27) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -13,7 +13,7 @@ Analyzed commit: `0c76f06` (2026-12-24) · Branch: `main` · Detected license: G
 | DMCA notice history | Nothing found |
 | Commonly protected file types | Nothing found |
 | Circumvention-related indicators | Nothing found |
-| Embedded third-party code | 15 findings |
+| Embedded third-party code | 17 findings |
 | Keyword matches | 16 findings |
 | Copied snippets | Not evaluated |
 | Dependency licenses | Not evaluated |
@@ -33,7 +33,7 @@ Analyzed commit: `0c76f06` (2026-12-24) · Branch: `main` · Detected license: G
 
 ### Embedded third-party code
 
-#### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 11 findings
+#### Copyright notice naming another holder (`VENDOR-COPYRIGHT`) — 13 findings
 
 > **Legal context:** 17 U.S.C. §1202 protects the integrity of copyright management information, such as copyright notices, against removal or alteration.
 
@@ -52,6 +52,8 @@ Analyzed commit: `0c76f06` (2026-12-24) · Branch: `main` · Detected license: G
 - `Engine/Source/Graphics/src/Upscaling/nis/NIS_Scaler.h`:3 — Copyright notice naming a holder other than the repository owner
 - `Engine/Source/Loader/src/Gameplay/leila_actions/features.rs`:2 — Copyright notice naming a holder other than the repository owner
 - `Engine/Source/Shader/src/gfx10/opcodes.rs`:4 — Copyright notice naming a holder other than the repository owner
+- `Launcher/src/licenses/xess-third-party.txt`:15 — Copyright notice naming a holder other than the repository owner
+- `Launcher/src/licenses/xess.txt`:3 — Copyright notice naming a holder other than the repository owner
 
 #### License file in a subdirectory (`VENDOR-LICENSE`) — 4 findings
 
@@ -79,11 +81,11 @@ Analyzed commit: `0c76f06` (2026-12-24) · Branch: `main` · Detected license: G
 - `Engine/Source/App/src/Launch/host_name.rs`:164 — Matched keyword "leaked"
 - `Engine/Source/App/src/Launch/host_name.rs`:195 — Matched keyword "leaked"
 - `Engine/Source/App/src/Launch/host_name.rs`:196 — Matched keyword "leaked"
-- `Engine/Source/Graphics/src/Descriptors/descriptor/stage.rs`:2377 — Matched keyword "leaked"
-- `Engine/Source/Graphics/src/Descriptors/descriptor/stage.rs`:2383 — Matched keyword "leaked"
+- `Engine/Source/Graphics/src/Descriptors/descriptor/stage.rs`:2384 — Matched keyword "leaked"
+- `Engine/Source/Graphics/src/Descriptors/descriptor/stage.rs`:2390 — Matched keyword "leaked"
 - `Engine/Source/Graphics/src/Submission/queue.rs`:1674 — Matched keyword "leaked"
-- `Engine/Source/Shader/src/emit/by_hash.rs`:1091 — Matched keyword "leaked"
-- `Engine/Source/Shader/src/emit/by_hash.rs`:1095 — Matched keyword "leaked"
+- `Engine/Source/Shader/src/emit/by_hash.rs`:1122 — Matched keyword "leaked"
+- `Engine/Source/Shader/src/emit/by_hash.rs`:1126 — Matched keyword "leaked"
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
