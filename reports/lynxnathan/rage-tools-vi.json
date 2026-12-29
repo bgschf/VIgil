@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-17T03:59:43-03:00",
-    "sha": "39e463becc8277362d58c71f5bd4ca872a64c73d"
+    "date": "2026-12-28T08:48:42-03:00",
+    "sha": "2982ad94572379cb62ed760f39046c27add7394d"
   },
   "branch": "main",
   "findings": [
@@ -111,6 +111,14 @@
     },
     {
       "category": "keywords",
+      "description": "Matched keyword \"GTA6\"",
+      "file_sha256": null,
+      "line": 16,
+      "path": ".agents/skills/quicklook-character/SKILL.md",
+      "rule_id": "KW-PORTWATCH"
+    },
+    {
+      "category": "keywords",
       "description": "Matched keyword \"Rockstar\"",
       "file_sha256": null,
       "line": 3,
@@ -153,7 +161,7 @@
       "category": "keywords",
       "description": "Matched keyword \"GTA6\"",
       "file_sha256": null,
-      "line": 490,
+      "line": 494,
       "path": "docs/MODTOOL.md",
       "rule_id": "KW-PORTWATCH"
     },
@@ -500,14 +508,6 @@
       "line": 10282,
       "path": "investigation.md",
       "rule_id": "KW-PORTWATCH"
-    },
-    {
-      "category": "keywords",
-      "description": "Matched keyword \"GTA6\"",
-      "file_sha256": null,
-      "line": 10317,
-      "path": "investigation.md",
-      "rule_id": "KW-PORTWATCH"
     }
   ],
   "license": "MIT License (MIT)",
@@ -562,13 +562,13 @@
     "assets": 0,
     "circumvention": 5,
     "dmca": 0,
-    "keywords": 127,
+    "keywords": 128,
     "license": 0,
     "vendor": 3
   },
   "suppressed": [],
   "truncated": {
-    "KW-PORTWATCH": 73
+    "KW-PORTWATCH": 74
   },
   "unavailable_since": null
 }
