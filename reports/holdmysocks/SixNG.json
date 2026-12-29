@@ -1,7 +1,7 @@
 {
   "analyzed_commit": {
-    "date": "2026-12-28T18:27:02-05:00",
-    "sha": "a9159d2faf39efe7394e16e74877b1bf1c844ae9"
+    "date": "2026-12-29T00:54:42-05:00",
+    "sha": "10cc6e2ec3758e4aa696a745a72b6f85ad8af9ca"
   },
   "branch": "master",
   "findings": [
@@ -225,7 +225,7 @@
       "category": "keywords",
       "description": "Matched keyword \"leaked\"",
       "file_sha256": null,
-      "line": 3228,
+      "line": 3378,
       "path": "crates/sixng-core/src/haircards.rs",
       "rule_id": "KW-GLOBAL"
     },

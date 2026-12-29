@@ -1,6 +1,6 @@
 # holdmysocks/SixNG
 
-Analyzed commit: `a9159d2` (2026-12-28) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `10cc6e2` (2026-12-29) · Branch: `master` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -89,7 +89,7 @@ Analyzed commit: `a9159d2` (2026-12-28) · Branch: `master` · Detected license:
 - `crates/sixng-core/src/fabric.rs`:2490 — Matched keyword "leaked"
 - `crates/sixng-core/src/fabric.rs`:2491 — Matched keyword "leaked"
 - `crates/sixng-core/src/fabric.rs`:2492 — Matched keyword "leaked"
-- `crates/sixng-core/src/haircards.rs`:3228 — Matched keyword "leaked"
+- `crates/sixng-core/src/haircards.rs`:3378 — Matched keyword "leaked"
 - `crates/sixng-core/src/hairlink.rs`:275 — Matched keyword "leaked"
 - `crates/sixng-core/src/hairlink.rs`:276 — Matched keyword "leaked"
 - `crates/sixng-core/src/hairlink.rs`:279 — Matched keyword "leaked"

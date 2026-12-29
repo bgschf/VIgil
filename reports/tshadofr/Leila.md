@@ -1,6 +1,6 @@
 # tshadofr/Leila
 
-Analyzed commit: `fd1431f` (2026-12-27) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
+Analyzed commit: `c94ac03` (2026-12-29) · Branch: `main` · Detected license: GNU General Public License v3.0 (GPL-3.0)
 
 > Notice: automated static analysis. This report describes signals that were found; it is not a judgment about legality and not legal advice. Legal references are general context about U.S. law, not an assessment of this repository.
 > Methodology: [docs/methodology.md](../../docs/methodology.md)
@@ -84,8 +84,8 @@ Analyzed commit: `fd1431f` (2026-12-27) · Branch: `main` · Detected license: G
 - `Engine/Source/Graphics/src/Descriptors/descriptor/stage.rs`:2384 — Matched keyword "leaked"
 - `Engine/Source/Graphics/src/Descriptors/descriptor/stage.rs`:2390 — Matched keyword "leaked"
 - `Engine/Source/Graphics/src/Submission/queue.rs`:1674 — Matched keyword "leaked"
-- `Engine/Source/Shader/src/emit/by_hash.rs`:1122 — Matched keyword "leaked"
-- `Engine/Source/Shader/src/emit/by_hash.rs`:1126 — Matched keyword "leaked"
+- `Engine/Source/Shader/src/emit/by_hash.rs`:1159 — Matched keyword "leaked"
+- `Engine/Source/Shader/src/emit/by_hash.rs`:1163 — Matched keyword "leaked"
 - `LICENSE`:65 — Matched keyword "proprietary"
 - `LICENSE`:670 — Matched keyword "proprietary"
 - `LICENSE`:671 — Matched keyword "proprietary"
